@@ -1,0 +1,21 @@
+# Core (data loaders, CPU steps, site build)
+datasets
+numpy
+pandas
+openpyxl
+pyyaml
+tqdm
+spacy
+
+# Figures (src/extraction/analysis)
+matplotlib
+networkx
+
+# Models (BERT baselines, Legal-BERT pairing, embedding and reranking)
+torch
+transformers
+sentence-transformers
+
+# LLM steps (GPU)
+vllm
+openai

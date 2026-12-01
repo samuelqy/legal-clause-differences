@@ -1,0 +1,23 @@
+Few-shot LLM, model=Qwen/Qwen3-4B-Instruct-2507, num_shots=5, n=5 clauses
+test=data/labeled/nls_test_117.json  fewshot=data/labeled/nls_fewshot_15.json
+
+Metrics (percent)
+  Scope:       F1=93.33%  Exact=80.00%  P=100.00%  R=87.50%
+  Bindingness: Acc=60.00%  MacroF1=50.00%
+
+Bindingness confusion matrix (rows = gold, cols = predicted)
+                 mandatory    hortatory aspirational        total
+mandatory                2            0            0            2
+hortatory                0            1            0            1
+aspirational             0            2            0            2
+total                    2            3            0            5
+
+Misclassified bindingness (2)
+- Austria - Kazakhstan BIT (2010) | art. 5 | gold=aspirational pred=hortatory | raw='hortatory'
+    (1) The Parties do not encourage an investment by weakening the requirements of its national legislation in the field of labour. (2) For the purposes of this Article, national legislation in the field of labour is directly related to the following internationally recognised labour rights: (a) The ri
+- BLEU - Ethiopia BIT (2006) | art. 6 | gold=aspirational pred=hortatory | raw='hortatory'
+    1. Recognising the right of each Contracting Party to establish its own domestic labour standards, and to adopt or modify accordingly its labour legislation, each Contracting Party shall strive to ensure that its legislation provide for labour standards consistent with the internationally recognised
+
+Misclassified scope (1)
+- Bangladesh - Turkey BIT (2012) | art. 4 | gold=['environmental', 'health'] pred=['environmental'] | raw='public health, environmental'
+    1. A Contracting Party shall not waive or otherwise derogate from its national public health and environmental policies as an encouragement or otherwise, to the establishment, acquisition, expansion, operation, management, maintenance, use, enjoyment and sale or other disposal of an investment of an

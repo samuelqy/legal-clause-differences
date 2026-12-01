@@ -1,0 +1,82 @@
+[
+  {
+    "document_name": "Austria - Kazakhstan BIT (2010)",
+    "article_num": "5",
+    "article_text": "(1) The Parties do not encourage an investment by weakening the requirements of its national legislation in the field of labour.\n(2) For the purposes of this Article, national legislation in the field of labour is directly related to the following internationally recognised labour rights:\n(a) The right of association;\n(b) The right to organise and to bargain collectively;\n(c) A prohibition on the use of any form of forced or compulsory labour;\n(d) Labour protections for children and young people, including a minimum age for the employment of children and the prohibition and elimination of the worst forms of child labour,\n(e) Acceptable conditions of work with respect to minimum wages, hours of work, and occupational safety and health,\n(f) Elimination of discrimination in employment and occupation.",
+    "gold_scope": [
+      "labour"
+    ],
+    "pred_scope": [
+      "labour"
+    ],
+    "gold_bindingness": "aspirational",
+    "pred_bindingness": "hortatory",
+    "raw_scope_response": "labour",
+    "raw_bindingness_response": "hortatory"
+  },
+  {
+    "document_name": "Burkina Faso - Canada BIT (2015)",
+    "article_num": "15",
+    "article_text": "The Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety or environmental measures. Accordingly, a Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, those measures to encourage the establishment, acquisition, expansion or retention in its territory of an investment of an investor. If a Party considers that the other Party has offered such an encouragement, it may request consultations with the other Party and the two Parties shall consult with a view to avoiding the encouragement.",
+    "gold_scope": [
+      "environmental",
+      "health",
+      "safety"
+    ],
+    "pred_scope": [
+      "environmental",
+      "health",
+      "safety"
+    ],
+    "gold_bindingness": "hortatory",
+    "pred_bindingness": "hortatory",
+    "raw_scope_response": "health, safety, environmental",
+    "raw_bindingness_response": "hortatory"
+  },
+  {
+    "document_name": "Bangladesh - Turkey BIT (2012)",
+    "article_num": "4",
+    "article_text": "1.  A Contracting Party shall not waive or otherwise derogate from its national public health and environmental policies as an encouragement or otherwise, to the establishment, acquisition, expansion, operation, management, maintenance, use, enjoyment and sale or other disposal of an investment of an investor of the other Contracting Party.\n2.  Each Contracting Party shall reserve the right to exercise all legal measures in case of loss, destruction or damages with regard to its public health or life or the environment by investments of the investors of the other Contracting Party.",
+    "gold_scope": [
+      "environmental",
+      "health"
+    ],
+    "pred_scope": [
+      "environmental"
+    ],
+    "gold_bindingness": "mandatory",
+    "pred_bindingness": "mandatory",
+    "raw_scope_response": "public health, environmental",
+    "raw_bindingness_response": "mandatory"
+  },
+  {
+    "document_name": "BLEU - United Arab Emirates BIT (2004)",
+    "article_num": "5",
+    "article_text": "1. Recognising the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental legislation, each Contracting Party shall strive to ensure that its legislation provide for high levels of environmental protection and shall strive to continue to improve this legislation.\n2. No Contracting Party shall change or relax its domestic environmental legislation to encourage investment, or investment maintenance or the expansion of the investment that shall be made in its territory.\n3. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve environmental protection standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.",
+    "gold_scope": [
+      "environmental"
+    ],
+    "pred_scope": [
+      "environmental"
+    ],
+    "gold_bindingness": "mandatory",
+    "pred_bindingness": "mandatory",
+    "raw_scope_response": "environmental",
+    "raw_bindingness_response": "mandatory"
+  },
+  {
+    "document_name": "BLEU - Ethiopia BIT (2006)",
+    "article_num": "6",
+    "article_text": "1. Recognising the right of each Contracting Party to establish its own domestic labour standards, and to adopt or modify accordingly its labour legislation, each Contracting Party shall strive to ensure that its legislation provide for labour standards consistent with the internationally recognised labour rights set forth in paragraph 6 of Article 1 and shall strive to improve those standards in that light.\n2. The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic labour legislation. Accordingly, each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such legislation as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their obligations as members of the International Labour Organisation and their commitments under the International Labour Organisation Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall strive to ensure that such labour principles and the internationally recognised labour rights set forth in paragraph 6 of Article 1 are recognised and protected by domestic legislation.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve labour standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.",
+    "gold_scope": [
+      "labour"
+    ],
+    "pred_scope": [
+      "labour"
+    ],
+    "gold_bindingness": "aspirational",
+    "pred_bindingness": "hortatory",
+    "raw_scope_response": "labour",
+    "raw_bindingness_response": "hortatory"
+  }
+]

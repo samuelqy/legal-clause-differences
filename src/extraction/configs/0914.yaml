@@ -1,0 +1,41 @@
+# NLS 5-shot rerun with per-article predictions (2026-09-14), full run: all
+# 117 test clauses. Purpose: bindingness confusion matrix and misclassified
+# clauses for Chapter 5 error analysis (5.4.5). Must reproduce the numbers
+# of results/llm_fewshot_5shot_Qwen3-4B-Instruct-2507.txt:
+# scope F1 98.73 / exact 94.87, bindingness acc 84.62 / macro F1 77.86.
+# Prompts and few-shot pool order are unchanged; do not edit them.
+# Script: src/extraction/predict_fewshot.py; runner: scripts/run_0914_predictions.sh.
+# Relative paths resolve under src/extraction/.
+
+model: Qwen/Qwen3-4B-Instruct-2507
+num_shots: 5
+
+data:
+  test: data/labeled/nls_test_117.json
+  fewshot: data/labeled/nls_fewshot_15.json
+  limit: null            # null = every clause; an integer takes the first N (pilot)
+
+# vLLM engine, in-process (same values as method_llm/extract_fewshot.get_llm,
+# except the box override below: a shared server, one free card, so
+# cuda:4 with TP=1 and a 15% memory cap instead of 8 cards / TP=8 / 0.8)
+server:
+  cuda_visible_devices: "4"
+  tensor_parallel_size: 1
+  max_model_len: 8192
+  gpu_memory_utilization: 0.15
+
+# Greedy decoding, exactly as in extract_fewshot.extract_scope / extract_bindingness
+sampling:
+  scope:        {temperature: 0, max_tokens: 50, stop: ["\n\n"]}
+  bindingness:  {temperature: 0, max_tokens: 10, stop: ["\n"]}
+
+output:
+  predictions: results/predictions_fewshot_5shot_Qwen3-4B-Instruct-2507.json
+  confusion:   results/confusion_fewshot_5shot.txt
+
+# Reference numbers the report compares against (percent); mismatch is reported, not fatal
+expected:
+  scope_f1: 98.73
+  scope_exact: 94.87
+  bind_accuracy: 84.62
+  bind_macro_f1: 77.86

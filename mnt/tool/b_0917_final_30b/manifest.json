@@ -1,0 +1,109 @@
+{
+ "dataset": "B",
+ "config": "src/tool/runs/0917_final/0917_b_30b.yaml",
+ "config_sha256": "1f5834ad1551125bed1183f4c0c48cea29ff1f92882ace2abfc49c4fd5ecf00a",
+ "written": "2026-09-18T03:50:15.815384+00:00",
+ "embedding_model": "nlpaueb/legal-bert-base-uncased",
+ "generation_schema": "generation_v4",
+ "generation_model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+ "generation_dry_run": false,
+ "prompt": "sentence_difference_v4.txt",
+ "prompt_version": "v4_0917",
+ "prompt_sha256": "4020cb1a4c6475c3936bd8fda460a0a04b0c1e361a2dd096f6c59f66d7b7df1f",
+ "temperature": 0,
+ "max_tokens": 1200,
+ "evidence_model": null,
+ "ranking": null,
+ "lemmatizer": "spacy:en_core_web_sm",
+ "counts": {
+  "article_pairs": 500,
+  "articles": 421,
+  "sentences": 2767,
+  "unique_sentences": 2382,
+  "enumeration_stripped": 384,
+  "sentences_with_keyword": 1668,
+  "articles_shared_with_other_types": 18,
+  "identical": 0,
+  "matched": 3143,
+  "near_identical": 0,
+  "unique_matched": 2920,
+  "unmatched": 8,
+  "unique_pairs_generated": 2920,
+  "parse_errors": 4,
+  "near_identical_items": 0,
+  "consistency_flags": {
+   "same_meaning_not_boolean": 0,
+   "explanation_empty": 0,
+   "grounding_malformed": 0,
+   "contrast_kind_missing": 12,
+   "false_without_contrast": 0,
+   "false_without_meaning_kind": 5,
+   "true_with_meaning_kind": 0,
+   "contrast_not_in_explanation": 109,
+   "any": 75,
+   "stylistic_not_in_explanation": 33
+  },
+  "contrast_kind_by_same_meaning": {
+   "False": {
+    "stylistic": 238,
+    "meaning": 6024,
+    "missing": 12
+   },
+   "True": {
+    "stylistic": 114
+   }
+  },
+  "grounding_status": {
+   "partial": 874,
+   "valid": 995,
+   "invalid": 1047
+  },
+  "grounding_lists": {
+   "outputs": 2916,
+   "grounded": 1869,
+   "both_empty": 0,
+   "empty_a": 0,
+   "quotes_a": 5193,
+   "blank_entries_a": 1,
+   "empty_b": 2,
+   "quotes_b": 4688,
+   "blank_entries_b": 2
+  },
+  "nls_unresolved": 0
+ },
+ "files": {
+  "sentence_pairs": {
+   "path": "/Users/sam/Desktop/mnt/tool/b_0917_final_30b/sentence_pairs.json",
+   "exists": true,
+   "bytes": 3712275,
+   "sha256": "32e04fa940ff76c5700b10f651b5bed592f2b89a6b3d79141eb8f00ac25c6a99",
+   "modified": "2026-09-17T20:32:57.594916+00:00"
+  },
+  "pair_differences": {
+   "path": "/Users/sam/Desktop/mnt/tool/b_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json",
+   "exists": true,
+   "bytes": 24107349,
+   "sha256": "426786f1c8ad3724e965f2927db5e099c5e6f0891037ec9381311d3abfd865c6",
+   "modified": "2026-09-18T03:50:15.556324+00:00"
+  },
+  "keyword_recovery": {
+   "path": "/Users/sam/Desktop/mnt/tool/b_0917_final_30b/keyword_recovery.json",
+   "exists": true,
+   "bytes": 594740,
+   "sha256": "acdabe54d25527325fd1b93c681de75aabd73d04985901b29d2f07af71b831ec",
+   "modified": "2026-09-17T20:45:37.993549+00:00"
+  }
+ },
+ "tables": [
+  "contrast_kinds.csv",
+  "contrast_kinds.md",
+  "dataset_statistics.csv",
+  "dataset_statistics.md",
+  "grounding.csv",
+  "grounding.md",
+  "keyword_recovery.csv",
+  "keyword_recovery.md",
+  "span_validation.csv",
+  "span_validation.md"
+ ]
+}

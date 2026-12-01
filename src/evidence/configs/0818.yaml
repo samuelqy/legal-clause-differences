@@ -1,0 +1,30 @@
+# Ch 6 zero-shot evidence extraction — run configuration (2026-08-18).
+# Copy of 0816.yaml (same model, prompts, temperature, max_tokens) with the
+# server sharded over 4 GPUs instead of 1. Only the parallelism and the output
+# path differ, so the results stay comparable to the 0816 baseline.
+# Single source of truth for both the vLLM server (read by
+# src/evidence/scripts/run_evidence_zeroshot.sh) and the extraction client
+# (read by src/evidence/extract_evidence.py via --config).
+
+model: Qwen/Qwen3-30B-A3B-Instruct-2507
+port: 8000            # api_base is derived: http://localhost:<port>/v1
+temperature: 0
+max_tokens: 1000
+
+# Prompt template per dimension, relative to src/evidence/prompts/.
+prompts:
+  scope: scope_evidence.txt
+  bindingness: bindingness_evidence.txt
+
+server:
+  # One device per tensor-parallel rank.
+  cuda_visible_devices: "0,1,2,3"
+  max_model_len: 65536
+  tensor_parallel_size: 4
+  gpu_memory_utilization: 0.9
+
+# Relative paths resolve under THESIS_MNT (default: <repo>/mnt).
+output: evidence/evidence_zeroshot_0818.json
+# Set to a small integer (e.g. 10) for a pilot run over the first N clauses;
+# null runs all 132.
+limit: null

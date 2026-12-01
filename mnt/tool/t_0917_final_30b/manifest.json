@@ -1,0 +1,136 @@
+{
+ "dataset": "T",
+ "config": "src/tool/runs/0917_final/0917_t_30b.yaml",
+ "config_sha256": "88e5472b25d89165c684aa5fecee6f2e6fc632505d524e41ccd0fcd8853c9031",
+ "written": "2026-09-18T03:50:25.075596+00:00",
+ "embedding_model": "nlpaueb/legal-bert-base-uncased",
+ "generation_schema": "generation_v4",
+ "generation_model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+ "generation_dry_run": false,
+ "prompt": "sentence_difference_v4.txt",
+ "prompt_version": "v4_0917",
+ "prompt_sha256": "4020cb1a4c6475c3936bd8fda460a0a04b0c1e361a2dd096f6c59f66d7b7df1f",
+ "temperature": 0,
+ "max_tokens": 1200,
+ "evidence_model": null,
+ "ranking": null,
+ "lemmatizer": "spacy:en_core_web_sm",
+ "counts": {
+  "article_pairs": 135,
+  "articles": 204,
+  "sentences": 1162,
+  "unique_sentences": 899,
+  "enumeration_stripped": 187,
+  "sentences_with_keyword": 338,
+  "articles_shared_with_other_types": 4,
+  "identical": 109,
+  "matched": 424,
+  "near_identical": 13,
+  "unique_matched": 412,
+  "unmatched": 401,
+  "unique_pairs_generated": 418,
+  "parse_errors": 11,
+  "near_identical_items": 13,
+  "consistency_flags": {
+   "same_meaning_not_boolean": 0,
+   "explanation_empty": 0,
+   "grounding_malformed": 0,
+   "contrast_kind_missing": 0,
+   "false_without_contrast": 0,
+   "false_without_meaning_kind": 0,
+   "true_with_meaning_kind": 1,
+   "contrast_not_in_explanation": 10,
+   "any": 8,
+   "stylistic_not_in_explanation": 15
+  },
+  "contrast_kind_by_same_meaning": {
+   "False": {
+    "meaning": 624,
+    "stylistic": 94
+   },
+   "True": {
+    "stylistic": 129,
+    "meaning": 1
+   }
+  },
+  "grounding_status": {
+   "partial": 88,
+   "invalid": 74,
+   "valid": 245
+  },
+  "grounding_lists": {
+   "outputs": 407,
+   "grounded": 333,
+   "both_empty": 0,
+   "empty_a": 2,
+   "quotes_a": 741,
+   "blank_entries_a": 0,
+   "empty_b": 7,
+   "quotes_b": 693,
+   "blank_entries_b": 0
+  },
+  "nls_unresolved": 0
+ },
+ "treaty_pairs": [
+  {
+   "label": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace"
+  },
+  {
+   "label": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a"
+  },
+  {
+   "label": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748"
+  },
+  {
+   "label": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552"
+  },
+  {
+   "label": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1",
+   "b": "df095419-503c-4721-81aa-a244792816c5"
+  }
+ ],
+ "files": {
+  "sentence_pairs": {
+   "path": "/Users/sam/Desktop/mnt/tool/t_0917_final_30b/sentence_pairs.json",
+   "exists": true,
+   "bytes": 1440119,
+   "sha256": "95ffe1f287e05116f5736a5a16ae631a55f5effce0ecfea7cba4e3796e60d48c",
+   "modified": "2026-09-17T20:45:49.592606+00:00"
+  },
+  "pair_differences": {
+   "path": "/Users/sam/Desktop/mnt/tool/t_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json",
+   "exists": true,
+   "bytes": 3170672,
+   "sha256": "29c700f2deedbf80914c64394bb34f029e4dbbffd1516a126954e04513493194",
+   "modified": "2026-09-18T03:50:24.955850+00:00"
+  },
+  "keyword_recovery": {
+   "path": "/Users/sam/Desktop/mnt/tool/t_0917_final_30b/keyword_recovery.json",
+   "exists": true,
+   "bytes": 11628,
+   "sha256": "8ff4eff00a77a3e97f5cd149b29b8a048e1a12c77000bb6375483a17da8dd38f",
+   "modified": "2026-09-17T20:47:36.105150+00:00"
+  }
+ },
+ "tables": [
+  "contrast_kinds.csv",
+  "contrast_kinds.md",
+  "dataset_statistics.csv",
+  "dataset_statistics.md",
+  "grounding.csv",
+  "grounding.md",
+  "keyword_recovery.csv",
+  "keyword_recovery.md",
+  "span_validation.csv",
+  "span_validation.md"
+ ]
+}

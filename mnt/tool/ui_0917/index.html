@@ -1,0 +1,737 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clause Comparison</title>
+<style>
+:root {
+  color-scheme: light;
+  --page:#f7f7f4; --surface:#ffffff; --ink:#111; --ink-2:#4d4c48; --muted:#8a887f;
+  --border:rgba(0,0,0,.12); --grid:#e4e3dc; --accent:#2a63c9;
+  --id:#8a887f; --st:#1d9a6c; --co:#d9822b; --gr:#7a4fd6;
+  --environmental:#2a78d6; --labour:#1baf7a; --health:#d9508a; --safety:#6b4fd6;
+  --bind:#e2622a; --mandatory:#8a2b1f; --hortatory:#e2622a; --aspirational:#f0b47a;
+}
+* { box-sizing:border-box }
+html, body { height:100% }
+body { margin:0; background:var(--page); color:var(--ink);
+  font:14px/1.5 system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif }
+a { color:var(--accent) }
+header { position:sticky; top:0; z-index:5; background:var(--surface);
+  border-bottom:1px solid var(--border); padding:10px 20px }
+.hrow { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center }
+h1 { font-size:17px; margin:0 12px 0 0 }
+.tabs button { background:none; border:none; padding:6px 10px; font:inherit;
+  color:var(--ink-2); border-bottom:2px solid transparent; cursor:pointer }
+.tabs button.on { color:var(--ink); border-color:var(--accent); font-weight:600 }
+select, button.btn, input[type=text] { font:13px system-ui,sans-serif; color:var(--ink);
+  background:var(--surface); border:1px solid var(--border); border-radius:7px;
+  padding:5px 8px; max-width:38vw }
+button.btn { cursor:pointer } button.btn:hover { border-color:var(--muted) }
+button.btn.primary { background:var(--accent); color:#fff; border-color:var(--accent) }
+label.f { display:inline-flex; gap:6px; align-items:center; color:var(--ink-2); font-size:12.5px }
+label.f select { color:var(--ink) }
+.toggles { display:flex; flex-wrap:wrap; gap:10px; font-size:12.5px; color:var(--ink-2) }
+.toggles label { display:inline-flex; gap:4px; align-items:center; cursor:pointer }
+.sw { display:inline-block; width:12px; height:12px; border-radius:3px; vertical-align:-1px }
+main { padding:14px 20px 40px; max-width:1500px; margin:0 auto }
+.hidden { display:none !important }
+.controls { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin-bottom:10px }
+.controls.rows { flex-direction:column; align-items:flex-start; gap:6px }
+.controls.rows > div { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center }
+.controls.rows > div:empty, .controls.rows > div:not(:has(:not(.hidden))) { display:none }
+.stats { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 10px }
+.stat { font-size:12px; color:var(--ink-2); background:var(--surface);
+  border:1px solid var(--border); border-radius:999px; padding:2px 10px }
+.stat em { font-style:normal; color:var(--ink); font-weight:600 }
+.note { font-size:12.5px; color:var(--muted) }
+.warn { font-size:12.5px; color:#a33; }
+.cols { display:grid; grid-template-columns:1fr 1fr; gap:14px }
+@media (max-width:900px){ .cols { grid-template-columns:1fr } }
+.panel { background:var(--surface); border:1px solid var(--border); border-radius:10px;
+  padding:14px 18px; min-width:0 }
+.panel h2 { font-size:14px; margin:0 0 2px }
+.panel h2 a { color:inherit; text-decoration:none; border-bottom:1px dotted var(--muted) }
+.panel .meta { color:var(--ink-2); font-size:12px; margin-bottom:8px }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin:4px 0 8px }
+.vchip { font-size:12px; padding:1px 9px; border-radius:999px; border:1.5px solid; color:var(--ink) }
+.vchip small { color:var(--ink-2) }
+.text { white-space:pre-wrap; font-size:13.5px; line-height:1.95; overflow-wrap:break-word }
+.text span[data-mi] { cursor:pointer }
+.pm { display:inline-block; font-size:10px; line-height:15px; min-width:15px; height:15px;
+  padding:0 3px; border-radius:8px; text-align:center; vertical-align:2px; margin-right:3px;
+  color:#fff; background:var(--c, var(--muted)); font-weight:700; cursor:pointer; user-select:none }
+.pm.id { background:transparent; color:var(--muted); border:1px solid var(--muted) }
+.pm.on { outline:2px solid var(--ink) }
+.text > * { transition:opacity .12s }
+.text.dim > :not(.hov) { opacity:.3 }
+/* Colouring of a displayed comparison sentence, in paint order:
+   1. every matched sentence starts grey (matched / identical layer);
+   2. when the model says same_meaning=true, the tokens that differ by exact
+      string comparison are green (mechanical word diff);
+   3. contrast quotes that pass the checks paint green (stylistic) or orange
+      (meaning) over that; orange wins where the two overlap.
+   Grey that remains is therefore "no difference flagged", not proof that the
+   text is equal. String-equal sentences carry the = marker. Grounding quotes
+   (detail sheet only) are a dashed underline, one per quote, never a colour. */
+.hl-id { background:color-mix(in srgb, var(--id) 16%, transparent); border-radius:2px }
+.hl-st { background:color-mix(in srgb, var(--st) 22%, transparent); border-radius:2px }
+.hl-co { background:color-mix(in srgb, var(--co) 28%, transparent); border-radius:2px;
+  box-shadow:inset 0 -2px 0 var(--co) }
+.hl-g { border-bottom:2px dashed var(--gr); padding-bottom:1px }
+.sel { outline:2px solid var(--ink); outline-offset:1px; border-radius:2px }
+.ev-scope { border-bottom:2.5px solid var(--sc, var(--accent)); padding-bottom:1px }
+.ev-bind { text-decoration:underline wavy var(--bind) 1.5px; text-underline-offset:4px }
+.evlist { font-size:12px; color:var(--ink-2); margin:0 0 8px; padding-left:0; list-style:none }
+.evlist li { margin:1px 0 }
+.evlist .lab { font-weight:600; color:var(--ink) }
+.evlist .bad { color:#a33 }
+.legend { display:grid; grid-template-columns:max-content 1fr; gap:3px 12px; font-size:12px; color:var(--ink-2);
+  margin:0 0 10px }
+.lg { display:contents }
+.lsw { white-space:nowrap }
+/* detail panel: in flow under the columns; columns and detail scroll independently */
+.cols { height:var(--colh, 52vh) } .cols .panel { overflow:auto; min-height:0 }
+@media (max-width:900px){ .cols { height:auto } .cols .panel { max-height:52vh } }
+#split { height:14px; cursor:row-resize; display:flex; align-items:center; justify-content:center; user-select:none }
+#split::before { content:""; width:56px; height:4px; border-radius:2px; background:var(--border) }
+#split:hover::before, #split.on::before { background:var(--muted) }
+#detail { min-height:60px }
+#detail .ph { color:var(--muted); font-size:13px; margin:0 }
+#detail .close { float:right }
+.more { margin-top:10px; border-top:1px solid var(--grid); padding-top:6px }
+.more summary { font-size:12.5px; color:var(--muted); cursor:pointer }
+.dhead { font-size:11.5px; color:var(--ink-2); text-transform:uppercase; letter-spacing:.05em; margin:8px 0 4px }
+.mpgrid { display:grid; grid-template-columns:1fr 1fr; gap:14px }
+@media (max-width:900px){ .mpgrid { grid-template-columns:1fr } }
+.sent { font-size:13px; line-height:1.8; min-width:0; overflow-wrap:break-word }
+.sent .lab { display:block; font-size:11.5px; color:var(--ink-2); margin-bottom:2px }
+.w-del { color:#c33; text-decoration:line-through } .w-add { color:#177a52; font-weight:600 }
+.aplist { font-size:12.5px; color:var(--ink-2); margin:4px 0 8px }
+.chip { font-size:11.5px; border:1px solid var(--border); border-radius:999px; padding:1px 8px; color:var(--ink-2) }
+.chip.b { border-color:var(--ink); color:var(--ink); font-weight:600 }
+.chip.sm-yes { border-color:var(--st); color:var(--st); font-weight:600 }
+.chip.ni { border-color:var(--id); color:var(--ink-2); border-style:double }
+.chip.sm-no { border-color:var(--co); color:var(--co); font-weight:600 }
+.chip.kw { border-style:dashed }
+.chip.kw.rec { border-style:solid; border-color:var(--st); color:var(--st) }
+.ex { font-size:13.5px; margin:4px 0 6px; max-width:100em }
+.checks { font-size:12px; color:var(--ink-2); width:100%; border-collapse:collapse; margin-top:4px }
+.checks td, .checks th { text-align:left; padding:2px 8px 2px 0; vertical-align:top; border-top:1px solid var(--grid) }
+.checks th { font-weight:600; color:var(--ink); border-top:none }
+.checks .ok { color:var(--st) } .checks .no { color:#a33 } .checks .abs { color:var(--muted) }
+.checks .k-meaning { color:var(--co); font-weight:600 } .checks .k-stylistic { color:var(--st); font-weight:600 }
+.q { color:var(--ink) }
+#tip { position:fixed; pointer-events:none; background:var(--surface); color:var(--ink);
+  border:1px solid var(--border); border-radius:8px; padding:8px 11px; font-size:12.5px;
+  box-shadow:0 4px 14px rgba(0,0,0,.18); display:none; max-width:400px; z-index:9 }
+#tip b { display:block; margin-bottom:2px }
+/* temporal */
+.tgrid { display:grid; grid-template-columns:2fr 1fr; gap:14px }
+@media (max-width:1000px){ .tgrid { grid-template-columns:1fr } }
+svg text { font:11px system-ui,sans-serif; fill:var(--ink-2) }
+svg .bub { cursor:pointer } svg .bub:hover circle { stroke:var(--ink); stroke-width:1.5 }
+svg .bar { cursor:pointer } svg .bar:hover { stroke:var(--ink); stroke-width:1.5 }
+svg .on circle, svg rect.on { stroke:var(--ink); stroke-width:2 }
+.clist { font-size:12.5px } .clist table { border-collapse:collapse; width:100% }
+.clist td { padding:3px 6px 3px 0; border-top:1px solid var(--grid); vertical-align:top }
+.clist button { font-size:11px; padding:1px 6px; margin-right:2px }
+.clist button.set { background:var(--ink); color:#fff; border-color:var(--ink) }
+.kv { font-size:12.5px; color:var(--ink-2) }
+.kv b { color:var(--ink) }
+</style>
+
+<header>
+  <div class="hrow">
+    <h1>Clause Comparison</h1>
+    <span class="tabs"><button id="tabCompare" class="on">Compare</button><button id="tabTemporal">Temporal view</button></span>
+    <label class="f">Dataset <select id="ds"></select></label>
+    <span class="toggles" id="layers">
+      <label><input type="checkbox" id="lyMark" checked> pair markers</label>
+      <label><input type="checkbox" id="lyId" checked> <i class="sw" style="background:color-mix(in srgb,var(--id) 30%,#fff)"></i> matched / identical</label>
+      <label><input type="checkbox" id="lySt" checked> <i class="sw" style="background:color-mix(in srgb,var(--st) 35%,#fff)"></i> stylistic</label>
+      <label><input type="checkbox" id="lyCo" checked> <i class="sw" style="background:color-mix(in srgb,var(--co) 40%,#fff);box-shadow:inset 0 -2px 0 var(--co)"></i> relevant difference</label>
+      <label id="lySchemaWrap"><input type="checkbox" id="lySchema" checked> <i class="sw" style="border-bottom:2.5px solid var(--environmental);background:none;height:8px"></i> schema evidence</label>
+    </span>
+    <span class="note" id="runinfo"></span>
+  </div>
+</header>
+
+<main>
+<section id="compare">
+  <div class="controls rows">
+    <div><label class="f"><span id="typeLab">Clause type</span> <select id="type"></select></label></div>
+    <div><label class="f" id="trAWrap">Treaty A <select id="trA"></select></label>
+      <label class="f" id="arAWrap">Article <select id="arA"></select></label></div>
+    <div><label class="f" id="trBWrap">Treaty B <select id="trB"></select></label>
+      <label class="f" id="arBWrap">Article <select id="arB"></select></label></div>
+    <div><label class="f hidden" id="apWrap">Article pair <select id="ap"></select></label></div>
+    <div><label class="f" id="exWrap">Same-values examples <select id="ex"></select></label></div>
+  </div>
+  <div class="aplist hidden" id="aplist"></div>
+  <div class="stats" id="stats"></div>
+  <div class="controls">
+    <button class="btn" id="rnd">Random pair</button>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div class="cols"><section class="panel" id="pa"></section><section class="panel" id="pb"></section></div>
+  <div id="split" title="drag to resize the columns; double-click to reset"></div>
+  <section class="panel" id="detail"><div id="detailInner"></div></section>
+</section>
+
+<section id="temporal" class="hidden">
+  <p class="note">Gold scope and bindingness of the 132 NLS clauses over signature year, one dimension per chart. Click a bubble or a bar segment to list the clauses; set one as A and one as B to open them in the comparison view. Values are the manual annotations of the IV study, not model output.</p>
+  <div class="tgrid">
+    <div>
+      <section class="panel"><h2>Scope combinations over time</h2><div class="kv" id="scopeInfo"></div><div id="scopeChart" style="overflow-x:auto"></div></section>
+      <section class="panel" style="margin-top:14px"><h2>Bindingness over time</h2><div class="kv" id="bindInfo"></div><div id="bindChart" style="overflow-x:auto"></div></section>
+    </div>
+    <section class="panel clist" id="tlist"><h2>Clauses</h2><p class="note">Select a cell in a chart.</p></section>
+  </div>
+</section>
+</main>
+
+<div id="tip"></div>
+
+<script>
+var CT_DATA = {};
+const HUES = [212,25,145,265,95,330,55,185,300,0,240,70];
+const SCOPE_LETTER = {environmental:"E", health:"H", labour:"L", safety:"S"};
+const BINDS = ["mandatory","hortatory","aspirational"];
+const S = { tab:"compare", ds:null, type:null, a:null, b:null, sel:null, tA:null, tB:null };
+let INDEX = null, DS = null, T = null, TD = null;   // dataset rec, type rec, type data
+let layers = { mark:true, id:true, st:true, co:true, schema:true };
+const TP = () => DS && DS.mode === "treaty_pairs";
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+const hue = (i, a) => `oklch(62% 0.16 ${HUES[i % HUES.length]} / ${a ?? 1})`;
+const fmt = n => (n ?? 0).toLocaleString("en");
+
+function loadScript(file){
+  return new Promise((res, rej) => {
+    const s = document.createElement("script");
+    s.src = "data/" + file; s.onload = res; s.onerror = () => rej(new Error("cannot load " + file));
+    document.head.appendChild(s);
+  });
+}
+
+// ---------- state <-> URL hash ----------
+function readHash(){
+  const h = new URLSearchParams(location.hash.replace(/^#/, ""));
+  for (const k of ["tab","ds","type","a","b"]) if (h.get(k)) S[k] = h.get(k);
+}
+function writeHash(){
+  const h = new URLSearchParams();
+  h.set("tab", S.tab); h.set("ds", S.ds);
+  if (S.type) h.set("type", T ? T.slug : S.type);
+  if (S.a) h.set("a", S.a); if (S.b) h.set("b", S.b);
+  history.replaceState(null, "", "#" + h.toString());
+}
+
+// ---------- dataset / type loading ----------
+async function selectDataset(id){
+  DS = INDEX.datasets.find(d => d.id === id) || INDEX.datasets[0];
+  S.ds = DS.id;
+  $("runinfo").textContent = `${DS.generation_model || ""} · prompt ${DS.prompt_version || ""} · ${DS.embedding_model || ""}`;
+  fill($("type"), DS.types.map(t => [t.slug, t.key]), S.type);
+  await selectType($("type").value);
+  $("tabTemporal").disabled = !DS.nls;
+}
+async function selectType(slug){
+  T = DS.types.find(t => t.slug === slug) || DS.types[0];
+  S.type = T.slug;
+  const key = DS.id + "/" + T.slug;
+  if (!CT_DATA[key]) { $("stats").innerHTML = '<span class="stat">loading…</span>'; await loadScript(T.file); }
+  TD = CT_DATA[key];
+  if (!TD.byPair){
+    TD.byPair = {};
+    TD.pairs.forEach(p => { TD.byPair[p.a + "|" + p.b] = {p, flip:false}; TD.byPair[p.b + "|" + p.a] = {p, flip:true}; });
+    TD.byTreaty = {};
+    for (const [id, a] of Object.entries(TD.articles)) (TD.byTreaty[a.treaty] = TD.byTreaty[a.treaty] || []).push(id);
+    for (const ids of Object.values(TD.byTreaty)) ids.sort((x, y) => String(TD.articles[x].art).localeCompare(String(TD.articles[y].art), "en", {numeric:true}));
+    TD.treaties = Object.keys(TD.byTreaty).sort((x, y) => x.localeCompare(y));
+  }
+  $("lySchemaWrap").classList.toggle("hidden", !T.schema);
+  $("exWrap").classList.toggle("hidden", !(T.schema && DS.nls && DS.nls.examples));
+  if (T.schema && DS.nls) fillExamples();
+  $("typeLab").textContent = TP() ? "Treaty pair" : "Clause type";
+  ["trAWrap", "arAWrap", "trBWrap", "arBWrap", "rnd"].forEach(id => $(id).classList.toggle("hidden", TP()));
+  $("apWrap").classList.toggle("hidden", !TP()); $("aplist").classList.toggle("hidden", !TP());
+  if (!TD.articles[S.a] || !TD.articles[S.b] || !TD.byPair[S.a + "|" + S.b] && TP() || TD.articles[S.a].treaty === TD.articles[S.b].treaty){
+    const first = TD.pairs[0]; S.a = first.a; S.b = first.b;
+  }
+  fillSelectors();
+  render();
+}
+function fill(sel, opts, value){
+  sel.innerHTML = opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
+  if (value !== undefined && value !== null && [...sel.options].some(o => o.value === value)) sel.value = value;
+}
+function artLabel(id){ const a = TD.articles[id]; return `art. ${a.art}${a.title ? " · " + a.title : ""}`; }
+function fillSelectors(){
+  const A = TD.articles[S.a], B = TD.articles[S.b];
+  if (TP()){
+    const rec = TD.byPair[S.a + "|" + S.b];
+    const lab = p => { const a = TD.articles[p.a], b = TD.articles[p.b]; return `art. ${a.art} ${a.title} ↔ art. ${b.art} ${b.title} · ${p.ct}`; };
+    fill($("ap"), TD.pairs.map(p => [p.a + "|" + p.b, lab(p)]), rec ? rec.p.a + "|" + rec.p.b : null);
+    const tp = T.tp, tA = TD.articles[TD.pairs[0].a].treaty, tB = TD.articles[TD.pairs[0].b].treaty;
+    const un = (name, n, al, list) => `<b>${esc(name)}</b>: ${n} articles, ${al} aligned` + (list.length ? `, no aligned counterpart for art. ${list.map(esc).join(", ")}` : "");
+    $("aplist").innerHTML = `${TD.pairs.length} article pairs in treaty order (${tp.by_label} by article label, ${tp.by_title} by title). ` +
+      un(tA, tp.articles_a, tp.aligned_a, tp.unaligned_a) + " · " + un(tB, tp.articles_b, tp.aligned_b, tp.unaligned_b) +
+      `. Columns follow the selected orientation${rec && rec.flip ? " (swapped)" : ""}.`;
+    return;
+  }
+  const opts = TD.treaties.map(t => [t, t]);
+  fill($("trA"), opts, A.treaty); fill($("trB"), opts, B.treaty);
+  const idsA = TD.byTreaty[A.treaty], idsB = TD.byTreaty[B.treaty];
+  fill($("arA"), idsA.map(id => [id, artLabel(id)]), S.a); $("arAWrap").classList.toggle("hidden", idsA.length < 2);
+  fill($("arB"), idsB.map(id => [id, artLabel(id)]), S.b); $("arBWrap").classList.toggle("hidden", idsB.length < 2);
+}
+function fillExamples(){
+  const ex = DS.nls.examples;
+  const lab = e => {
+    const a = TD.articles[e.a], b = TD.articles[e.b];
+    return `${a ? a.treaty : e.a} vs ${b ? b.treaty : e.b} · {${(e.scope||[]).map(s => SCOPE_LETTER[s]).join("")}} ${e.bind} · ${e.um} unmatched, ${e.ni} differing, ${e.id} identical`;
+  };
+  fill($("ex"), [["", "— pick —"]].concat(ex.map(e => [e.a + "|" + e.b, lab(e)])), "");
+}
+
+// ---------- pair view ----------
+function currentPair(){
+  const rec = TD.byPair[S.a + "|" + S.b];
+  if (!rec) return null;
+  const p = rec.p, f = rec.flip;
+  return {
+    id: p.id, flip: f, L: S.a, R: S.b,
+    ident: p.ident.map(([i, j]) => f ? [j, i] : [i, j]),
+    m: p.m.map(m => { const an = m.k ? TD.an[m.k] : null;
+          return { i: f ? m.j : m.i, j: f ? m.i : m.j, sc: m.sc, agr: m.agr, k: m.k, ni: !!m.ni, an }; })
+        .filter(m => !notComparable(m.an))   // dropped from the view: shown as plain text, no marker
+        .sort((x, y) => x.i - y.i),
+    uL: f ? p.ub : p.ua, uR: f ? p.ua : p.ub,
+  };
+}
+// not comparable: model says different meaning and none of its quotes passed the checks
+// (no contrast group valid or allowed-absence, and no grounding quote on either side
+// passes; two empty grounding lists do not ground); matched by score only
+const notComparable = an => !!an && !an.err && an.sm === false && !an.co.some(g => g.st !== "invalid") && !(an.g && an.g.gr);
+// side of the analysis that corresponds to the left column
+const sideOf = (v, col) => (col === "L") !== v.flip ? "a" : "b";
+const okSpan = sp => sp && !sp.emp && sp.s !== undefined && (sp.p || !INDEX.highlight_requires_pass);
+
+// ---------- word diff (mechanical string equality) ----------
+// Tokens are maximal non-space runs compared as exact strings; no normalization.
+function tokens(text){ const out = []; const re = /\S+/g; let m; while ((m = re.exec(text))) out.push({ w: m[0], s: m.index, e: m.index + m[0].length }); return out; }
+function diffTokens(tA, tB){
+  const A = tokens(tA), B = tokens(tB), n = A.length, m = B.length;
+  const L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i].w === B[j].w ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  let i = 0, j = 0;
+  while (i < n && j < m){
+    if (A[i].w === B[j].w){ A[i].eq = true; B[j].eq = true; i++; j++; }
+    else if (L[i + 1][j] >= L[i][j + 1]) i++;
+    else j++;
+  }
+  return [A, B];
+}
+// colour marks for one sentence of a matched pair, offsets relative to the sentence
+function pairMarks(tThis, tOther, an, side, tag){
+  const marks = [];
+  const [D] = diffTokens(tThis, tOther);
+  const sm = an && !an.err ? an.sm : null;
+  // base layer: the whole matched sentence is grey; contrast groups and stylistic runs paint over it
+  if (layers.id) marks.push({ s: 0, e: tThis.length, cls: "hl-id" });
+  if (sm === true && layers.st){
+    let run = null;
+    D.forEach(t => { if (t.eq){ if (run) marks.push(run); run = null; } else if (run) run.e = t.e; else run = { s: t.s, e: t.e, cls: "hl-st" }; });
+    if (run) marks.push(run);
+  }
+  if (an && !an.err){
+    // a group is highlighted only when it passed as a whole (valid, or one side deliberately empty);
+    // an invalid group would otherwise show on one side only
+    const okGroup = g => g.st === "valid" || g.st === "allowed_absence";
+    an.co.forEach((g, gi) => {
+      if (!okGroup(g)) return;
+      const sp = g[side]; if (!okSpan(sp)) return;
+      const kind = g.k || (an.sm ? "stylistic" : "meaning");   // kind missing: fall back to the verdict
+      if (kind === "meaning" && layers.co) marks.push({ s: sp.s, e: sp.e, cls: "hl-co", g: tag(`co:${gi}`) });
+      if (kind === "stylistic" && layers.st) marks.push({ s: sp.s, e: sp.e, cls: "hl-st", g: tag(`co:${gi}`) });
+    });
+  }
+  return marks;
+}
+
+// ---------- layered rendering ----------
+function renderText(text, marks, badges){
+  const cuts = new Set([0, text.length]);
+  marks.forEach(m => { if (m.s < m.e){ cuts.add(m.s); cuts.add(m.e); } });
+  Object.keys(badges).forEach(k => cuts.add(+k));
+  const pos = [...cuts].filter(p => p >= 0 && p <= text.length).sort((a, b) => a - b);
+  let out = "";
+  for (let i = 0; i < pos.length - 1; i++){
+    const s = pos[i], e = pos[i + 1];
+    if (badges[s]) out += badges[s];
+    const seg = esc(text.slice(s, e));
+    const here = marks.filter(m => m.s <= s && m.e >= e);
+    if (!here.length){ out += `<span>${seg}</span>`; continue; }
+    const cls = [...new Set(here.map(m => m.cls).filter(Boolean))].join(" ");
+    const mi = here.find(m => m.mi !== undefined);
+    const g = here.find(m => m.g);
+    const sc = here.find(m => m.sc);
+    const tips = here.filter(m => m.tip).map(m => m.tip).join("<hr style='border:none;border-top:1px solid var(--grid)'>");
+    out += `<span class="${cls}${mi && S.sel && S.sel.mi === mi.mi && !g ? "" : ""}"` +
+      (sc ? ` style="--sc:${sc.sc}"` : "") +
+      (mi ? ` data-mi="${mi.mi}"` : "") + (g ? ` data-g="${g.g}"` : "") +
+      (tips ? ` data-tip="${esc(tips)}"` : "") + `>${seg}</span>`;
+  }
+  if (badges[text.length]) out += badges[text.length];
+  return out;
+}
+
+function columnMarks(v, col){
+  const id = col === "L" ? v.L : v.R, art = TD.articles[id];
+  const marks = [], badges = {};
+  const badge = (pos, html) => { badges[pos] = (badges[pos] || "") + html; };
+  const other = TD.articles[col === "L" ? v.R : v.L];
+  v.m.forEach((m, mi) => {
+    const si = col === "L" ? m.i : m.j, sj = col === "L" ? m.j : m.i;
+    const sent = art.sents[si], sentO = other.sents[sj];
+    marks.push({ s: sent.s, e: sent.e, mi, cls: "sm" });
+    const verdict = !m.an ? "no analysis" : m.an.err ? "parse error" : m.an.sm ? "same meaning" : "different meaning";
+    if (layers.mark) badge(sent.s, `<span class="pm${S.sel && S.sel.mi === mi ? " on" : ""}" style="--c:${hue(mi)}" data-mi="${mi}" title="matched pair ${mi + 1}${m.ni ? " (near-identical)" : ""}: ${verdict}, cosine ${m.sc.toFixed(3)}">${mi + 1}</span>`);
+    const side = sideOf(v, col);
+    pairMarks(art.text.slice(sent.s, sent.e), other.text.slice(sentO.s, sentO.e), m.an, side, k => `${mi}:${k}`)
+      .forEach(x => marks.push({ ...x, s: sent.s + x.s, e: sent.s + x.e, mi }));
+  });
+  v.ident.forEach(([i, j]) => {
+    const sent = art.sents[col === "L" ? i : j];
+    if (layers.id) marks.push({ s: sent.s, e: sent.e, cls: "hl-id" });
+    if (layers.mark) badge(sent.s, `<span class="pm id" title="identical sentence on both sides (exact string equality)">=</span>`);
+  });
+  schemaMarks(art).forEach(x => marks.push(x));
+  return { marks, badges };
+}
+
+// Evidence-span underlines of the schema layer; also used when no text-layer pair exists.
+function schemaMarks(art){
+  const marks = [];
+  if (!(T.schema && layers.schema && art.ev)) return marks;
+  const ev = art.ev;
+  const add = (dim, item) => item.spans.forEach(sp => {
+    if (!okSpan(sp)) return;
+    const chk = (sp.v === "exact" ? "verbatim" : sp.v === "none" ? "not verbatim" : "verbatim (" + sp.v + ")") + (sp.nd ? "" : ", degenerate");
+    const tip = `<b>${dim}: ${esc(item.label)} (${chk})</b>${esc(item.rationale)}`;
+    if (dim === "bindingness") marks.push({ s: sp.s, e: sp.e, cls: "ev-bind", tip });
+    else marks.push({ s: sp.s, e: sp.e, cls: "ev-scope", sc: `var(--${item.label})`, tip });
+  });
+  (ev.scope.items || []).forEach(it => add("scope", it));
+  (ev.bind.items || []).forEach(it => add("bindingness", it));
+  return marks;
+}
+
+function schemaPanel(art){
+  if (!T.schema) return "";
+  const scope = art.scope || [], bind = art.bind;
+  let html = `<div class="chips">` + scope.map(s => `<span class="vchip" style="border-color:var(--${s})">${s}</span>`).join("") +
+    (bind ? `<span class="vchip" style="border-color:var(--bind)">${esc(bind)}</span>` : "") + `<span class="note">gold values (IV study)</span></div>`;
+  if (!art.ev) return html + `<p class="note">No evidence record for this clause.</p>`;
+  // Only spans that are NOT underlined are listed: failing checks, empty, or a parse error.
+  const row = (dim, block) => {
+    if (block.err) return `<li><span class="lab">${dim}</span>: <span class="bad">evidence parse error</span></li>`;
+    return block.items.map(it => {
+      const bad = it.spans.filter(sp => !sp.p).map(sp => sp.emp ? `<div class="bad">empty quote</div>` :
+        `<div class="bad">not underlined: “${esc(sp.q)}” (${sp.v === "none" ? "not verbatim" : sp.nd ? "verbatim " + sp.v : "degenerate"})</div>`).join("");
+      return bad || it.spans.length === 0 ? `<li><span class="lab">${dim}: ${esc(it.label)}</span>${bad || `<div class="bad">no span</div>`}</li>` : "";
+    }).join("");
+  };
+  const rows = row("scope", art.ev.scope) + row("bindingness", art.ev.bind);
+  return html + (rows ? `<ul class="evlist">${rows}</ul>` : "");
+}
+
+function schemaLegend(){
+  if (!(T.schema && layers.schema)) return "";
+  const L = (sw, txt) => `<div class="lg"><span class="lsw">${sw}</span><span>${txt}</span></div>`;
+  return L(`<span class="ev-scope" style="--sc:var(--environmental)">scope</span>`, `scope evidence span; hover for the rationale`) +
+    L(`<span class="ev-bind">bindingness</span>`, `bindingness evidence span; hover for the rationale`);
+}
+
+function render(){
+  writeHash();
+  const v = currentPair();
+  const A = TD.articles[S.a], B = TD.articles[S.b];
+  const head = (art) => `<h2>${art.link ? `<a href="${esc(art.link)}" target="_blank" rel="noopener">${esc(art.treaty)}</a>` : esc(art.treaty)}</h2>
+    <div class="meta">art. ${esc(art.art)}${art.title ? " · " + esc(art.title) : ""}${art.year ? " · " + art.year : ""}${art.code ? " · " + esc(art.code) : ""}</div>`;
+  if (!v){
+    const why = A.treaty === B.treaty ? "Two articles of the same treaty are never paired." : "No text-layer pair for this selection; schema layer only.";
+    $("stats").innerHTML = `<span class="stat warn">${why}</span>`;
+    $("pa").innerHTML = head(A) + schemaPanel(A) + `<div class="text" data-col="L">${renderText(A.text, schemaMarks(A), {})}</div>`;
+    $("pb").innerHTML = head(B) + schemaPanel(B) + `<div class="text" data-col="R">${renderText(B.text, schemaMarks(B), {})}</div>`;
+    $("legend").innerHTML = schemaLegend();
+    hideDetail(false); $("detail").classList.add("hidden"); $("split").classList.add("hidden"); return;
+  }
+  $("detail").classList.remove("hidden"); $("split").classList.remove("hidden");
+  ["L", "R"].forEach(col => {
+    const art = TD.articles[col === "L" ? v.L : v.R];
+    const { marks, badges } = columnMarks(v, col);
+    $(col === "L" ? "pa" : "pb").innerHTML = head(art) + schemaPanel(art) + `<div class="text" data-col="${col}">${renderText(art.text, marks, badges)}</div>`;
+  });
+  const withAn = v.m.filter(m => m.an && !m.an.err);
+  const nErr = v.m.filter(m => m.an && m.an.err).length, nNone = v.m.filter(m => !m.an).length;
+  const nCf = withAn.filter(m => m.an.cf).length;
+  $("stats").innerHTML = [
+    nErr ? `<span class="stat warn"><em>${nErr}</em> pair${nErr > 1 ? "s" : ""} with a parse error</span>` : "",
+    nNone ? `<span class="stat warn"><em>${nNone}</em> pair${nNone > 1 ? "s" : ""} without analysis</span>` : "",
+    nCf ? `<span class="stat"><em>${nCf}</em> with consistency flags</span>` : "",
+  ].join("");
+  const L = (sw, txt) => `<div class="lg"><span class="lsw">${sw}</span><span>${txt}</span></div>`;
+  $("legend").innerHTML =
+    L(`<span class="hl-co">relevant difference</span>`, `a meaning difference proposed by the model`) +
+    L(`<span class="hl-st">stylistic</span>`, `wording differs, same meaning`) +
+    L(`<span class="hl-id">grey</span>`, `matched or identical, no difference flagged (not proof of equal text)`) +
+    L(`<span>plain</span>`, `not paired with any sentence, not analysed`) +
+    schemaLegend();
+  if (S.sel) showDetail(S.sel.mi, S.sel.g, false); else hideDetail(false);
+  applySel();
+}
+
+// ---------- interaction ----------
+function applySel(){
+  document.querySelectorAll(".sel").forEach(e => e.classList.remove("sel"));
+  document.querySelectorAll(".pm.on").forEach(e => e.classList.remove("on"));
+  if (!S.sel) return;
+  if (S.sel.g) document.querySelectorAll(`[data-g="${CSS.escape(S.sel.g)}"]`).forEach(e => e.classList.add("sel"));
+  document.querySelectorAll(`.pm[data-mi="${S.sel.mi}"]`).forEach(e => e.classList.add("on"));
+}
+function hover(mi, on){
+  document.querySelectorAll(`.text [data-mi="${mi}"]`).forEach(e => e.classList.toggle("hov", on));
+  document.querySelectorAll(".text").forEach(e => e.classList.toggle("dim", on));
+}
+document.addEventListener("mouseover", ev => {
+  const t = ev.target.closest("[data-mi]"); if (t && t.closest(".text")) hover(t.dataset.mi, true);
+  const tp = ev.target.closest("[data-tip]"); if (tp){ $("tip").innerHTML = tp.dataset.tip; $("tip").style.display = "block"; }
+});
+document.addEventListener("mouseout", ev => {
+  const t = ev.target.closest("[data-mi]"); if (t && t.closest(".text")) hover(t.dataset.mi, false);
+  if (ev.target.closest("[data-tip]")) $("tip").style.display = "none";
+});
+document.addEventListener("mousemove", ev => {
+  const tip = $("tip"); if (tip.style.display !== "block") return;
+  const x = Math.min(ev.clientX + 14, innerWidth - 420), y = ev.clientY + 16 > innerHeight - 160 ? ev.clientY - 100 : ev.clientY + 16;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+});
+document.addEventListener("click", ev => {
+  const t = ev.target.closest("[data-mi]"); if (!t || !t.closest("#compare")) return;
+  const mi = +t.dataset.mi, g = t.dataset.g || null;
+  S.sel = { mi, g };
+  showDetail(mi, g, true);
+  applySel();
+  if (g){
+    const col = t.closest(".text").dataset.col, other = col === "L" ? "R" : "L";
+    const c = document.querySelector(`.text[data-col="${other}"] [data-g="${CSS.escape(g)}"]`);
+    if (c) c.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+});
+
+// ---------- detail sheet ----------
+function wordDiff(a, b){
+  const [A, B] = diffTokens(a, b);
+  const da = A.map(t => t.eq ? esc(t.w) : `<span class="w-del">${esc(t.w)}</span>`);
+  const db = B.map(t => t.eq ? esc(t.w) : `<span class="w-add">${esc(t.w)}</span>`);
+  return [da.join(" "), db.join(" ")];
+}
+function spanCell(sp, st){
+  if (!sp || sp.emp) return `<span class="abs">empty (model-proposed absence)</span>`;
+  const bits = [sp.v === "exact" ? "verbatim" : sp.v === "none" ? "not verbatim" : "verbatim (" + sp.v + ")", sp.nd ? "non-degenerate" : "degenerate"];
+  return `<span class="q">“${esc(sp.q)}”</span> <span class="${sp.p ? "ok" : "no"}">${bits.join(", ")}</span>`;
+}
+let showDiff = false, showMore = false;
+function showDetail(mi, g, open){
+  const v = currentPair(); if (!v) return;
+  const m = v.m[mi]; if (!m) return;
+  const an = m.an;
+  const artL = TD.articles[v.L], artR = TD.articles[v.R];
+  const sL = artL.sents[m.i], sR = artR.sents[m.j];
+  const tL = artL.text.slice(sL.s, sL.e), tR = artR.text.slice(sR.s, sR.e);
+  // the analysis names its sides A and B in the stored orientation
+  const aIsLeft = !v.flip;
+  const artA = aIsLeft ? artL : artR, artB = aIsLeft ? artR : artL;
+  const tA = aIsLeft ? tL : tR, tB = aIsLeft ? tR : tL;
+  const sA = aIsLeft ? sL : sR, sB = aIsLeft ? sR : sL;
+  const verdict = an && !an.err ? (an.sm ? `<span class="chip sm-yes">same meaning</span>` : `<span class="chip sm-no">different meaning</span>`) : an ? `<span class="chip">parse error</span>` : `<span class="chip">no analysis</span>`;
+  const tagLine = (lab, s) => (s.kw || s.l4) ? `<div class="kv"><b>${lab} tags</b> (withheld from the prompt): ${(s.kw || []).map(k => `<span class="chip">${esc(k)}</span>`).join(" ")}${s.l4 ? ` <span class="note">L4: ${esc(s.l4.join(", "))}</span>` : ""}</div>` : "";
+  let rec = "";
+  if (an && an.kw && an.kw.diff.length){
+    rec = `<div class="kv"><b>Keyword recovery</b> (differing keywords, recovered when the explanation names them): ` +
+      an.kw.diff.map(k => `<span class="chip kw${an.kw.rec.includes(k) ? " rec" : ""}">${esc(k)}</span>`).join(" ") + `</div>`;
+  }
+  const [dA, dB] = showDiff ? wordDiff(tA, tB) : ["", ""];
+  // grounding: one dashed underline per passing quote on this side (quotes are not paired across sides)
+  const gmarks = side => an && !an.err && an.g ? an.g[side].map((sp, i) => okSpan(sp) ? { s: sp.s, e: sp.e, cls: "hl-g", g: `g:${side}:${i}` } : null).filter(Boolean) : [];
+  const mk = (t, o, side) => renderText(t, pairMarks(t, o, an, side, k => k).concat(gmarks(side)), {});
+  let body = `<button class="btn close" onclick="hideDetail(true)">clear selection</button>
+    <div class="chips"><span class="chip b">pair ${mi + 1}</span>${verdict}</div>`;
+  body += `<div class="mpgrid">
+      <div class="sent"><span class="lab">${esc(artA.treaty)} (${aIsLeft ? "left" : "right"})</span>${showDiff ? dA : mk(tA, tB, "a")}</div>
+      <div class="sent"><span class="lab">${esc(artB.treaty)} (${aIsLeft ? "right" : "left"})</span>${showDiff ? dB : mk(tB, tA, "b")}</div>
+    </div>`;
+  if (an && !an.err){
+    body += `<div class="dhead">Explanation</div><div class="ex">${esc(an.ex) || "<i>empty explanation</i>"}</div>`;
+  } else if (an && an.err){
+    body += `<p class="warn">The model output for this pair could not be parsed; shown without explanation or model highlights.</p>`;
+  } else {
+    body += `<p class="note">No generated analysis for this matched pair in this dataset.</p>`;
+  }
+  // secondary: diagnostics, collapsed by default
+  let more = `<div class="chips"><span class="chip">cosine ${m.sc.toFixed(3)}</span>` +
+    (m.ni ? `<span class="chip ni" title="cosine above the identical threshold but not string-equal; analysed like any matched pair">near-identical</span>` : "") +
+    (m.agr ? `<span class="chip">keyword agreement: ${esc(m.agr)}</span>` : "") +
+    (an && !an.err ? `<span class="chip">${esc(DS.generation_model)} · prompt ${esc(DS.prompt_version)}</span>` : "") +
+    `<button class="btn" onclick="toggleDiff()">${showDiff ? "hide" : "show"} word diff</button></div>`;
+  if (an && an.cf) more += `<p class="warn">Consistency flags: ${an.cf.map(esc).join(", ")}. The explanation and the returned groups do not fully agree; shown as generated.</p>`;
+  more += `<div class="mpgrid">${tagLine("A", sA)}${tagLine("B", sB)}</div>${rec}`;
+  if (an && !an.err){
+    more += `<div class="dhead">Quotes and checks <span class="note" style="text-transform:none;letter-spacing:0">(contrast <span class="hl-co">meaning</span> / <span class="hl-st">stylistic</span>; <span class="hl-g">grounding</span> quotes dashed underline, listed per side and not paired across sides; only quotes passing the mechanical checks are highlighted)</span></div>
+      <table class="checks"><tr><th>group</th><th>kind</th><th>A</th><th>B</th><th>status</th></tr>`;
+    const st = s => s === "valid" ? `<span class="ok">valid</span>` : s === "allowed_absence" ? `<span class="abs">one side absent (allowed; a model-proposed absence, not verified)</span>` : `<span class="no">invalid</span>`;
+    const kd = g => g.k ? `<span class="k-${g.k}">${g.k}</span>` : `<span class="no">missing</span>`;
+    an.co.forEach((x, i) => more += `<tr><td>contrast ${i + 1}</td><td>${kd(x)}</td><td>${spanCell(x.a)}</td><td>${spanCell(x.b)}</td><td>${st(x.st)}</td></tr>`);
+    if (!an.co.length) more += `<tr><td colspan="5" class="abs">no contrast groups returned</td></tr>`;
+    if (an.g){
+      const gst = an.g.st === "empty" ? `<span class="abs">both lists empty (nothing grounds the explanation)</span>` : an.g.st === "valid" ? `<span class="ok">valid (every quote passes)</span>` : an.g.st === "partial" ? `<span class="abs">partial (some quotes pass)</span>` : `<span class="no">invalid (no quote passes)</span>`;
+      const list = q => q.length ? q.map(sp => `<div>${spanCell(sp)}</div>`).join("") : `<span class="abs">empty list</span>`;
+      more += `<tr><td>grounding (${an.g.a.length} + ${an.g.b.length} quotes)</td><td></td><td>${list(an.g.a)}</td><td>${list(an.g.b)}</td><td>${gst}</td></tr>`;
+    }
+    more += `</table>`;
+  }
+  body += `<details class="more"${showMore ? " open" : ""} ontoggle="showMore=this.open"><summary>Details: similarity score, tags, quote checks, word diff</summary>${more}</details>`;
+  $("detailInner").innerHTML = body;
+}
+function toggleDiff(){ showDiff = !showDiff; if (S.sel) showDetail(S.sel.mi, S.sel.g, true); }
+function hideDetail(clear){
+  $("detailInner").innerHTML = `<p class="ph">Pair detail. Click a numbered marker or a highlighted span above to show the explanation, the two sentences and the quote checks here.</p>`;
+  if (clear){ S.sel = null; applySel(); }
+}
+
+// ---------- temporal view ----------
+let tSel = null;
+function scopeKey(sc){ return (sc || []).map(s => SCOPE_LETTER[s] || "?").sort().join("") || "∅"; }
+function renderTemporal(){
+  if (!DS.nls) return;
+  const cl = DS.nls.clauses.filter(c => c.year);
+  const years = [...new Set(cl.map(c => c.year))].sort((a, b) => a - b);
+  const y0 = years[0], y1 = years[years.length - 1];
+  const yrs = []; for (let y = y0; y <= y1; y++) yrs.push(y);
+  // scope combos by first appearance
+  const combos = {};
+  cl.forEach(c => { const k = scopeKey(c.scope); (combos[k] = combos[k] || { k, first: c.year, n: 0, by: {} }); combos[k].first = Math.min(combos[k].first, c.year); combos[k].n++; combos[k].by[c.year] = (combos[k].by[c.year] || 0) + 1; });
+  const rows = Object.values(combos).sort((a, b) => a.first - b.first || b.n - a.n);
+  const cw = 26, rh = 26, left = 70, top = 24;
+  const W = left + yrs.length * cw + 10, H = top + rows.length * rh + 10;
+  let svg = `<svg width="${W}" height="${H}">`;
+  yrs.forEach((y, xi) => { if (y % 2 === 0) svg += `<text x="${left + xi * cw + cw / 2}" y="14" text-anchor="middle">${y}</text>`; });
+  rows.forEach((r, ri) => {
+    const y = top + ri * rh + rh / 2;
+    svg += `<text x="${left - 8}" y="${y + 4}" text-anchor="end">{${r.k}} <tspan fill="var(--muted)">${r.n}</tspan></text><line x1="${left}" x2="${W - 10}" y1="${y}" y2="${y}" stroke="var(--grid)"/>`;
+    yrs.forEach((yr, xi) => {
+      const n = r.by[yr]; if (!n) return;
+      const on = tSel && tSel.kind === "scope" && tSel.k === r.k && tSel.year === yr;
+      svg += `<g class="bub${on ? " on" : ""}" data-kind="scope" data-k="${r.k}" data-year="${yr}"><circle cx="${left + xi * cw + cw / 2}" cy="${y}" r="${3 + 3.2 * Math.sqrt(n)}" fill="var(--accent)" fill-opacity=".55" stroke="none"/><title>{${r.k}} ${yr}: ${n}</title></g>`;
+    });
+  });
+  svg += `</svg>`;
+  $("scopeChart").innerHTML = svg;
+  $("scopeInfo").innerHTML = `E = environmental, H = health, L = labour, S = safety. Rows ordered by first appearance; bubble area scales with the count. <b>${cl.length}</b> clauses, ${y0}–${y1}.`;
+  // bindingness stacked bars
+  const byY = {}; cl.forEach(c => { byY[c.year] = byY[c.year] || {}; byY[c.year][c.bind] = (byY[c.year][c.bind] || 0) + 1; });
+  const maxN = Math.max(...yrs.map(y => Object.values(byY[y] || {}).reduce((a, b) => a + b, 0)));
+  const bh = 120, bw = 26, bl = 34, bt = 10;
+  const BW = bl + yrs.length * bw + 10, BH = bt + bh + 24;
+  let b = `<svg width="${BW}" height="${BH}">`;
+  [0, Math.ceil(maxN / 2), maxN].forEach(n => { const yy = bt + bh - bh * n / maxN; b += `<text x="${bl - 6}" y="${yy + 4}" text-anchor="end">${n}</text><line x1="${bl}" x2="${BW - 10}" y1="${yy}" y2="${yy}" stroke="var(--grid)"/>`; });
+  yrs.forEach((y, xi) => {
+    let acc = 0;
+    BINDS.forEach(k => {
+      const n = (byY[y] || {})[k] || 0; if (!n) return;
+      const h = bh * n / maxN, yy = bt + bh - bh * (acc + n) / maxN; acc += n;
+      const on = tSel && tSel.kind === "bind" && tSel.k === k && tSel.year === y;
+      b += `<rect class="bar${on ? " on" : ""}" data-kind="bind" data-k="${k}" data-year="${y}" x="${bl + xi * bw + 3}" y="${yy}" width="${bw - 6}" height="${h}" fill="var(--${k})"><title>${k} ${y}: ${n}</title></rect>`;
+    });
+    if (y % 2 === 0) b += `<text x="${bl + xi * bw + bw / 2}" y="${bt + bh + 16}" text-anchor="middle">${y}</text>`;
+  });
+  b += `</svg>`;
+  $("bindChart").innerHTML = b;
+  const tot = {}; cl.forEach(c => tot[c.bind] = (tot[c.bind] || 0) + 1);
+  $("bindInfo").innerHTML = BINDS.map(k => `<span class="vchip" style="border-color:var(--${k})">${k} <small>${tot[k] || 0}</small></span>`).join(" ");
+  renderClauseList();
+}
+function renderClauseList(){
+  const el = $("tlist");
+  if (!tSel){ el.innerHTML = `<h2>Clauses</h2><p class="note">Select a bubble or a bar segment.</p>` + openRow(); return; }
+  const cl = DS.nls.clauses.filter(c => c.year === tSel.year && (tSel.kind === "scope" ? scopeKey(c.scope) === tSel.k : c.bind === tSel.k));
+  const title = tSel.kind === "scope" ? `scope {${tSel.k}} in ${tSel.year}` : `${tSel.k} in ${tSel.year}`;
+  let html = `<h2>Clauses: ${esc(title)} (${cl.length})</h2>` + openRow() + `<table>`;
+  cl.forEach(c => {
+    const dis = c.id ? "" : " disabled";
+    html += `<tr><td>${esc(c.treaty)} art. ${esc(c.art)}<br><span class="note">{${scopeKey(c.scope)}} ${esc(c.bind)}${c.id ? "" : " · not in the BIT corpus, no pair data"}</span></td>
+      <td style="white-space:nowrap"><button class="btn${S.tA === c.id ? " set" : ""}" data-set="A" data-id="${esc(c.id || "")}"${dis}>A</button><button class="btn${S.tB === c.id ? " set" : ""}" data-set="B" data-id="${esc(c.id || "")}"${dis}>B</button></td></tr>`;
+  });
+  el.innerHTML = html + `</table>`;
+}
+function openRow(){
+  const nm = id => { const t = DS.types.find(t => t.schema); const a = t && t.articles.find(x => x.id === id); return a ? `${a.treaty} art. ${a.art}` : "—"; };
+  return `<div class="kv" style="margin:4px 0 8px"><b>A:</b> ${esc(nm(S.tA))} · <b>B:</b> ${esc(nm(S.tB))} <button class="btn primary" id="openPair"${S.tA && S.tB ? "" : " disabled"}>Open in comparison</button></div>`;
+}
+$("temporal").addEventListener("click", ev => {
+  const g = ev.target.closest("[data-kind]");
+  if (g){ tSel = { kind: g.dataset.kind, k: g.dataset.k, year: +g.dataset.year }; renderTemporal(); return; }
+  const b = ev.target.closest("[data-set]");
+  if (b && b.dataset.id){ if (b.dataset.set === "A") S.tA = b.dataset.id; else S.tB = b.dataset.id; renderClauseList(); return; }
+  if (ev.target.id === "openPair" && S.tA && S.tB){
+    const t = DS.types.find(t => t.schema);
+    S.a = S.tA; S.b = S.tB; S.sel = null; setTab("compare");
+    $("type").value = t.slug; selectType(t.slug);
+  }
+});
+
+// ---------- wiring ----------
+function setTab(tab){
+  S.tab = tab;
+  $("tabCompare").classList.toggle("on", tab === "compare"); $("tabTemporal").classList.toggle("on", tab === "temporal");
+  $("compare").classList.toggle("hidden", tab !== "compare"); $("temporal").classList.toggle("hidden", tab !== "temporal");
+  $("layers").classList.toggle("hidden", tab !== "compare");
+  if (tab === "temporal"){ hideDetail(false); renderTemporal(); }
+  writeHash();
+}
+$("tabCompare").onclick = () => setTab("compare");
+$("tabTemporal").onclick = () => setTab("temporal");
+$("ds").onchange = async e => { S.sel = null; await selectDataset(e.target.value); };
+$("type").onchange = async e => { S.sel = null; await selectType(e.target.value); };
+$("trA").onchange = e => { S.a = TD.byTreaty[e.target.value][0]; S.sel = null; fillSelectors(); render(); };
+$("trB").onchange = e => { S.b = TD.byTreaty[e.target.value][0]; S.sel = null; fillSelectors(); render(); };
+$("arA").onchange = e => { S.a = e.target.value; S.sel = null; render(); };
+$("arB").onchange = e => { S.b = e.target.value; S.sel = null; render(); };
+$("ap").onchange = e => { const [a, b] = e.target.value.split("|"); S.a = a; S.b = b; S.sel = null; fillSelectors(); render(); };
+$("rnd").onclick = () => { const p = TD.pairs[Math.floor(Math.random() * TD.pairs.length)]; S.a = p.a; S.b = p.b; S.sel = null; fillSelectors(); render(); };
+$("ex").onchange = e => { if (!e.target.value) return; const [a, b] = e.target.value.split("|"); S.a = a; S.b = b; S.sel = null; fillSelectors(); render(); };
+for (const [id, k] of [["lyMark", "mark"], ["lyId", "id"], ["lySt", "st"], ["lyCo", "co"], ["lySchema", "schema"]])
+  $(id).onchange = e => { layers[k] = e.target.checked; render(); };
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") hideDetail(true); });
+// drag handle: sets the height of the two columns; the detail panel grows with its content
+(() => {
+  const sp = $("split"), cols = document.querySelector(".cols");
+  let y0 = 0, h0 = 0;
+  const move = ev => { document.documentElement.style.setProperty("--colh", Math.max(120, h0 + ev.clientY - y0) + "px"); };
+  const up = () => { sp.classList.remove("on"); document.removeEventListener("mousemove", move); document.removeEventListener("mouseup", up); };
+  sp.addEventListener("mousedown", ev => { y0 = ev.clientY; h0 = cols.getBoundingClientRect().height; sp.classList.add("on"); document.addEventListener("mousemove", move); document.addEventListener("mouseup", up); ev.preventDefault(); });
+  sp.addEventListener("dblclick", () => document.documentElement.style.removeProperty("--colh"));
+})();
+
+(async function init(){
+  readHash();
+  await loadScript("index.js");
+  INDEX = CT_DATA.index;
+  fill($("ds"), INDEX.datasets.map(d => [d.id, d.label]), S.ds);
+  await selectDataset($("ds").value);
+  setTab(S.tab === "temporal" && DS.nls ? "temporal" : "compare");
+})().catch(e => { $("stats").innerHTML = `<span class="stat warn">${esc(e.message)}</span>`; console.error(e); });
+</script>

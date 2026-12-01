@@ -1,0 +1,29 @@
+# Ch 6 zero-shot evidence extraction — Qwen/Qwen3.6-35B-A3B (2026-08-18).
+# Model-comparison run against the 0816.yaml baseline
+# (Qwen3-30B-A3B-Instruct-2507). Only the model, context length and thinking
+# switch differ; prompts, temperature and max_tokens are held fixed.
+
+model: Qwen/Qwen3.6-35B-A3B
+port: 8000
+temperature: 0
+max_tokens: 1000
+
+# Qwen3.5+ are hybrid-thinking. The baseline Instruct-2507 has no thinking
+# mode, so it is disabled to keep the comparison like-for-like.
+enable_thinking: false
+
+prompts:
+  scope: scope_evidence.txt
+  bindingness: bindingness_evidence.txt
+
+server:
+  cuda_visible_devices: "0,1,2,3"
+  # Clauses are <= 266 words, so the baseline's 65536 is unnecessary and does
+  # not fit alongside a 35B model. Outputs are unaffected.
+  max_model_len: 8192
+  max_num_seqs: 256
+  tensor_parallel_size: 4
+  gpu_memory_utilization: 0.92
+
+output: evidence/evidence_zeroshot_qwen3_6_35b_a3b_0818.json
+limit: null

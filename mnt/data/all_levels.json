@@ -1,0 +1,755 @@
+{
+  "Exceptions": {
+    "Denial of benefits": {
+      "Conditions for benefit denial": [
+        "Controlled by non-party investors",
+        "Investment by non-party investors",
+        "Lack of substantial business interest",
+        "Prohibited transactions"
+      ],
+      "Denial of benefits": [
+        "Denial of benefits"
+      ]
+    },
+    "Discrimination Exception": {
+      "Discrimination Exception": [
+        "REIO Exception"
+      ]
+    },
+    "Macroeconomic Stability": {
+      "Capital controls": [
+        "Balance of payments",
+        "IMF Reference",
+        "Temporary Safeguard Measures"
+      ],
+      "Exchange rate policy exclusion": [
+        "Exchange rate policy exclusion"
+      ],
+      "Prudential regulation": [
+        "Prudential regulation"
+      ]
+    },
+    "National security": {
+      "Essential Security Interests": [],
+      "International peace and security": [
+        "International peace and security"
+      ],
+      "Public order": [
+        "Public order"
+      ],
+      "Traffic in arms": [
+        "Traffic in arms"
+      ]
+    },
+    "Non-Conforming Measures": {
+      "Non-Conforming Measures": [
+        "Non-Conforming Measures"
+      ]
+    },
+    "Public Policy Exception": {
+      "Culture": [
+        "Cultural industries",
+        "Culture Protection"
+      ],
+      "Disadvantaged people": [
+        "Disadvantaged people"
+      ],
+      "GATT XX / GATS XIV": [
+        "Animal or plant life",
+        "Compliance with laws",
+        "Exhaustible natural resources",
+        "GATT XX",
+        "Health Exception"
+      ],
+      "Natural Treasures": [
+        "National Treasures"
+      ],
+      "Prohibitions and restrictions": [
+        "Prevention of diseases"
+      ],
+      "Public order": [
+        "Public order"
+      ],
+      "Tobacco": [
+        "Tobacco"
+      ]
+    },
+    "Regional Economic Integration": {
+      "Regional Economic Integration": [
+        "Regional Economic Integration"
+      ]
+    },
+    "Sovereignty over resources": {
+      "Sovereignty over resources": [
+        "Sovereignty over resources"
+      ]
+    },
+    "General Exception Clause": {},
+    "Immunity": {}
+  },
+  "Inter-state Cooperation & Dispute Settlement": {
+    "Consultation": {
+      "Consultation": [
+        "Consultation"
+      ],
+      "Diplomatic protection": [
+        "Diplomatic protection"
+      ]
+    },
+    "Cooperation": {
+      "Facilitation": [
+        "Facilitation",
+        "Private Sector Consultation"
+      ],
+      "Mutually agreed cooperation": [
+        "Mutually agreed cooperation"
+      ]
+    },
+    "Development": {
+      "Special and differential treatment": [
+        "Considering levesl of development",
+        "National interest",
+        "Technical assistance"
+      ]
+    },
+    "Joint Commission": {
+      "Joint Commission": [
+        "Establish commission"
+      ]
+    },
+    "State-to-state Arbitration": {
+      "Inter-state dispute prevention": [
+        "Focal points inter-state",
+        "Inter-state dispute prevention",
+        "Ombudsmen inter-state"
+      ],
+      "State-to-state Arbitration": [
+        "Carve-out certain disputes",
+        "State-to-state Arbitration"
+      ]
+    },
+    "Technical Cooperation": {
+      "Technical Cooperation": [
+        "Technical Cooperation"
+      ]
+    },
+    "Relations between States": {},
+    "Special and differential treatment": {}
+  },
+  "Investor State Dispute Settlement": {
+    "Appellate Mechanism": {
+      "Appellate Mechanism": [
+        "Appellate Mechanism"
+      ]
+    },
+    "Applicable law": {
+      "Applicable law": [
+        "Applicable law"
+      ],
+      "Domestic law applicable": [
+        "Domestic law applicable",
+        "Law applicable to the investment authorisation"
+      ],
+      "International law applicable": [
+        "Treaty applicable",
+        "international law applicable"
+      ]
+    },
+    "Authoritative Interpretation": {
+      "Authoritative Interpretation": [
+        "Authoritative Interpretation"
+      ]
+    },
+    "Award": {
+      "Costs": [
+        "Costs"
+      ],
+      "Punitive damages": [
+        "Punitive damages"
+      ],
+      "Remedies": [
+        "Damages",
+        "Interests"
+      ],
+      "Restitution": [
+        "Restitution"
+      ]
+    },
+    "Conditions for Submitting Claims": {
+      "ADR": [
+        "Amicable consultations",
+        "Consultations",
+        "Dispute prevention",
+        "Focal points",
+        "Mediation",
+        "Negotiations",
+        "Ombudsmen"
+      ],
+      "Consent": [
+        "Conditions of consent",
+        "Nullification of consent"
+      ],
+      "Procedural Conditions": [
+        "Cooling-off period",
+        "Exhaustion of Local Remedies",
+        "Fork in the road",
+        "No U-turn",
+        "Notice of intent"
+      ],
+      "Standing Conditions": [
+        "Limitation period",
+        "Loss or damage"
+      ]
+    },
+    "Conduct of Arbitration Proceeding": {
+      "Allocation of Burden of Proof": [
+        "Allocation of Burden of Proof"
+      ],
+      "Comment on draft award": [
+        "Comment on draft award"
+      ],
+      "Counterclaim": [
+        "Counterclaim"
+      ]
+    },
+    "Consolidation": {
+      "Consolidation": [
+        "Consolidation"
+      ]
+    },
+    "Enforcement of an award": {
+      "Enforcement of an award": [
+        "Enforcement in the Host State",
+        "Enforcement of an award"
+      ]
+    },
+    "Experts": {
+      "Experts": [
+        "Experts"
+      ]
+    },
+    "Formation of Tribunal": {
+      "Fora": [
+        "ASEAN",
+        "Ad hoc arbitration",
+        "Arab Investment Court",
+        "Domestic courts",
+        "ICC",
+        "ICSID",
+        "ICSID Additional Facility",
+        "Investment court",
+        "UNCITRAL"
+      ],
+      "Formation of Tribunal": [
+        "Appointment",
+        "Arbitration seat",
+        "Code of Conduct",
+        "Conditions to appointment",
+        "Conflict of interest",
+        "Independence"
+      ]
+    },
+    "Interim Measures": {
+      "Interim Measures": [
+        "Interim Measures"
+      ]
+    },
+    "Jurisdictional Limitations": {
+      "Jurisdictional Limitations": [
+        "Ratione materiae",
+        "Ratione personae",
+        "Ratione temporis"
+      ]
+    },
+    "Preliminary Objections": {
+      "Preliminary Objections": [
+        "Preliminary Objections"
+      ]
+    },
+    "Third-party funding": {
+      "Third-party funding": [
+        "Third-party funding"
+      ]
+    },
+    "Third-party-participation": {
+      "Amicus curiae": [
+        "Amicus curiae"
+      ],
+      "State-party participation": [
+        "State-party participation"
+      ]
+    },
+    "Transparency in Arbitration": {
+      "Access to documents": [
+        "Access to documents"
+      ],
+      "Hearings open to the public": [
+        "Hearings open to the public"
+      ],
+      "Transparency carve-out for confidential information": [
+        "Transparency carve-out for confidential information"
+      ],
+      "Transparency in Arbitration": [
+        "Transparency in Arbitration"
+      ],
+      "UNCITRAL transparency rules": [
+        "UNCITRAL transparency rules"
+      ]
+    },
+    "Conduct of Arbitrators": {},
+    "Costs": {},
+    "Exclusion from ISDS": {},
+    "General ISDS Clause": {}
+  },
+  "Non-Protection Provisions": {
+    "Administrative procedures review": {
+      "Administrative procedures review": [
+        "Administrative procedures review"
+      ]
+    },
+    "Financial Services": {
+      "Financial Services": [
+        "Financial Services"
+      ]
+    },
+    "Investor Information and Confidentiality": {
+      "Investor Information": [
+        "Investor Information"
+      ],
+      "Investor Information Exception": [
+        "Confidential Investor Information"
+      ]
+    },
+    "Public Policy": {
+      "Environment": [
+        "Environmental Protection"
+      ],
+      "Impact assessment": [
+        "Impact assessment"
+      ],
+      "Investor obligations": [
+        "Corporate Social Responsibility (CSR)",
+        "Corruption"
+      ],
+      "Labor rights": [
+        "Labor"
+      ],
+      "Measures against Corruption": [
+        "Prevent and Combat Corruption"
+      ],
+      "Non-Derogation Obligations": [
+        "Not Lowering standards"
+      ],
+      "Right to Regulate": [],
+      "Sustainable Development": []
+    },
+    "Transparency": {
+      "Inter-state Notification": [
+        "Inter-state Notification"
+      ],
+      "Investor Requests": [
+        "Handling inquiries",
+        "Notice, comment and right of appeal"
+      ],
+      "Public Comment Procedures": [
+        "Public Comment Procedures"
+      ],
+      "Publication of laws": [
+        "Availability of information",
+        "Publication of laws",
+        "Reasonable interval",
+        "Requirement English language"
+      ],
+      "Transparency exceptions": [
+        "Transparency exceptions"
+      ]
+    },
+    "Intellectual Property": {}
+  },
+  "Preamble": {
+    "Preamble": {
+      "Development": [
+        "Economic Development",
+        "Poverty reduction",
+        "Sustainable development"
+      ],
+      "Governance": [
+        "Consumer",
+        "Corporate Social Responsibility (CSR)",
+        "Corruption",
+        "Culture",
+        "Health",
+        "Human rights",
+        "Labor",
+        "Right to regulate"
+      ],
+      "International Relations": [
+        "Friendly relations",
+        "Peace"
+      ],
+      "Nature": [
+        "Biodiversity",
+        "Climate change",
+        "Environment"
+      ]
+    }
+  },
+  "Promotion and Admission": {
+    "Investment Facilitation": {
+      "Facilitation": [
+        "Facilitation",
+        "Information Exchange",
+        "Investment Facilitation",
+        "Permits"
+      ]
+    },
+    "Promotion and Admission": {
+      "Admission": [
+        "Admission",
+        "Admission in accordance with laws"
+      ],
+      "Interstate Promotion": [
+        "Interstate Promotion"
+      ],
+      "Market Access": [
+        "Market access through establishment",
+        "Market access through modes of supply"
+      ],
+      "Pre-establishment": [
+        "Pre-Establishment Liberalization",
+        "Pre-establishment Protection"
+      ],
+      "Promotion": [
+        "Improving investment environment",
+        "Information Exchange",
+        "National contact points",
+        "Promote"
+      ]
+    },
+    "Accounting practices": {},
+    "Compliance with domestic laws": {},
+    "Conditions for Admission": {},
+    "Contact points": {},
+    "Objectives": {},
+    "Permits": {},
+    "Reduction of Restrictions": {}
+  },
+  "Scope": {
+    "Definition": {
+      "Investment Alterations": [
+        "New investment",
+        "Same investment"
+      ],
+      "Investment Characteristics": [
+        "Assumption of risk",
+        "Commitment of capital",
+        "Expectation of gain",
+        "Investment Characteristics"
+      ],
+      "Investment Conditions": [
+        "In accordance with national laws"
+      ],
+      "Investment Definition": [
+        "Asset based",
+        "Closed list",
+        "Concession",
+        "Contract",
+        "Enterprise based",
+        "Goodwill",
+        "Know how",
+        "Open list",
+        "Shares"
+      ],
+      "Investment Exclusion": [
+        "Excluded sectors",
+        "Exclusions from asset list",
+        "Investment Exclusion",
+        "Portfolio investments",
+        "Tax matters"
+      ],
+      "Investor Legal Person": [
+        "Control",
+        "Legal entity",
+        "Place of effective business activities",
+        "Place of incorporation",
+        "State as Investor"
+      ],
+      "Investor Natural Person": [
+        "Dual nationality",
+        "Nationality",
+        "permanent resident"
+      ],
+      "Investor Scope": [
+        "Pre-establishment Investors"
+      ],
+      "Territory": [
+        "Continental shelf",
+        "Exclusive economic zones"
+      ]
+    },
+    "Existing investment": {
+      "Existing investment": [
+        "Existing investment"
+      ]
+    },
+    "Political Subdivisions": {
+      "State enterprise": [
+        "State enterprise's compliance"
+      ],
+      "Sub-national authorities": [
+        "Sub-national authorities' compliance"
+      ]
+    },
+    "Temporal Application": {
+      "Entry into Force": [
+        "Entry into Force"
+      ],
+      "Survival clause": [
+        "Survival clause"
+      ]
+    },
+    "Scope of Application": {}
+  },
+  "Standards of Treatment": {
+    "Arbitrary Measures": {
+      "Arbitrary Measures": [
+        "Arbitrary Measures"
+      ]
+    },
+    "Compensation for Losses": {
+      "Cause of loss or damage": [
+        "Armed Conflict",
+        "Civil Strife",
+        "National emergency",
+        "Revolution",
+        "State of emergency",
+        "War"
+      ],
+      "Standard of Compensation": [
+        "Absolute right",
+        "Relative right"
+      ],
+      "Type of Compensation": [
+        "Compensation",
+        "Restitution"
+      ]
+    },
+    "Court Access": {
+      "Access to courts": [
+        "Access to courts"
+      ],
+      "Denial of justice": [
+        "Denial of justice"
+      ],
+      "Effective Means": [
+        "Effective Means"
+      ]
+    },
+    "Entry and Sojourn": {
+      "Entry and Sojourn": [
+        "Entry and Sojourn",
+        "Limitation to entry and sojourn",
+        "Temporary entry and stay"
+      ],
+      "Senior Management": [
+        "Senior Management"
+      ]
+    },
+    "Expropriation": {
+      "Compensation for Expropriation": [
+        "Adequate compensation",
+        "Appropriate compensation",
+        "Compensation for Expropriation",
+        "Fair and equitable compensation",
+        "Hull formula",
+        "Interests",
+        "Just compensation",
+        "Limitation to Compensation for Expropriation of  Land"
+      ],
+      "Direct Expropriation": [
+        "Direct Expropriation"
+      ],
+      "Expropriation Conditions": [
+        "Compensation",
+        "Due process",
+        "Expropriation",
+        "Non-discrimination",
+        "Public purpose"
+      ],
+      "Indirect Expropriation": [
+        "Indirect Expropriation"
+      ],
+      "Limitation on expropriation": [
+        "Bona Fide Taking Carve-out",
+        "Compulsory license carve-out",
+        "Financial impact insufficient",
+        "Indirect Expropriation Defined",
+        "Investor expectations"
+      ]
+    },
+    "Fair and Equitable Treatment": {
+      "Fair and Equitable Treatment": [
+        "Fair and Equitable Treatment"
+      ],
+      "Limitation": [
+        "FET review mechanism",
+        "Indirect Breach Carve-out",
+        "Limitation",
+        "Linked to custom"
+      ]
+    },
+    "Full protection and security": {
+      "Full protection and security": [
+        "Full protection and security"
+      ],
+      "Protection defined": [
+        "Adequate protection only",
+        "Constant security",
+        "Full protection",
+        "Legal protection",
+        "Physical protection only"
+      ]
+    },
+    "Most-Favoured-Nation Treatment": {
+      "Comparator_MFN": [
+        "Like enterprise",
+        "Like sitiations"
+      ],
+      "MFN Limitations": [
+        "Development finance institutions",
+        "Non-application to ISDS",
+        "Reservations"
+      ],
+      "MFN Treatment no less favourable": [
+        "MFN Treatment no less favourable"
+      ],
+      "Most-Favoured-Nation Treatment": [
+        "Most-Favoured-Nation Treatment",
+        "Pre-Establishment"
+      ]
+    },
+    "National Treatment": {
+      "Comparator_NT": [
+        "Best state or province",
+        "Like enterprise",
+        "Like sitiations"
+      ],
+      "Extension National Treatment": [
+        "Extension National Treatment"
+      ],
+      "Limitation National Treatment": [
+        "Reciprocity",
+        "Reservations"
+      ],
+      "NT Treatment no less favourable": [
+        "Treatment no less favourable"
+      ],
+      "National Treatment": [
+        "National Treatment",
+        "Pre-Establishment"
+      ]
+    },
+    "Non-derogation": {
+      "Non-derogation": [
+        "Non-derogation"
+      ]
+    },
+    "Performance requirements": {
+      "Permitted performance requirements": [
+        "Procurement carve-out",
+        "Public policy exclusion",
+        "Subsidies exclusion"
+      ],
+      "Prohibited elements": [
+        "Local content",
+        "Performance requirements",
+        "Production process",
+        "Royalty",
+        "Service Supply",
+        "Technology content",
+        "Trims",
+        "Volume of trade"
+      ],
+      "Prohibited measures": [
+        "Technology content"
+      ]
+    },
+    "Subrogation": {
+      "Guarantee": [
+        "Guarantee"
+      ],
+      "Insurance": [
+        "Insurance"
+      ],
+      "Subrogation": [
+        "Subrogation",
+        "indemnity"
+      ]
+    },
+    "Taxation": {
+      "Taxation": [
+        "Taxation"
+      ]
+    },
+    "Transfers": {
+      "Currency": [
+        "Convertible currency",
+        "In kind",
+        "Original currency"
+      ],
+      "Free transfer of funds": [
+        "Closed list of transfers",
+        "Delay of Transfer",
+        "Open list transfers",
+        "Outbound transfers",
+        "Two-way transfers"
+      ],
+      "Transfer Limitations": [
+        "Completion of administrative obligations",
+        "Compliance with laws",
+        "Creditor Protection",
+        "Limitation to free transfer of funds",
+        "Macroeconomic difficulties",
+        "Transfer Limitations",
+        "Transfers subject to national laws"
+      ],
+      "Transfers": [
+        "Remuneration of personnel",
+        "Transfers"
+      ]
+    },
+    "Umbrella Clause": {
+      "Umbrella Clause": [
+        "Umbrella Clause"
+      ]
+    },
+    "Compensation for Non-compliance with Guarantees": {},
+    "Effective Means": {},
+    "General Protection and Treatment Clause": {}
+  },
+  "Treaty Administration": {
+    "Amendments": {
+      "Amendments": [
+        "Amendments"
+      ]
+    },
+    "Final provisions": {
+      "Denunciation": [
+        "Denunciation"
+      ],
+      "Termination": [
+        "Termination"
+      ]
+    },
+    "Headings of Articles": {
+      "Headings of Articles": [
+        "Headings for reference not interpretation"
+      ]
+    },
+    "Annex": {},
+    "Relations to Other Agreements": {},
+    "Transition": {},
+    "Treaty Language": {},
+    "Treaty Registration": {}
+  }
+}

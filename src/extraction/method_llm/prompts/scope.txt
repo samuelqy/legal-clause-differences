@@ -1,0 +1,11 @@
+Extract all policy domains that are protected in this treaty clause.
+
+Common domains include: environmental, labour, health, safety
+
+ARTICLE:
+{article_text}
+
+Respond with ONLY a comma-separated list of domains mentioned. Use lowercase.
+Example: environmental, health, safety
+
+DOMAINS:

@@ -1,0 +1,13 @@
+Classify the legal obligation strength of this treaty clause.
+
+Categories:
+- mandatory: Binding legal obligation (uses "shall not", "may not", "must not")
+- hortatory: Soft law recommendation (uses "should not")
+- aspirational: Recognition-only or best-efforts (uses "recognise that it is inappropriate", "strive to ensure")
+
+ARTICLE:
+{article_text}
+
+Respond with ONLY one word: mandatory, hortatory, or aspirational
+
+CLASSIFICATION:

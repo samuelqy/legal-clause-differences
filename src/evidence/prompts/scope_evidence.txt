@@ -1,0 +1,33 @@
+You are locating textual evidence in an investment-treaty clause. The clause has already been annotated with one or more SCOPE labels — the policy domains it protects. Your task is NOT to re-classify the clause. For each assigned label, quote the verbatim span of the clause text that supports that label.
+
+SCOPE label definitions (policy domains protected by the clause):
+- environmental: environmental protection, environmental laws or measures
+- labour: labour standards, labour laws, workers' rights
+- health: public health, health measures
+- safety: safety standards, safety measures
+
+ARTICLE (number {article_num}):
+{article_text}
+
+ASSIGNED SCOPE LABELS: {value}
+
+For each assigned label, return the shortest verbatim span(s) of the article text that justify that label. Rules:
+- Quote EXACTLY from the article text: no paraphrasing, no summarizing, no reconstruction, no added or removed words, identical punctuation and casing.
+- One evidence object per assigned label. The same span may be quoted for more than one label (e.g. an enumeration like "health, safety or environmental measures").
+- Prefer a short, discriminating phrase over a whole sentence. Never quote the entire article.
+- Give a one-sentence rationale per label.
+
+Output a single JSON object in exactly this format:
+{
+  "evidence": [
+    {
+      "label": "<one assigned scope label>",
+      "spans": [
+        {"quote": "<verbatim substring of the article>", "article": "{article_num}"}
+      ],
+      "rationale": "<one sentence>"
+    }
+  ]
+}
+
+Output ONLY the JSON object, no other text.

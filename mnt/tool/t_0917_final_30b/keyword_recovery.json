@@ -1,0 +1,546 @@
+{
+ "meta": {
+  "task": "ch7_keyword_recovery",
+  "config": "src/tool/runs/0917_final/0917_t_30b.yaml",
+  "generation_input": "/workspace/thesis-code/mnt/tool/t_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json",
+  "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "prompt_version": "v4_0917",
+  "lemmatizer": "spacy:en_core_web_sm",
+  "match_rule": "case-folded whole-word lemma sequence of each keyword in the symmetric difference, against the explanation text only",
+  "clause_types": [
+   "Expropriation",
+   "Transfers",
+   "National Treatment",
+   "Most-Favoured-Nation Treatment"
+  ],
+  "n_unique_pairs": 418
+ },
+ "per_clause_type": {
+  "Expropriation": {
+   "False": {
+    "eligible": 10,
+    "evaluable": 10,
+    "missing": 0,
+    "any": 9,
+    "all": 6,
+    "keywords_total": 27,
+    "keywords_recovered": 16,
+    "any_pct_of_evaluable": 90.0,
+    "all_pct_of_evaluable": 60.0,
+    "any_pct_of_eligible": 90.0,
+    "all_pct_of_eligible": 60.0,
+    "keyword_pct": 59.3
+   },
+   "True": {
+    "eligible": 1,
+    "evaluable": 1,
+    "missing": 0,
+    "any": 1,
+    "all": 1,
+    "keywords_total": 1,
+    "keywords_recovered": 1,
+    "any_pct_of_evaluable": 100.0,
+    "all_pct_of_evaluable": 100.0,
+    "any_pct_of_eligible": 100.0,
+    "all_pct_of_eligible": 100.0,
+    "keyword_pct": 100.0
+   },
+   "unparsed": {
+    "eligible": 0,
+    "evaluable": 0,
+    "missing": 0,
+    "any": 0,
+    "all": 0,
+    "keywords_total": 0,
+    "keywords_recovered": 0,
+    "any_pct_of_evaluable": null,
+    "all_pct_of_evaluable": null,
+    "any_pct_of_eligible": null,
+    "all_pct_of_eligible": null,
+    "keyword_pct": null
+   }
+  },
+  "Transfers": {
+   "False": {
+    "eligible": 6,
+    "evaluable": 6,
+    "missing": 0,
+    "any": 4,
+    "all": 4,
+    "keywords_total": 6,
+    "keywords_recovered": 4,
+    "any_pct_of_evaluable": 66.7,
+    "all_pct_of_evaluable": 66.7,
+    "any_pct_of_eligible": 66.7,
+    "all_pct_of_eligible": 66.7,
+    "keyword_pct": 66.7
+   },
+   "True": {
+    "eligible": 0,
+    "evaluable": 0,
+    "missing": 0,
+    "any": 0,
+    "all": 0,
+    "keywords_total": 0,
+    "keywords_recovered": 0,
+    "any_pct_of_evaluable": null,
+    "all_pct_of_evaluable": null,
+    "any_pct_of_eligible": null,
+    "all_pct_of_eligible": null,
+    "keyword_pct": null
+   },
+   "unparsed": {
+    "eligible": 0,
+    "evaluable": 0,
+    "missing": 0,
+    "any": 0,
+    "all": 0,
+    "keywords_total": 0,
+    "keywords_recovered": 0,
+    "any_pct_of_evaluable": null,
+    "all_pct_of_evaluable": null,
+    "any_pct_of_eligible": null,
+    "all_pct_of_eligible": null,
+    "keyword_pct": null
+   }
+  },
+  "National Treatment": {
+   "False": {
+    "eligible": 3,
+    "evaluable": 3,
+    "missing": 0,
+    "any": 1,
+    "all": 1,
+    "keywords_total": 5,
+    "keywords_recovered": 2,
+    "any_pct_of_evaluable": 33.3,
+    "all_pct_of_evaluable": 33.3,
+    "any_pct_of_eligible": 33.3,
+    "all_pct_of_eligible": 33.3,
+    "keyword_pct": 40.0
+   },
+   "True": {
+    "eligible": 0,
+    "evaluable": 0,
+    "missing": 0,
+    "any": 0,
+    "all": 0,
+    "keywords_total": 0,
+    "keywords_recovered": 0,
+    "any_pct_of_evaluable": null,
+    "all_pct_of_evaluable": null,
+    "any_pct_of_eligible": null,
+    "all_pct_of_eligible": null,
+    "keyword_pct": null
+   },
+   "unparsed": {
+    "eligible": 0,
+    "evaluable": 0,
+    "missing": 0,
+    "any": 0,
+    "all": 0,
+    "keywords_total": 0,
+    "keywords_recovered": 0,
+    "any_pct_of_evaluable": null,
+    "all_pct_of_evaluable": null,
+    "any_pct_of_eligible": null,
+    "all_pct_of_eligible": null,
+    "keyword_pct": null
+   }
+  },
+  "Most-Favoured-Nation Treatment": {
+   "False": {
+    "eligible": 4,
+    "evaluable": 4,
+    "missing": 0,
+    "any": 3,
+    "all": 2,
+    "keywords_total": 5,
+    "keywords_recovered": 3,
+    "any_pct_of_evaluable": 75.0,
+    "all_pct_of_evaluable": 50.0,
+    "any_pct_of_eligible": 75.0,
+    "all_pct_of_eligible": 50.0,
+    "keyword_pct": 60.0
+   },
+   "True": {
+    "eligible": 0,
+    "evaluable": 0,
+    "missing": 0,
+    "any": 0,
+    "all": 0,
+    "keywords_total": 0,
+    "keywords_recovered": 0,
+    "any_pct_of_evaluable": null,
+    "all_pct_of_evaluable": null,
+    "any_pct_of_eligible": null,
+    "all_pct_of_eligible": null,
+    "keyword_pct": null
+   },
+   "unparsed": {
+    "eligible": 0,
+    "evaluable": 0,
+    "missing": 0,
+    "any": 0,
+    "all": 0,
+    "keywords_total": 0,
+    "keywords_recovered": 0,
+    "any_pct_of_evaluable": null,
+    "all_pct_of_evaluable": null,
+    "any_pct_of_eligible": null,
+    "all_pct_of_eligible": null,
+    "keyword_pct": null
+   }
+  }
+ },
+ "overall": {
+  "False": {
+   "eligible": 23,
+   "evaluable": 23,
+   "missing": 0,
+   "any": 17,
+   "all": 13,
+   "keywords_total": 43,
+   "keywords_recovered": 25,
+   "any_pct_of_evaluable": 73.9,
+   "all_pct_of_evaluable": 56.5,
+   "any_pct_of_eligible": 73.9,
+   "all_pct_of_eligible": 56.5,
+   "keyword_pct": 58.1
+  },
+  "True": {
+   "eligible": 1,
+   "evaluable": 1,
+   "missing": 0,
+   "any": 1,
+   "all": 1,
+   "keywords_total": 1,
+   "keywords_recovered": 1,
+   "any_pct_of_evaluable": 100.0,
+   "all_pct_of_evaluable": 100.0,
+   "any_pct_of_eligible": 100.0,
+   "all_pct_of_eligible": 100.0,
+   "keyword_pct": 100.0
+  },
+  "unparsed": {
+   "eligible": 0,
+   "evaluable": 0,
+   "missing": 0,
+   "any": 0,
+   "all": 0,
+   "keywords_total": 0,
+   "keywords_recovered": 0,
+   "any_pct_of_evaluable": null,
+   "all_pct_of_evaluable": null,
+   "any_pct_of_eligible": null,
+   "all_pct_of_eligible": null,
+   "keyword_pct": null
+  }
+ },
+ "pairs": [
+  {
+   "pair_key": "59ed6de008030698",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "same_meaning": false,
+   "differing_keywords": [
+    "in like circumstances"
+   ],
+   "recovered": [
+    "in like circumstances"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "7362636bbe7cb593",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "same_meaning": false,
+   "differing_keywords": [
+    "in like circumstances"
+   ],
+   "recovered": [
+    "in like circumstances"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "b9f22d47ed5ece71",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "same_meaning": false,
+   "differing_keywords": [
+    "in like circumstances",
+    "third state"
+   ],
+   "recovered": [
+    "third state"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "16b955c8b34dd4af",
+   "clause_type": "National Treatment",
+   "same_meaning": false,
+   "differing_keywords": [
+    "in like circumstances"
+   ],
+   "recovered": [],
+   "evaluable": true
+  },
+  {
+   "pair_key": "975d2c67d19ae366",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "fair market value"
+   ],
+   "recovered": [
+    "fair market value"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "897f0b7e75564b5d",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "same_meaning": false,
+   "differing_keywords": [
+    "in like circumstances"
+   ],
+   "recovered": [],
+   "evaluable": true
+  },
+  {
+   "pair_key": "829643b28e51925a",
+   "clause_type": "Expropriation",
+   "same_meaning": true,
+   "differing_keywords": [
+    "expropriation"
+   ],
+   "recovered": [
+    "expropriation"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "384c5cf8af8b9dcb",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "due process",
+    "expropriate",
+    "nationalization"
+   ],
+   "recovered": [],
+   "evaluable": true
+  },
+  {
+   "pair_key": "80492771a5963345",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "fair market value",
+    "freely transferable",
+    "interest",
+    "transferable"
+   ],
+   "recovered": [
+    "fair market value",
+    "interest"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "8df69999755465cc",
+   "clause_type": "Transfers",
+   "same_meaning": false,
+   "differing_keywords": [
+    "protection of the rights of creditors"
+   ],
+   "recovered": [],
+   "evaluable": true
+  },
+  {
+   "pair_key": "b53ce22c3283ce85",
+   "clause_type": "Transfers",
+   "same_meaning": false,
+   "differing_keywords": [
+    "transfer"
+   ],
+   "recovered": [
+    "transfer"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "81c0c7c5271a816c",
+   "clause_type": "Transfers",
+   "same_meaning": false,
+   "differing_keywords": [
+    "transfer"
+   ],
+   "recovered": [
+    "transfer"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "cba2865dace26658",
+   "clause_type": "National Treatment",
+   "same_meaning": false,
+   "differing_keywords": [
+    "less favourable",
+    "treatment no less favourable"
+   ],
+   "recovered": [],
+   "evaluable": true
+  },
+  {
+   "pair_key": "043ed2e511d14738",
+   "clause_type": "National Treatment",
+   "same_meaning": false,
+   "differing_keywords": [
+    "less favourable",
+    "treatment no less favourable"
+   ],
+   "recovered": [
+    "less favourable",
+    "treatment no less favourable"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "2634026021c74ae4",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "not reflect any change in value",
+    "paid without delay"
+   ],
+   "recovered": [
+    "paid without delay"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "0fb72a7ad037470f",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "expropriation",
+    "fair market value",
+    "freely transferable",
+    "interest",
+    "not reflect any change in value",
+    "transferable"
+   ],
+   "recovered": [
+    "interest"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "0f4a2666e4fe2139",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "expropriation",
+    "nationalization"
+   ],
+   "recovered": [
+    "expropriation",
+    "nationalization"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "3eedf29c7fba92dc",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "expropriation"
+   ],
+   "recovered": [
+    "expropriation"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "8708ef1301f46a49",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "expropriation"
+   ],
+   "recovered": [
+    "expropriation"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "eede597c053ab6ca",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "compensation",
+    "interest"
+   ],
+   "recovered": [
+    "compensation",
+    "interest"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "19a05d3255b132ae",
+   "clause_type": "Expropriation",
+   "same_meaning": false,
+   "differing_keywords": [
+    "compensation",
+    "expropriation",
+    "freely transferable",
+    "paid without delay",
+    "transferable"
+   ],
+   "recovered": [
+    "compensation",
+    "expropriation",
+    "freely transferable",
+    "paid without delay",
+    "transferable"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "1eb4b3998dd7e102",
+   "clause_type": "Transfers",
+   "same_meaning": false,
+   "differing_keywords": [
+    "protection of the rights of creditors"
+   ],
+   "recovered": [],
+   "evaluable": true
+  },
+  {
+   "pair_key": "5237e1f70a32bdac",
+   "clause_type": "Transfers",
+   "same_meaning": false,
+   "differing_keywords": [
+    "remuneration of foreign personnel"
+   ],
+   "recovered": [
+    "remuneration of foreign personnel"
+   ],
+   "evaluable": true
+  },
+  {
+   "pair_key": "ec7c0039a00d1cd2",
+   "clause_type": "Transfers",
+   "same_meaning": false,
+   "differing_keywords": [
+    "transfer"
+   ],
+   "recovered": [
+    "transfer"
+   ],
+   "evaluable": true
+  }
+ ]
+}

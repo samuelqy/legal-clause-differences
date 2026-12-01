@@ -1,0 +1,7 @@
+clause type,parsed outputs,empty,valid,partial,invalid,grounded,grounded %,empty list A,empty list B,both empty,quotes A,quotes B,quotes,verbatim,verbatim %,non-degenerate,non-degenerate %,all checks,all checks %
+Expropriation,907,0,313,261,333,574,63.3,0,0,0,1563,1323,2886,2753,95.4,2009,69.6,1923,66.6
+Transfers,640,0,212,198,230,410,64.1,0,0,0,1311,1212,2523,2402,95.2,1901,75.3,1821,72.2
+National Treatment,399,0,151,123,125,274,68.7,0,0,0,629,556,1185,1072,90.5,870,73.4,783,66.1
+Most-Favoured-Nation Treatment,441,0,175,110,156,285,64.6,0,1,0,659,604,1263,1196,94.7,873,69.1,818,64.8
+General Exception Clause,529,0,144,182,203,326,61.6,0,1,0,1031,993,2024,1821,90.0,1498,74.0,1355,66.9
+all,2916,0,995,874,1047,1869,64.1,0,2,0,5193,4688,9881,9244,93.6,7151,72.4,6700,67.8

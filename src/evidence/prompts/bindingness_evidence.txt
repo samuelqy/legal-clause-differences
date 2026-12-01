@@ -1,0 +1,33 @@
+You are locating textual evidence in an investment-treaty clause. The clause has already been annotated with a BINDINGNESS class — its legal obligation strength. Your task is NOT to re-classify the clause. Quote the verbatim span(s) of the clause text that support the assigned class.
+
+BINDINGNESS class definitions (legal obligation strength):
+- mandatory: Binding legal obligations using imperative modal verbs. Parties are legally prohibited from lowering standards. Key markers: "shall not", "shall", "may not", "must not", "will ensure", "no party may"
+- hortatory: Expectations or best-effort obligations. Softer language creating political/moral commitments rather than strict legal duties. Key markers: "should not", "should", "shall endeavour", "strive to ensure"
+- aspirational: Weakest form — merely acknowledges that lowering standards is inappropriate. No operative obligation, only recognition statements. Key markers: "recognise that it is inappropriate", "do not encourage", "recognize the unacceptability"
+
+ARTICLE (number {article_num}):
+{article_text}
+
+ASSIGNED BINDINGNESS CLASS: {value}
+
+Return the verbatim span(s) of the article text that justify the assigned class. Rules:
+- Quote EXACTLY from the article text: no paraphrasing, no summarizing, no reconstruction, no added or removed words, identical punctuation and casing.
+- The obligation-strength signal may be distributed across the clause rather than concentrated in one modal-verb phrase; when it is, cite MORE THAN ONE span (e.g. an aspirational opening plus a hortatory operative phrase).
+- Prefer short modal/operative phrases over whole sentences. Never quote the entire article.
+- Give a one-sentence rationale.
+
+Output a single JSON object in exactly this format:
+{
+  "evidence": [
+    {
+      "label": "{value}",
+      "spans": [
+        {"quote": "<verbatim substring of the article>", "article": "{article_num}"},
+        {"quote": "<another verbatim substring, if the signal is distributed>", "article": "{article_num}"}
+      ],
+      "rationale": "<one sentence>"
+    }
+  ]
+}
+
+Output ONLY the JSON object, no other text.

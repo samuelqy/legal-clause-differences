@@ -1,0 +1,319 @@
+Qwen3 Stability Test - Thinking Mode Comparison
+Date: 2026-01-31T04:56:57.575612
+Models: ['Qwen/Qwen3-1.7B', 'Qwen/Qwen3-4B']
+
+Test cases:
+  1. Qwen3-1.7B with thinking ON
+  2. Qwen3-1.7B with thinking OFF
+  3. Qwen3-4B with thinking ON
+  4. Qwen3-4B with thinking OFF
+
+============================================================
+Model: Qwen/Qwen3-1.7B
+Mode: THINKING ON
+============================================================
+
+--- Test 1: Scope Extraction ---
+
+[PROMPT]
+<|im_start|>user
+Extract all policy domains that are protected in this treaty clause.
+Common domains include: environmental, labour, health, safety
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY a comma-separated list of domains mentioned. Use lowercase.
+
+DOMAINS:<|im_end|>
+<|im_start|>assistant
+
+
+[RAW OUTPUT]
+<think>
+Okay, let's tackle this query. The user wants me to extract all policy domains protected in the given treaty clause. The common domains are environmental, labour, health, safety. 
+
+First, I need to look at the article provided. The key sentence is: "The Parties recognise that it is inappropriate to encourage trade or investment by weakening or reducing the levels of protection afforded in their environmental laws."
+
+So, the main point here is about environmental laws. The clause mentions "environmental laws" and talks about weakening or reducing protection in those laws. The domains mentioned in the question are environmental, labour, health, safety. 
+
+The user specified to extract domains mentioned in the treaty clause. The article directly references environmental laws, so the domain here is environmental. The other domains like labour, health, safety aren't mentioned in this clause. 
+
+I need to make sure I'm not including any other domains. The clause doesn't mention labour, health, or safety. So the only domain here is environmental. 
+
+The answer should be a comma-separated list in lowercase. So the final answer is "environmental".
+</think>
+
+environmental
+
+[ANALYSIS]
+  Length: 1185 chars
+  Contains '<think>': True
+  Contains 'environmental': True
+
+--- Test 2: Bindingness Classification ---
+
+[PROMPT]
+<|im_start|>user
+Classify the legal obligation strength of this treaty clause.
+
+Categories:
+- mandatory: Binding legal obligation (uses "shall not", "may not")
+- hortatory: Soft law recommendation (uses "should not")
+- aspirational: Recognition-only (uses "recognise that it is inappropriate")
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY one word: mandatory, hortatory, or aspirational
+
+CLASSIFICATION:<|im_end|>
+<|im_start|>assistant
+
+
+[RAW OUTPUT]
+<think>
+Okay, let's tackle this classification. The user provided a treaty clause and wants to know if it's mandatory, hortatory, or aspirational.
+
+First, I need to recall the definitions. Mandatory means there's a binding legal obligation, using words like "shall not" or "may not". Hortatory is soft law, a recommendation, using "should not". Aspirational is recognition-only, using "recognise that it is inappropriate".
+
+Looking at the article: "The Parties recognise that it is inappropriate to encourage trade or investment by weakening or reducing the levels of protection afforded in their environmental laws."
+
+The key here is the use of "recognise". The word "recognise" is more about acknowledgment or acknowledgment of a fact, not a legal obligation. The clause is stating that the parties agree it's inappropriate, but it's not a binding requirement. So it's not mandatory. The words "should not" or "may not" would be hortatory, but here it's "recognise that it is inappropriate". So the classification should be aspirational because it's a recognition of the inappropriateness, not a legal obligation. The answer is aspirational.
+</think>
+
+aspirational
+
+[ANALYSIS]
+  Length: 1166 chars
+  Contains '<think>': True
+  Answer part: 'aspirational'
+  First word: aspirational
+  Expected: aspirational
+  Correct: True
+
+============================================================
+Model: Qwen/Qwen3-1.7B
+Mode: THINKING OFF
+============================================================
+
+--- Test 1: Scope Extraction ---
+
+[PROMPT]
+<|im_start|>user
+Extract all policy domains that are protected in this treaty clause.
+Common domains include: environmental, labour, health, safety
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY a comma-separated list of domains mentioned. Use lowercase.
+
+DOMAINS:<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+[RAW OUTPUT]
+environmental, labour, health, safety
+
+[ANALYSIS]
+  Length: 37 chars
+  Contains '<think>': False
+  Contains 'environmental': True
+
+--- Test 2: Bindingness Classification ---
+
+[PROMPT]
+<|im_start|>user
+Classify the legal obligation strength of this treaty clause.
+
+Categories:
+- mandatory: Binding legal obligation (uses "shall not", "may not")
+- hortatory: Soft law recommendation (uses "should not")
+- aspirational: Recognition-only (uses "recognise that it is inappropriate")
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY one word: mandatory, hortatory, or aspirational
+
+CLASSIFICATION:<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+[RAW OUTPUT]
+aspirational
+
+[ANALYSIS]
+  Length: 12 chars
+  Contains '<think>': False
+  Answer part: 'aspirational'
+  First word: aspirational
+  Expected: aspirational
+  Correct: True
+
+============================================================
+
+
+============================================================
+Model: Qwen/Qwen3-4B
+Mode: THINKING ON
+============================================================
+
+--- Test 1: Scope Extraction ---
+
+[PROMPT]
+<|im_start|>user
+Extract all policy domains that are protected in this treaty clause.
+Common domains include: environmental, labour, health, safety
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY a comma-separated list of domains mentioned. Use lowercase.
+
+DOMAINS:<|im_end|>
+<|im_start|>assistant
+
+
+[RAW OUTPUT]
+<think>
+Okay, let's see. The user wants me to extract the policy domains protected in the given treaty clause. The example domains are environmental, labour, health, safety. The article says that the parties recognize it's inappropriate to encourage trade or investment by weakening environmental laws.
+
+So the key part here is "environmental laws." The clause is about not weakening protections in environmental laws. The other domains mentioned in the example aren't directly referenced here. Labour, health, safety aren't mentioned in the article. The only domain explicitly mentioned is environmental. So the answer should be just environmental. Let me check again. The article talks about environmental laws, so that's the only one. The user wants a comma-separated list, lowercase. So the answer is environmental.
+</think>
+
+environmental
+
+[ANALYSIS]
+  Length: 843 chars
+  Contains '<think>': True
+  Contains 'environmental': True
+
+--- Test 2: Bindingness Classification ---
+
+[PROMPT]
+<|im_start|>user
+Classify the legal obligation strength of this treaty clause.
+
+Categories:
+- mandatory: Binding legal obligation (uses "shall not", "may not")
+- hortatory: Soft law recommendation (uses "should not")
+- aspirational: Recognition-only (uses "recognise that it is inappropriate")
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY one word: mandatory, hortatory, or aspirational
+
+CLASSIFICATION:<|im_end|>
+<|im_start|>assistant
+
+
+[RAW OUTPUT]
+<think>
+Okay, let's tackle this. The user wants me to classify the legal obligation strength of a treaty clause. The categories are mandatory, hortatory, or aspirational. The article says: "The Parties recognise that it is inappropriate to encourage trade or investment by weakening or reducing the levels of protection afforded in their environmental laws."
+
+First, I need to recall the definitions. Mandatory is when the treaty uses "shall not" or "may not," meaning it's a binding obligation. Hortatory uses "should not," which is a recommendation. Aspirational is when it's just recognition, like "recognise that it is inappropriate," which is more about acknowledging a principle rather than enforcing it.
+
+Looking at the article, the key phrase is "recognise that it is inappropriate." The word "recognise" here is important. It's not a command or a prohibition. It's more about acknowledging a fact or principle. The use of "inappropriate" is a value judgment, not a legal requirement. So the Parties are not being told they must do something, but rather they are being asked to recognize that certain actions are inappropriate. 
+
+Comparing to the categories, "recognise that it is inappropriate" fits the aspirational category because it's a recognition of a principle without creating a binding obligation. There's no "shall not" or "should not" here. The obligation is more about acknowledgment than enforcement. So the answer should be aspirational.
+</think>
+
+aspirational
+
+[ANALYSIS]
+  Length: 1483 chars
+  Contains '<think>': True
+  Answer part: 'aspirational'
+  First word: aspirational
+  Expected: aspirational
+  Correct: True
+
+============================================================
+Model: Qwen/Qwen3-4B
+Mode: THINKING OFF
+============================================================
+
+--- Test 1: Scope Extraction ---
+
+[PROMPT]
+<|im_start|>user
+Extract all policy domains that are protected in this treaty clause.
+Common domains include: environmental, labour, health, safety
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY a comma-separated list of domains mentioned. Use lowercase.
+
+DOMAINS:<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+[RAW OUTPUT]
+environmental, labour, health, safety
+
+[ANALYSIS]
+  Length: 37 chars
+  Contains '<think>': False
+  Contains 'environmental': True
+
+--- Test 2: Bindingness Classification ---
+
+[PROMPT]
+<|im_start|>user
+Classify the legal obligation strength of this treaty clause.
+
+Categories:
+- mandatory: Binding legal obligation (uses "shall not", "may not")
+- hortatory: Soft law recommendation (uses "should not")
+- aspirational: Recognition-only (uses "recognise that it is inappropriate")
+
+ARTICLE:
+The Parties recognise that it is inappropriate to encourage trade or investment
+by weakening or reducing the levels of protection afforded in their environmental laws.
+
+Respond with ONLY one word: mandatory, hortatory, or aspirational
+
+CLASSIFICATION:<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+[RAW OUTPUT]
+aspirational
+
+[ANALYSIS]
+  Length: 12 chars
+  Contains '<think>': False
+  Answer part: 'aspirational'
+  First word: aspirational
+  Expected: aspirational
+  Correct: True
+
+============================================================
+

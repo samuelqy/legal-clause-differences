@@ -1,0 +1,79 @@
+# Ch 6 rule/lexicon evidence baseline — run configuration (2026-08-22).
+# Read by src/evidence/rule_evidence.py via --config. Method 2 of Chapter 6.
+# Fully deterministic: no model, no server.
+#
+# Lexicon terms are matched case-insensitively at word boundaries; a trailing
+# "s" is tolerated (worker -> workers). Multi-word patterns match across any
+# whitespace run. The matched term is never returned bare: the span is the
+# enclosing punctuation-delimited segment (split on . ; and newlines), so
+# enumerations like "health, safety or environmental measures" survive intact
+# and single-word spans (which would fail the non-degeneracy check) cannot
+# occur unless the segment itself is one word.
+
+# Scope gazetteer, one term list per label. Seeded from the label definitions
+# used verbatim in the method-1 prompts and method-3 embeddings (Ch 4 / ch6).
+scope_lexicon:
+  environmental:
+    - environment
+    - environmental
+    - ecological
+    - natural resources
+  labour:
+    - labour
+    - labor
+    - worker
+    - employment
+    - occupational
+  health:
+    - health
+    - sanitary
+    - hygiene
+  safety:
+    - safety
+
+# Bindingness modal-pattern lists, one per class. Only the patterns of the
+# clause's *assigned* class are searched (the value is given; the task is
+# evidence localization, never re-extraction). Seeded from the key-marker
+# lists in the method-1/method-3 definitions.
+bindingness_patterns:
+  mandatory:
+    - shall not
+    - shall
+    - must not
+    - must
+    - may not
+    - no party may
+    - no contracting party may
+    - will ensure
+    - will not
+  hortatory:
+    - should not
+    - should
+    - shall endeavour
+    - shall endeavor
+    - endeavour to
+    - endeavor to
+    - strive to
+    - seek to
+    - best efforts
+  aspirational:
+    - recognise that it is inappropriate
+    - recognize that it is inappropriate
+    - inappropriate
+    - do not encourage
+    - not be encouraged
+    - unacceptability
+    - recognise
+    - recognize
+
+# Span construction. Segments longer than max_segment_words fall back to a
+# +/- window_words word window around the matched term (still cut from the
+# original string by character offset, so verbatim by construction).
+segmentation:
+  max_segment_words: 30
+  window_words: 5
+
+# Relative paths resolve under THESIS_MNT (default: <repo>/mnt).
+output: evidence/evidence_rule.json
+# Set to a small integer for a pilot over the first N clauses; null runs all 132.
+limit: null

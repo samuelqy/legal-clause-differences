@@ -1,0 +1,67 @@
+# Ch 6 evidence statistics — run configuration (2026-09-06).
+# Read by src/evidence/ch6_stats.py via --config. Pure aggregation: reads the
+# finished evidence runs and the NLS article texts, computes every number
+# quoted in Chapter 6 (Sections 6.2-6.4), writes one JSON.
+#
+# Run paths are relative to THESIS_MNT/evidence (default: <repo>/mnt).
+
+# Runs whose output carries {"evidence": {dim: {"items": [...]}}}: the three
+# zero-shot LLM runs plus the rule/lexicon baseline, which deliberately shares
+# that shape so it rides the same aggregation.
+zeroshot:
+  - name: Qwen3-30B-A3B-Instruct-2507
+    file: evidence_zeroshot_0818.json
+  - name: Qwen3.6-35B-A3B
+    file: evidence_zeroshot_qwen3_6_35b_a3b_0818.json
+  - name: Qwen3.8-27B
+    file: evidence_zeroshot_qwen3_8_27b_0818.json
+  - name: Rule/lexicon baseline
+    file: evidence_rule.json
+
+# Retrieval runs, whose output carries {"evidence": {dim: {label: {key: [...]}}}}
+# with one ranked candidate list per (clause, label). key selects the stage:
+# "bare" is the embedding output (Step 2), "reranked" the cross-encoder (Step 3).
+retrieval:
+  - name: Embed 0.6B
+    file: evidence_embed_qwen3_0_6b.json
+    key: bare
+  - name: Embed 4B
+    file: evidence_embed_qwen3_4b.json
+    key: bare
+  - name: Embed 8B
+    file: evidence_embed_qwen3_8b.json
+    key: bare
+  - name: Rerank 0.6B
+    file: evidence_qwen3_rerank_0_6b.json
+    key: reranked
+  - name: Rerank 8B
+    file: evidence_qwen3_rerank_8b.json
+    key: reranked
+
+# The run the agreement table (Section 6.4) and Chapter 7 treat as reference.
+agreement_reference: Qwen3.8-27B
+
+# Per-label / per-class pass-rate breakdown is computed on this run.
+breakdown_run: Qwen3-30B-A3B-Instruct-2507
+
+# The run whose gate failures are dissected (repeated quote vs paraphrase).
+failure_run: Qwen3.8-27B
+
+# Candidate recall: how often the agreement_reference span is in this run's
+# ranked list at all, and how often it is already ranked first. Step 2 output
+# of the 8B pipeline, whose candidates the rerankers rescore.
+recall_run: Embed 8B
+recall_key: bare
+top_k: 10
+
+# Gazetteer used to measure how close different scope labels sit in the text.
+rule_config: src/evidence/configs/0822_rule.yaml
+
+dimensions: [scope, bindingness]
+
+# Uniquely-localizable check: a span may occur at most once in the article and
+# must cover less than this share of it. No word-count floor (see Section 6.2).
+max_coverage: 0.9
+
+# Relative to THESIS_MNT.
+output: evidence/ch6_stats_0906.json

@@ -1,0 +1,28 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "filename": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "treaty_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "article_num": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "article_title": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "article_text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

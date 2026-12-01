@@ -1,0 +1,9 @@
+server ready at 03:03:56
+Loaded 132 NLS clauses (config: src/evidence/configs/0818.yaml)
+Extracting:   0%|          | 0/264 [00:00<?, ?req/s]Extracting:   0%|          | 1/264 [00:02<13:03,  2.98s/req]Extracting:   4%|▍         | 10/264 [00:03<00:57,  4.41req/s]Extracting:  18%|█▊        | 47/264 [00:03<00:08, 26.59req/s]Extracting:  25%|██▌       | 66/264 [00:03<00:05, 38.87req/s]Extracting:  36%|███▌      | 94/264 [00:03<00:02, 63.10req/s]Extracting:  45%|████▌     | 119/264 [00:03<00:01, 85.11req/s]Extracting:  53%|█████▎    | 141/264 [00:03<00:01, 97.16req/s]Extracting:  61%|██████    | 160/264 [00:03<00:00, 107.49req/s]Extracting:  67%|██████▋   | 178/264 [00:03<00:00, 106.46req/s]Extracting:  73%|███████▎  | 194/264 [00:04<00:00, 113.22req/s]Extracting:  82%|████████▏ | 216/264 [00:04<00:00, 135.31req/s]Extracting:  89%|████████▊ | 234/264 [00:04<00:00, 92.81req/s] Extracting:  94%|█████████▍| 248/264 [00:04<00:00, 94.30req/s]Extracting:  99%|█████████▉| 261/264 [00:05<00:00, 57.69req/s]Extracting: 100%|██████████| 264/264 [00:05<00:00, 46.81req/s]
+
+Extraction complete: 132 clauses, 0/264 parse errors
+  scope: 338 spans, 297 exact-verbatim (87.9%)
+  bindingness: 270 spans, 248 exact-verbatim (91.9%)
+
+Saved to /home/samuel/mnt/evidence/evidence_zeroshot_0818.json

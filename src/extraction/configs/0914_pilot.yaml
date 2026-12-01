@@ -1,0 +1,40 @@
+# NLS 5-shot rerun, PILOT (2026-09-14): first 5 test clauses, outputs under
+# results/pilot_0914/. Run before configs/0914.yaml; check that raw responses
+# read as the prompt asked and that the record fields are populated.
+# Same model, prompts, few-shot pool and decoding as 0914.yaml.
+# Script: src/extraction/predict_fewshot.py; runner: scripts/run_0914_predictions.sh.
+# Relative paths resolve under src/extraction/.
+
+model: Qwen/Qwen3-4B-Instruct-2507
+num_shots: 5
+
+data:
+  test: data/labeled/nls_test_117.json
+  fewshot: data/labeled/nls_fewshot_15.json
+  limit: 5              # pilot: first 5 clauses only
+
+# vLLM engine, in-process (same values as method_llm/extract_fewshot.get_llm,
+# except the box override below: a shared server, one free card, so
+# cuda:4 with TP=1 and a 15% memory cap instead of 8 cards / TP=8 / 0.8)
+server:
+  cuda_visible_devices: "4"
+  tensor_parallel_size: 1
+  max_model_len: 8192
+  gpu_memory_utilization: 0.15
+
+# Greedy decoding, exactly as in extract_fewshot.extract_scope / extract_bindingness
+sampling:
+  scope:        {temperature: 0, max_tokens: 50, stop: ["\n\n"]}
+  bindingness:  {temperature: 0, max_tokens: 10, stop: ["\n"]}
+
+output:
+  predictions: results/pilot_0914/predictions_fewshot_5shot_Qwen3-4B-Instruct-2507.json
+  confusion:   results/pilot_0914/confusion_fewshot_5shot.txt
+
+# Reference numbers the report compares against (percent); mismatch is reported, not fatal
+expected: null   # reference numbers apply to the full 117-clause run only
+_expected_full:
+  scope_f1: 98.73
+  scope_exact: 94.87
+  bind_accuracy: 84.62
+  bind_macro_f1: 77.86

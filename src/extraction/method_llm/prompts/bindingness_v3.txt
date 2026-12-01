@@ -1,0 +1,16 @@
+Classify the legal obligation strength of this treaty clause.
+
+Categories:
+- mandatory: Binding legal obligations using imperative modal verbs. Parties are legally prohibited from lowering standards.
+  Key markers: "shall not", "shall", "may not", "must not", "will ensure", "no party may"
+- hortatory: Expectations or best-effort obligations. Softer language creating political/moral commitments rather than strict legal duties.
+  Key markers: "should not", "should", "shall endeavour", "strive to ensure"
+- aspirational: Weakest form - merely acknowledges that lowering standards is inappropriate. No operative obligation, only recognition statements.
+  Key markers: "recognise that it is inappropriate", "do not encourage", "recognize the unacceptability"
+
+ARTICLE:
+{article_text}
+
+Think step by step. First identify the key modal verbs and language markers in the clause, then determine which category best matches.
+
+CLASSIFICATION:

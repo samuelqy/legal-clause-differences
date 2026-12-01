@@ -1,0 +1,26 @@
+Generic pool (all treaties, 300-6000 chars):
+  Expropriation: 100 selected pairs over 101 treaties (pool 2600 treaties, 2604 articles, 3,389,102 pairs)
+  Transfers: 100 selected pairs over 86 treaties (pool 2654 treaties, 2762 articles, 3,812,833 pairs)
+  National Treatment: 100 selected pairs over 67 treaties (pool 1037 treaties, 1098 articles, 602,189 pairs)
+  Most-Favoured-Nation Treatment: 100 selected pairs over 114 treaties (pool 1323 treaties, 1435 articles, 1,028,780 pairs)
+  General Exception Clause: 100 selected pairs over 69 treaties (pool 593 treaties, 609 articles, 185,120 pairs)
+
+500 article pairs over 421 articles
+
+Keyword vocabulary per clause type: Expropriation=44, Transfers=30, National Treatment=23, Most-Favoured-Nation Treatment=25, General Exception Clause=0
+18 articles carry more than one clause-type label and are counted under each
+
+Embedding 2382 unique sentences (nlpaueb/legal-bert-base-uncased):
+  embedding cache: 25854 sentences in /workspace/thesis-code/mnt/tool/embeddings/nlpaueb_legal_bert_base_uncased_L256.npz
+  2382 cached, 0 to embed
+
+2767 sentences (2382 unique), 384 enumeration markers stripped, 1668 carry a keyword
+clause type                         pairs  ident   match  near    uniq  unmatch
+Expropriation                         100      0    1017     0     907        0
+Transfers                             100      0     695     0     642        0
+National Treatment                    100      0     405     0     399        0
+Most-Favoured-Nation Treatment        100      0     464     0     441        0
+General Exception Clause              100      0     562     0     531        8
+all                                   500      0    3143     0    2920        8
+
+Saved to /workspace/thesis-code/mnt/tool/final_0917/preflight/b_sentence_pairs.json

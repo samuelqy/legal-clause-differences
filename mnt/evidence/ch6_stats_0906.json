@@ -1,0 +1,543 @@
+{
+  "config": "src/evidence/configs/0906_stats.yaml",
+  "agreement_reference": "Qwen3.8-27B",
+  "breakdown_run": "Qwen3-30B-A3B-Instruct-2507",
+  "mechanical": {
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "scope": {
+        "n": 338.0,
+        "exact": 292.0,
+        "verbatim": 292.0,
+        "correct_article": 338.0,
+        "non_degenerate": 310.0,
+        "multi_occur": 28.0,
+        "all_pass": 264.0,
+        "coverage": 23.475506453135566,
+        "single_word": 9.0,
+        "mean_words": 8.514792899408285
+      },
+      "bindingness": {
+        "n": 270.0,
+        "exact": 247.0,
+        "verbatim": 247.0,
+        "correct_article": 270.0,
+        "non_degenerate": 265.0,
+        "multi_occur": 5.0,
+        "all_pass": 242.0,
+        "coverage": 41.962753677540505,
+        "single_word": 0.0,
+        "mean_words": 21.177777777777777
+      }
+    },
+    "Qwen3.6-35B-A3B": {
+      "scope": {
+        "n": 272.0,
+        "exact": 271.0,
+        "verbatim": 271.0,
+        "correct_article": 272.0,
+        "non_degenerate": 243.0,
+        "multi_occur": 29.0,
+        "all_pass": 242.0,
+        "coverage": 9.438982908516163,
+        "single_word": 79.0,
+        "mean_words": 2.5220588235294117
+      },
+      "bindingness": {
+        "n": 283.0,
+        "exact": 279.0,
+        "verbatim": 279.0,
+        "correct_article": 283.0,
+        "non_degenerate": 208.0,
+        "multi_occur": 75.0,
+        "all_pass": 204.0,
+        "coverage": 34.79069956327695,
+        "single_word": 0.0,
+        "mean_words": 13.522968197879859
+      }
+    },
+    "Qwen3.8-27B": {
+      "scope": {
+        "n": 272.0,
+        "exact": 271.0,
+        "verbatim": 271.0,
+        "correct_article": 272.0,
+        "non_degenerate": 234.0,
+        "multi_occur": 38.0,
+        "all_pass": 233.0,
+        "coverage": 7.476445468193872,
+        "single_word": 121.0,
+        "mean_words": 2.0220588235294117
+      },
+      "bindingness": {
+        "n": 234.0,
+        "exact": 233.0,
+        "verbatim": 233.0,
+        "correct_article": 234.0,
+        "non_degenerate": 202.0,
+        "multi_occur": 32.0,
+        "all_pass": 201.0,
+        "coverage": 16.64935039620067,
+        "single_word": 0.0,
+        "mean_words": 9.649572649572649
+      }
+    },
+    "Rule/lexicon baseline": {
+      "scope": {
+        "n": 615.0,
+        "exact": 608.0,
+        "verbatim": 608.0,
+        "correct_article": 615.0,
+        "non_degenerate": 609.0,
+        "multi_occur": 1.0,
+        "all_pass": 602.0,
+        "coverage": 82.57523873069286,
+        "single_word": 1.0,
+        "mean_words": 15.704065040650406
+      },
+      "bindingness": {
+        "n": 281.0,
+        "exact": 278.0,
+        "verbatim": 278.0,
+        "correct_article": 281.0,
+        "non_degenerate": 272.0,
+        "multi_occur": 4.0,
+        "all_pass": 269.0,
+        "coverage": 31.079460288014328,
+        "single_word": 0.0,
+        "mean_words": 13.87900355871886
+      }
+    },
+    "Embed 0.6B": {
+      "scope": {
+        "n": 272.0,
+        "exact": 271.0,
+        "verbatim": 271.0,
+        "correct_article": 272.0,
+        "non_degenerate": 260.0,
+        "multi_occur": 12.0,
+        "all_pass": 259.0,
+        "coverage": 13.613517979831155,
+        "single_word": 0.0,
+        "mean_words": 3.8088235294117645
+      },
+      "bindingness": {
+        "n": 132.0,
+        "exact": 132.0,
+        "verbatim": 132.0,
+        "correct_article": 132.0,
+        "non_degenerate": 132.0,
+        "multi_occur": 0.0,
+        "all_pass": 132.0,
+        "coverage": 7.951293283826018,
+        "single_word": 0.0,
+        "mean_words": 5.484848484848484
+      }
+    },
+    "Embed 4B": {
+      "scope": {
+        "n": 272.0,
+        "exact": 271.0,
+        "verbatim": 271.0,
+        "correct_article": 272.0,
+        "non_degenerate": 244.0,
+        "multi_occur": 28.0,
+        "all_pass": 243.0,
+        "coverage": 11.480174562938476,
+        "single_word": 0.0,
+        "mean_words": 3.375
+      },
+      "bindingness": {
+        "n": 132.0,
+        "exact": 132.0,
+        "verbatim": 132.0,
+        "correct_article": 132.0,
+        "non_degenerate": 131.0,
+        "multi_occur": 1.0,
+        "all_pass": 131.0,
+        "coverage": 8.397604414339416,
+        "single_word": 0.0,
+        "mean_words": 5.962121212121212
+      }
+    },
+    "Embed 8B": {
+      "scope": {
+        "n": 272.0,
+        "exact": 271.0,
+        "verbatim": 271.0,
+        "correct_article": 272.0,
+        "non_degenerate": 263.0,
+        "multi_occur": 9.0,
+        "all_pass": 262.0,
+        "coverage": 12.49371505751205,
+        "single_word": 0.0,
+        "mean_words": 3.613970588235294
+      },
+      "bindingness": {
+        "n": 132.0,
+        "exact": 132.0,
+        "verbatim": 132.0,
+        "correct_article": 132.0,
+        "non_degenerate": 130.0,
+        "multi_occur": 2.0,
+        "all_pass": 130.0,
+        "coverage": 7.874741226686159,
+        "single_word": 0.0,
+        "mean_words": 5.7727272727272725
+      }
+    },
+    "Rerank 0.6B": {
+      "scope": {
+        "n": 272.0,
+        "exact": 271.0,
+        "verbatim": 271.0,
+        "correct_article": 272.0,
+        "non_degenerate": 270.0,
+        "multi_occur": 1.0,
+        "all_pass": 269.0,
+        "coverage": 30.427520892701587,
+        "single_word": 0.0,
+        "mean_words": 14.106617647058824
+      },
+      "bindingness": {
+        "n": 132.0,
+        "exact": 132.0,
+        "verbatim": 132.0,
+        "correct_article": 132.0,
+        "non_degenerate": 131.0,
+        "multi_occur": 1.0,
+        "all_pass": 131.0,
+        "coverage": 8.296042556998534,
+        "single_word": 0.0,
+        "mean_words": 6.28030303030303
+      }
+    },
+    "Rerank 8B": {
+      "scope": {
+        "n": 272.0,
+        "exact": 271.0,
+        "verbatim": 271.0,
+        "correct_article": 272.0,
+        "non_degenerate": 268.0,
+        "multi_occur": 1.0,
+        "all_pass": 267.0,
+        "coverage": 28.886706653150654,
+        "single_word": 0.0,
+        "mean_words": 12.25
+      },
+      "bindingness": {
+        "n": 132.0,
+        "exact": 132.0,
+        "verbatim": 132.0,
+        "correct_article": 132.0,
+        "non_degenerate": 121.0,
+        "multi_occur": 11.0,
+        "all_pass": 121.0,
+        "coverage": 9.524926498492913,
+        "single_word": 0.0,
+        "mean_words": 7.159090909090909
+      }
+    }
+  },
+  "discrimination": {
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 11.666666666666666,
+      "spans_per_label": 1.2426470588235294,
+      "words_per_label": 10.580882352941176
+    },
+    "Qwen3.6-35B-A3B": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 66.66666666666667,
+      "spans_per_label": 1.0,
+      "words_per_label": 2.5220588235294117
+    },
+    "Qwen3.8-27B": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 98.33333333333333,
+      "spans_per_label": 1.0,
+      "words_per_label": 2.0220588235294117
+    },
+    "Rule/lexicon baseline": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 1.6666666666666667,
+      "spans_per_label": 2.261029411764706,
+      "words_per_label": 35.50735294117647
+    },
+    "Embed 0.6B": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 5.0,
+      "spans_per_label": 1.0,
+      "words_per_label": 3.8088235294117645
+    },
+    "Embed 4B": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 8.333333333333334,
+      "spans_per_label": 1.0,
+      "words_per_label": 3.375
+    },
+    "Embed 8B": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 11.666666666666666,
+      "spans_per_label": 1.0,
+      "words_per_label": 3.613970588235294
+    },
+    "Rerank 0.6B": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 6.666666666666667,
+      "spans_per_label": 1.0,
+      "words_per_label": 14.106617647058824
+    },
+    "Rerank 8B": {
+      "n_clauses": 132,
+      "n_multi": 60,
+      "separate_pct": 8.333333333333334,
+      "spans_per_label": 1.0,
+      "words_per_label": 12.25
+    }
+  },
+  "agreement": {
+    "Embed 0.6B": {
+      "scope": {
+        "hit": 209,
+        "n": 272,
+        "pct": 76.83823529411765
+      },
+      "bindingness": {
+        "hit": 67,
+        "n": 132,
+        "pct": 50.75757575757576
+      }
+    },
+    "Embed 4B": {
+      "scope": {
+        "hit": 196,
+        "n": 272,
+        "pct": 72.05882352941177
+      },
+      "bindingness": {
+        "hit": 79,
+        "n": 132,
+        "pct": 59.84848484848485
+      }
+    },
+    "Embed 8B": {
+      "scope": {
+        "hit": 214,
+        "n": 272,
+        "pct": 78.67647058823529
+      },
+      "bindingness": {
+        "hit": 92,
+        "n": 132,
+        "pct": 69.6969696969697
+      }
+    },
+    "Rerank 0.6B": {
+      "scope": {
+        "hit": 221,
+        "n": 272,
+        "pct": 81.25
+      },
+      "bindingness": {
+        "hit": 118,
+        "n": 132,
+        "pct": 89.39393939393939
+      }
+    },
+    "Rerank 8B": {
+      "scope": {
+        "hit": 223,
+        "n": 272,
+        "pct": 81.98529411764706
+      },
+      "bindingness": {
+        "hit": 123,
+        "n": 132,
+        "pct": 93.18181818181819
+      }
+    }
+  },
+  "by_label": {
+    "labour": {
+      "n": 97.0,
+      "all_pass": 81.0
+    },
+    "health": {
+      "n": 57.0,
+      "all_pass": 39.0
+    },
+    "safety": {
+      "n": 50.0,
+      "all_pass": 34.0
+    },
+    "environmental": {
+      "n": 134.0,
+      "all_pass": 110.0
+    }
+  },
+  "by_class": {
+    "aspirational": {
+      "n": 31.0,
+      "all_pass": 27.0
+    },
+    "hortatory": {
+      "n": 165.0,
+      "all_pass": 151.0
+    },
+    "mandatory": {
+      "n": 74.0,
+      "all_pass": 64.0
+    }
+  },
+  "failure_run": "Qwen3.8-27B",
+  "recall_run": "Embed 8B",
+  "top_k": 10,
+  "multi_span": {
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "scope": {
+        "n": 132,
+        "n_multi": 80,
+        "pct": 60.60606060606061
+      },
+      "bindingness": {
+        "n": 132,
+        "n_multi": 85,
+        "pct": 64.39393939393939
+      }
+    },
+    "Qwen3.6-35B-A3B": {
+      "scope": {
+        "n": 132,
+        "n_multi": 60,
+        "pct": 45.45454545454545
+      },
+      "bindingness": {
+        "n": 132,
+        "n_multi": 93,
+        "pct": 70.45454545454545
+      }
+    },
+    "Qwen3.8-27B": {
+      "scope": {
+        "n": 132,
+        "n_multi": 60,
+        "pct": 45.45454545454545
+      },
+      "bindingness": {
+        "n": 132,
+        "n_multi": 53,
+        "pct": 40.15151515151515
+      }
+    },
+    "Rule/lexicon baseline": {
+      "scope": {
+        "n": 132,
+        "n_multi": 126,
+        "pct": 95.45454545454545
+      },
+      "bindingness": {
+        "n": 132,
+        "n_multi": 62,
+        "pct": 46.96969696969697
+      }
+    }
+  },
+  "failures": {
+    "scope": {
+      "n_fail": 39,
+      "n_repeated": 38,
+      "n_other": 1,
+      "by_key": {
+        "labour": 6,
+        "health": 8,
+        "environmental": 25
+      },
+      "top_quotes": [
+        [
+          "environmental protection",
+          11
+        ],
+        [
+          "environmental",
+          8
+        ],
+        [
+          "health",
+          7
+        ],
+        [
+          "environmental measures",
+          6
+        ],
+        [
+          "labor",
+          2
+        ]
+      ]
+    },
+    "bindingness": {
+      "n_fail": 33,
+      "n_repeated": 32,
+      "n_other": 1,
+      "by_key": {
+        "hortatory": 30,
+        "mandatory": 3
+      },
+      "top_quotes": [
+        [
+          "shall strive to ensure",
+          28
+        ],
+        [
+          "shall strive to improve",
+          2
+        ],
+        [
+          "no contracting party may",
+          2
+        ],
+        [
+          "shall not apply domestic environmental laws",
+          1
+        ]
+      ]
+    }
+  },
+  "candidate_recall": {
+    "scope": {
+      "n": 272,
+      "recall_at_k": 95.95588235294117,
+      "rank1": 78.67647058823529
+    },
+    "bindingness": {
+      "n": 132,
+      "recall_at_k": 92.42424242424242,
+      "rank1": 69.6969696969697
+    },
+    "pooled": {
+      "n": 404,
+      "recall_at_k": 94.8019801980198,
+      "rank1": 75.74257425742574
+    }
+  },
+  "label_proximity": {
+    "n": 273,
+    "median": 1,
+    "mean": 5.186813186813187,
+    "distribution": {
+      "1": 73,
+      "0": 66,
+      "2": 58,
+      "5": 22,
+      "8": 19
+    }
+  }
+}

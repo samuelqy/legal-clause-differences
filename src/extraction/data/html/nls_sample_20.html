@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLS Sample 20 - Annotation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 { color: #333; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            vertical-align: top;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        tr:hover { background-color: #f1f1f1; }
+        .article-text {
+            max-width: 500px;
+            white-space: pre-wrap;
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+        .hl-scope {
+            background-color: #fff59d;
+            padding: 1px 2px;
+            border-radius: 2px;
+        }
+        .hl-bind {
+            background-color: #a5d6a7;
+            padding: 1px 2px;
+            border-radius: 2px;
+        }
+        .info-cell {
+            min-width: 180px;
+        }
+        .info-cell .name {
+            font-weight: bold;
+            color: #333;
+        }
+        .info-cell .article-num {
+            color: #666;
+            font-size: 0.9em;
+        }
+        .info-cell a {
+            color: #4CAF50;
+            text-decoration: none;
+            font-size: 0.85em;
+        }
+        .info-cell a:hover { text-decoration: underline; }
+        .annotation-cell {
+            min-width: 150px;
+        }
+        .annotation-cell input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        .annotation-cell select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        .confirm-cell {
+            text-align: center;
+        }
+        .confirm-cell input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        .stats {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: white;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .legend {
+            display: inline-block;
+            margin-left: 20px;
+        }
+        .legend-item {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        .legend-scope {
+            background-color: #fff59d;
+            padding: 2px 8px;
+            border-radius: 2px;
+        }
+        .legend-bind {
+            background-color: #a5d6a7;
+            padding: 2px 8px;
+            border-radius: 2px;
+        }
+        .progress-widget {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            min-width: 200px;
+            z-index: 1000;
+        }
+        .progress-text {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .progress-text #confirmed-widget {
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .progress-bar-container {
+            width: 100%;
+            height: 20px;
+            background-color: #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .progress-bar {
+            height: 100%;
+            background-color: #4CAF50;
+            transition: width 0.3s ease;
+            border-radius: 10px;
+        }
+        .export-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 15px 30px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .export-btn:hover { background-color: #45a049; }
+        .confirmed-row {
+            background-color: #e8f5e9 !important;
+        }
+    </style>
+</head>
+<body>
+    <h1>NLS Sample 20 - Annotation</h1>
+    <div class="stats">
+        <strong>Total:</strong> <span id="total-count">20</span> |
+        <strong>Confirmed:</strong> <span id="confirmed-count">0</span> |
+        <strong>Remaining:</strong> <span id="remaining-count">20</span> |
+        <span style="color: #4CAF50;">Auto-save enabled</span>
+        <button onclick="clearAutoSave()" style="margin-left: 10px; padding: 5px 10px; background-color: #f44336; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 12px;">Clear Auto-save</button>
+        <div class="legend">
+            <span class="legend-item"><span class="legend-scope">Scope</span></span>
+            <span class="legend-item"><span class="legend-bind">Bindingness</span></span>
+        </div>
+    </div>
+    <div class="progress-widget">
+        <div class="progress-text">
+            <strong>Confirmed:</strong> <span id="confirmed-widget">0</span>/<span id="total-widget">20</span>
+        </div>
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar" style="width: 0%"></div>
+        </div>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Document Info</th>
+                <th>Article Text</th>
+                <th>Scope</th>
+                <th>Bindingness</th>
+                <th>Confirm</th>
+            </tr>
+        </thead>
+        <tbody id="data-table">
+        </tbody>
+    </table>
+    <button class="export-btn" onclick="exportData()">Export JSON</button>
+
+    <script>
+        const data = [{"document_name": "BLEU - Libya BIT (2004)", "article_num": "6", "article_link": "https://edit.wti.org/document/show/2b3de63b-dfc0-4d7b-850e-83d3f66a77ec?textBlockId=248a1420-2148-4c77-962f-10b95a665273&page=1", "article_text": "For the purpose of this Agreement, the Contracting Parties shall strive to apply the following principles:\n1. Recognising the right of each Contracting Party to establish its own domestic labor standards, and to adopt or modify accordingly its labor laws, each Contracting Party shall strive to ensure that its laws provide for labor standards consistent with the internationally recognised labor rights set forth in paragraph 6 of Article 1 and shall strive to improve those standards in that light.\n2. The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic labor laws. Accordingly, each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their obligations as members of the International Labor Organisation and their commitments under the International Labor Organisation Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall strive to ensure that such labor principles and the internationally recognised labor rights set forth in paragraph 6 of Article 1 are recognised and protected by domestic law.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve labor standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any investment matters involving investors of the Contracting Parties and falling under the purpose of this Article.", "highlighted_text": "For the purpose of this Agreement, the Contracting Parties shall strive to apply the following principles:\n1. Recognising the right of each Contracting Party to establish its own domestic <span class=\"hl-scope\">labor</span> standards, and to adopt or modify accordingly its <span class=\"hl-scope\">labor</span> laws, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that its laws provide for <span class=\"hl-scope\">labor</span> standards consistent with the internationally recognised <span class=\"hl-scope\">labor</span> rights set forth in paragraph 6 of Article 1 and shall strive to improve those standards in that light.\n2. The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage investment by relaxing domestic <span class=\"hl-scope\">labor</span> laws. Accordingly, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their obligations as members of the International <span class=\"hl-scope\">Labor</span> Organisation and their commitments under the International <span class=\"hl-scope\">Labor</span> Organisation Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall <span class=\"hl-bind\">strive to ensure</span> that such <span class=\"hl-scope\">labor</span> principles and the internationally recognised <span class=\"hl-scope\">labor</span> rights set forth in paragraph 6 of Article 1 are recognised and protected by domestic law.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve <span class=\"hl-scope\">labor</span> standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any investment matters involving investors of the Contracting Parties and falling under the purpose of this Article.", "prefill_scope": "labour", "prefill_bindingness": "aspirational"}, {"document_name": "Austria - Kazakhstan BIT (2010)", "article_num": "5", "article_link": "https://edit.wti.org/document/show/15851600-aeee-4bfd-aba0-a625e9c9548c?textBlockId=4207ff14-3f5e-4627-b0c6-ea9ec8b63a91&page=1", "article_text": "(1) The Parties do not encourage an investment by weakening the requirements of its national legislation in the field of labour.\n(2) For the purposes of this Article, national legislation in the field of labour is directly related to the following internationally recognised labour rights:\n(a) The right of association;\n(b) The right to organise and to bargain collectively;\n(c) A prohibition on the use of any form of forced or compulsory labour;\n(d) Labour protections for children and young people, including a minimum age for the employment of children and the prohibition and elimination of the worst forms of child labour,\n(e) Acceptable conditions of work with respect to minimum wages, hours of work, and occupational safety and health,\n(f) Elimination of discrimination in employment and occupation.", "highlighted_text": "(1) The Parties <span class=\"hl-bind\">do not encourage</span> an investment by weakening the requirements of its national legislation in the field of <span class=\"hl-scope\">labour</span>.\n(2) For the purposes of this Article, national legislation in the field of <span class=\"hl-scope\">labour</span> is directly related to the following internationally recognised <span class=\"hl-scope\">labour</span> rights:\n(a) The right of association;\n(b) The right to organise and to bargain collectively;\n(c) A prohibition on the use of any form of forced or compulsory <span class=\"hl-scope\">labour</span>;\n(d) <span class=\"hl-scope\">Labour</span> protections for children and young people, including a minimum age for the employment of children and the prohibition and elimination of the worst forms of child <span class=\"hl-scope\">labour</span>,\n(e) Acceptable conditions of work with respect to minimum wages, hours of work, and occupational safety and health,\n(f) Elimination of discrimination in employment and occupation.", "prefill_scope": "labour", "prefill_bindingness": "aspirational"}, {"document_name": "Burkina Faso - Canada BIT (2015)", "article_num": "15", "article_link": "https://edit.wti.org/document/show/6145ab88-db09-438c-b022-17e4b6f1a528?textBlockId=7f0673d6-9b02-45ff-a399-fe10f0325898&page=2", "article_text": "The Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety or environmental measures. Accordingly, a Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, those measures to encourage the establishment, acquisition, expansion or retention in its territory of an investment of an investor. If a Party considers that the other Party has offered such an encouragement, it may request consultations with the other Party and the two Parties shall consult with a view to avoiding the encouragement.", "highlighted_text": "The Parties recognize that it is inappropriate to encourage investment by relaxing domestic <span class=\"hl-scope\">health</span>, <span class=\"hl-scope\">safety</span> or <span class=\"hl-scope\">environmental</span> measures. Accordingly, a Party <span class=\"hl-bind\">should not waive</span> or otherwise derogate from, or offer to waive or otherwise derogate from, those measures to encourage the establishment, acquisition, expansion or retention in its territory of an investment of an investor. If a Party considers that the other Party has offered such an encouragement, it may request consultations with the other Party and the two Parties shall consult with a view to avoiding the encouragement.", "prefill_scope": "health, safety, environmental", "prefill_bindingness": "hortatory"}, {"document_name": "Bangladesh - Turkey BIT (2012)", "article_num": "4", "article_link": "https://edit.wti.org/document/show/9e907ee4-8fe6-4215-9c7d-2fb7f037a222?textBlockId=a66cc328-5a4d-4d05-a8b1-53b27323c8df&page=1", "article_text": "1.  A Contracting Party shall not waive or otherwise derogate from its national public health and environmental policies as an encouragement or otherwise, to the establishment, acquisition, expansion, operation, management, maintenance, use, enjoyment and sale or other disposal of an investment of an investor of the other Contracting Party.\n2.  Each Contracting Party shall reserve the right to exercise all legal measures in case of loss, destruction or damages with regard to its public health or life or the environment by investments of the investors of the other Contracting Party.", "highlighted_text": "1.  A Contracting Party <span class=\"hl-bind\">shall not waive</span> or otherwise derogate from its national <span class=\"hl-scope\">public health</span> and <span class=\"hl-scope\">environmental</span> policies as an encouragement or otherwise, to the establishment, acquisition, expansion, operation, management, maintenance, use, enjoyment and sale or other disposal of an investment of an investor of the other Contracting Party.\n2.  Each Contracting Party shall reserve the right to exercise all legal measures in case of loss, destruction or damages with regard to its <span class=\"hl-scope\">public health</span> or life or the environment by investments of the investors of the other Contracting Party.", "prefill_scope": "health, environmental", "prefill_bindingness": "mandatory"}, {"document_name": "BLEU - United Arab Emirates BIT (2004)", "article_num": "5", "article_link": "https://edit.wti.org/document/show/41a83a80-7838-494f-8b33-905da5fa0675?textBlockId=ab6f4555-fecb-436e-95d6-6ac21d1ca4fe&page=1", "article_text": "1. Recognising the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental legislation, each Contracting Party shall strive to ensure that its legislation provide for high levels of environmental protection and shall strive to continue to improve this legislation.\n2. No Contracting Party shall change or relax its domestic environmental legislation to encourage investment, or investment maintenance or the expansion of the investment that shall be made in its territory.\n3. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve environmental protection standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "highlighted_text": "1. Recognising the right of each Contracting Party to establish its own levels of domestic <span class=\"hl-scope\">environmental</span> protection and <span class=\"hl-scope\">environmental</span> development policies and priorities, and to adopt or modify accordingly its <span class=\"hl-scope\">environmental</span> legislation, each Contracting Party shall strive to ensure that its legislation provide for high levels of <span class=\"hl-scope\">environmental</span> protection and shall strive to continue to improve this legislation.\n2. No Contracting Party <span class=\"hl-bind\">shall change or relax</span> its domestic <span class=\"hl-scope\">environmental</span> legislation to encourage investment, or investment maintenance or the expansion of the investment that shall be made in its territory.\n3. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve <span class=\"hl-scope\">environmental</span> protection standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "prefill_scope": "environmental", "prefill_bindingness": "mandatory"}, {"document_name": "BLEU - Mozambique BIT (2006)", "article_num": "7", "article_link": "https://edit.wti.org/document/show/2b3e5301-e565-49a2-bb77-cbed9b1b384d?textBlockId=71970f1d-6274-4306-9d57-3742b4152e97&page=1", "article_text": "1.  Recognizing the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental laws, each Contracting Party shall strive to continue to improve those laws.\n2.  The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic environmental laws. Accordingly; each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3.  The Contracting Parties reaffirm their commitments under the international environmental agreements, which they have accepted. They shall strive to ensure that such commitments are fully recognised and implemented by their domestic laws.\n4.  The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve environmental protection standards. Upon request by either Contracting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "highlighted_text": "1.  Recognizing the right of each Contracting Party to establish its own levels of domestic <span class=\"hl-scope\">environmental</span> protection and <span class=\"hl-scope\">environmental</span> development policies and priorities, and to adopt or modify accordingly its <span class=\"hl-scope\">environmental</span> laws, each Contracting Party shall strive to continue to improve those laws.\n2.  The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage investment by relaxing domestic <span class=\"hl-scope\">environmental</span> laws. Accordingly; each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3.  The Contracting Parties reaffirm their commitments under the international <span class=\"hl-scope\">environmental</span> agreements, which they have accepted. They shall <span class=\"hl-bind\">strive to ensure</span> that such commitments are fully recognised and implemented by their domestic laws.\n4.  The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve <span class=\"hl-scope\">environmental</span> protection standards. Upon request by either Contracting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "prefill_scope": "environmental", "prefill_bindingness": "aspirational"}, {"document_name": "BLEU - Kosovo BIT (2010)", "article_num": "6", "article_link": "https://edit.wti.org/document/show/9b7dbb3d-e821-46dc-90ff-08141b9c98ea?textBlockId=0ce78cba-222e-4405-9ba2-fb40875f964a&page=1", "article_text": "1. Recognising the right of each Contracting Party to establish its own domestic Iabour standards, and to adopt or modify accordingly its Iabour legislation, each Contracting Party shall strive to ensure that its legislation provides for Iabour standards consistent with the international Iabour standards set forth in paragraph 6 of Article 1 and shall strive to improve those standards in that light.\n2. The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic Iabour legislation. Accordingly, each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such legislation as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. Belgium and Luxembourg as members of the International Labour Organisation and Kosovo as a candidate for membership of the International Labour Organisation reaffirm the commitments under the International Labour Organisation Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall strive to ensure that such labour principles and the international labour standards set forth in paragraph 6 of Article 1 are recognised and protected by domestic legislation.", "highlighted_text": "1. Recognising the right of each Contracting Party to establish its own domestic <span class=\"hl-scope\">Iabour</span> standards, and to adopt or modify accordingly its <span class=\"hl-scope\">Iabour</span> legislation, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that its legislation provides for <span class=\"hl-scope\">Iabour</span> standards consistent with the international <span class=\"hl-scope\">Iabour</span> standards set forth in paragraph 6 of Article 1 and shall strive to improve those standards in that light.\n2. The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage investment by relaxing domestic <span class=\"hl-scope\">Iabour</span> legislation. Accordingly, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such legislation as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. Belgium and Luxembourg as members of the International <span class=\"hl-scope\">Labour</span> Organisation and Kosovo as a candidate for membership of the International <span class=\"hl-scope\">Labour</span> Organisation reaffirm the commitments under the International <span class=\"hl-scope\">Labour</span> Organisation Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall <span class=\"hl-bind\">strive to ensure</span> that such <span class=\"hl-scope\">labour</span> principles and the international <span class=\"hl-scope\">labour</span> standards set forth in paragraph 6 of Article 1 are recognised and protected by domestic legislation.", "prefill_scope": "labour", "prefill_bindingness": "aspirational"}, {"document_name": "BLEU - Ethiopia BIT (2006)", "article_num": "6", "article_link": "https://edit.wti.org/document/show/ac8e2af9-1c2b-4071-b49b-1a47963464df?textBlockId=7352ae5a-80e9-4f3d-9e7e-bcab99984296&page=1", "article_text": "1. Recognising the right of each Contracting Party to establish its own domestic labour standards, and to adopt or modify accordingly its labour legislation, each Contracting Party shall strive to ensure that its legislation provide for labour standards consistent with the internationally recognised labour rights set forth in paragraph 6 of Article 1 and shall strive to improve those standards in that light.\n2. The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic labour legislation. Accordingly, each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such legislation as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their obligations as members of the International Labour Organisation and their commitments under the International Labour Organisation Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall strive to ensure that such labour principles and the internationally recognised labour rights set forth in paragraph 6 of Article 1 are recognised and protected by domestic legislation.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve labour standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "highlighted_text": "1. Recognising the right of each Contracting Party to establish its own domestic <span class=\"hl-scope\">labour</span> standards, and to adopt or modify accordingly its <span class=\"hl-scope\">labour</span> legislation, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that its legislation provide for <span class=\"hl-scope\">labour</span> standards consistent with the internationally recognised <span class=\"hl-scope\">labour</span> rights set forth in paragraph 6 of Article 1 and shall strive to improve those standards in that light.\n2. The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage investment by relaxing domestic <span class=\"hl-scope\">labour</span> legislation. Accordingly, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such legislation as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their obligations as members of the International <span class=\"hl-scope\">Labour</span> Organisation and their commitments under the International <span class=\"hl-scope\">Labour</span> Organisation Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall <span class=\"hl-bind\">strive to ensure</span> that such <span class=\"hl-scope\">labour</span> principles and the internationally recognised <span class=\"hl-scope\">labour</span> rights set forth in paragraph 6 of Article 1 are recognised and protected by domestic legislation.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve <span class=\"hl-scope\">labour</span> standards. Upon request by either Contacting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "prefill_scope": "labour", "prefill_bindingness": "aspirational"}, {"document_name": "Japan - Morocco BIT (2020)", "article_num": "19", "article_link": "https://edit.wti.org/document/show/e092ac48-58c1-4564-993e-45ecd5909883?textBlockId=54f13fc4-231f-40e9-a24b-c9dec7372c77&page=2", "article_text": "Each Contracting Party shall refrain from encouraging investments by investors of the other Contracting Party by relaxing its health, safety or environmental measures, or by lowering its labour standards. To this effect, each Contracting Party should not waive or otherwise derogate from such measures or standards as an encouragement for the establishment, acquisition or expansion in its Territory of investments by investors of the other Contracting Party.", "highlighted_text": "Each Contracting Party <span class=\"hl-bind\">shall refrain</span> from encouraging investments by investors of the other Contracting Party by relaxing its <span class=\"hl-scope\">health</span>, <span class=\"hl-scope\">safety</span> or <span class=\"hl-scope\">environmental</span> measures, or by lowering its <span class=\"hl-scope\">labour</span> standards. To this effect, each Contracting Party <span class=\"hl-bind\">should not waive</span> or otherwise derogate from such measures or standards as an encouragement for the establishment, acquisition or expansion in its Territory of investments by investors of the other Contracting Party.", "prefill_scope": "health, safety, environmental, labour", "prefill_bindingness": "hortatory"}, {"document_name": "Austria - Kosovo BIT (2010)", "article_num": "5", "article_link": "https://edit.wti.org/document/show/56d32f3b-139e-4e0d-85d9-89aaf67e9402?textBlockId=79caed7d-1d15-4b1e-b10a-33af38285b10&page=1", "article_text": "(1) The Contracting Parties recognise that it is inappropriate to encourage an investment by weakening domestic labour laws.\n(2) For the purposes of this Article, \"labour laws\" means each Contracting Party's statutes or regulations, that are directly related to the following internationally recognised labour rights:\n(a) The right of association;\n(b) The right to organise and to bargain collectively;\n(c) A prohibition on the use of any form of forced or compulsory labour;\n(d) Labour protections for children and young people, including a minimum age for the employment of children and the prohibition and elimination of the worst forms of child labour;\n(e) Acceptable conditions of work with respect to minimum wages, hours of work, and occupational safety and health.\n(f) Elimination of discrimination in employment and occupation.", "highlighted_text": "(1) The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage an investment by weakening domestic <span class=\"hl-scope\">labour</span> laws.\n(2) For the purposes of this Article, \"<span class=\"hl-scope\">labour</span> laws\" means each Contracting Party's statutes or regulations, that are directly related to the following internationally recognised <span class=\"hl-scope\">labour</span> rights:\n(a) The right of association;\n(b) The right to organise and to bargain collectively;\n(c) A prohibition on the use of any form of forced or compulsory <span class=\"hl-scope\">labour</span>;\n(d) <span class=\"hl-scope\">Labour</span> protections for children and young people, including a minimum age for the employment of children and the prohibition and elimination of the worst forms of child <span class=\"hl-scope\">labour</span>;\n(e) Acceptable conditions of work with respect to minimum wages, hours of work, and occupational safety and health.\n(f) Elimination of discrimination in employment and occupation.", "prefill_scope": "labour", "prefill_bindingness": "aspirational"}, {"document_name": "Austria - Kosovo BIT (2010)", "article_num": "4", "article_link": "https://edit.wti.org/document/show/56d32f3b-139e-4e0d-85d9-89aaf67e9402?textBlockId=041eb321-def1-4f22-864e-c1a88e3b7824&page=1", "article_text": "The Contracting Parties recognise that it is inappropriate to encourage an investment by weakening domestic environmental laws.", "highlighted_text": "The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage an investment by weakening domestic <span class=\"hl-scope\">environmental</span> laws.", "prefill_scope": "environmental", "prefill_bindingness": "aspirational"}, {"document_name": "BLEU - Guatemala BIT (2005)", "article_num": "13", "article_link": "https://edit.wti.org/document/show/dfc21339-8884-4108-a34a-56af967aed8d?textBlockId=2249f856-f564-4811-aaa0-5f6244306d6d&page=1", "article_text": "1. The Contracting Parties recognise the right of each one to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental laws. Each Contracting Party shall strive to ensure that its laws provide for high levels of environmental protection and shall strive to continue to improve those laws.\n2. The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic environmental laws. Accordingly, each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their commitments under the international environmental agreements, which they have accepted. They shall strive to ensure that such commitments are fully recognised and implemented by their domestic laws.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve environmental protection standards. Upon request by either contracting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this article.", "highlighted_text": "1. The Contracting Parties recognise the right of each one to establish its own levels of domestic <span class=\"hl-scope\">environmental</span> protection and <span class=\"hl-scope\">environmental</span> development policies and priorities, and to adopt or modify accordingly its <span class=\"hl-scope\">environmental</span> laws. Each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that its laws provide for high levels of <span class=\"hl-scope\">environmental</span> protection and shall strive to continue to improve those laws.\n2. The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage investment by relaxing domestic <span class=\"hl-scope\">environmental</span> laws. Accordingly, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their commitments under the international <span class=\"hl-scope\">environmental</span> agreements, which they have accepted. They shall <span class=\"hl-bind\">strive to ensure</span> that such commitments are fully recognised and implemented by their domestic laws.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve <span class=\"hl-scope\">environmental</span> protection standards. Upon request by either contracting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this article.", "prefill_scope": "environmental", "prefill_bindingness": "aspirational"}, {"document_name": "BLEU - Togo BIT (2009)", "article_num": "5", "article_link": "https://edit.wti.org/document/show/8ecfb8bd-108b-4e6d-8d4e-89a5aede202e?textBlockId=adf3e447-e143-4d55-8371-45e54ea62314&page=1", "article_text": "1. Recognising that each Contracting Party has the right to establish its own levels of environmental protection and determine its policies and priorities and the matters of environment and development and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ensure that its legislation will ensure a high level of environmental protection and shall make every effort to constantly improve that legislation.\n2. The Contracting Parties recognise that it is inappropriate to ease the domestic legislation in the field of environment in order to encourage investment. In this regard, each Contracting Party will ensure that it is not granted exemption or derogation from any other way to such legislation, nor be offered opportunities for exemption or derogation to promote the establishment, maintenance or expansion of an investment in its territory.\n3. The Contracting Parties reaffirm their commitments under international agreements in the field of environment. They shall ensure that such commitments are fully recognized and applied in accordance with their national legislation.\n4. The Parties recognise that enhanced mutual cooperation provides opportunities to improve environmental standards. At the request of one of the Parties, the parties agree that the representatives of their Governments shall meet for consultations on any mati\u00e9re falling within the scope of this Article.", "highlighted_text": "1. Recognising that each Contracting Party has the right to establish its own levels of environmental protection and determine its policies and priorities and the matters of <span class=\"hl-scope\">environment</span> and development and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ensure that its legislation will ensure a high level of environmental protection and shall make every effort to constantly improve that legislation.\n2. The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to ease the domestic legislation in the field of <span class=\"hl-scope\">environment</span> in order to encourage investment. In this regard, each Contracting Party will ensure that it is not granted exemption or derogation from any other way to such legislation, nor be offered opportunities for exemption or derogation to promote the establishment, maintenance or expansion of an investment in its territory.\n3. The Contracting Parties reaffirm their commitments under international agreements in the field of <span class=\"hl-scope\">environment</span>. They shall ensure that such commitments are fully recognized and applied in accordance with their national legislation.\n4. The Parties recognise that enhanced mutual cooperation provides opportunities to improve environmental standards. At the request of one of the Parties, the parties agree that the representatives of their Governments shall meet for consultations on any mati\u00e9re falling within the scope of this Article.", "prefill_scope": "environmental", "prefill_bindingness": "aspirational"}, {"document_name": "Bahrain - BLEU BIT (2006)", "article_num": "5", "article_link": "https://edit.wti.org/document/show/4a1b7ac4-197e-40ee-8e1d-335bbdc918dc?textBlockId=6e8ed65b-7a05-4dc4-913d-b90398e1c7ec&page=1", "article_text": "1. Recognising the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental laws, each Contracting Party shall strive to ensure that its laws provide for high levels of environmental protection and shall strive to continue to improve those laws.\n2. The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic environmental laws. Accordingly, each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their commitments under the international environmental agreements, which they have accepted, They shall strive to ensure that such commitments are fully recognised and implemented by their domestic laws.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve environmental protection standards.", "highlighted_text": "1. Recognising the right of each Contracting Party to establish its own levels of domestic <span class=\"hl-scope\">environmental</span> protection and <span class=\"hl-scope\">environmental</span> development policies and priorities, and to adopt or modify accordingly its <span class=\"hl-scope\">environmental</span> laws, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that its laws provide for high levels of <span class=\"hl-scope\">environmental</span> protection and shall strive to continue to improve those laws.\n2. The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to encourage investment by relaxing domestic <span class=\"hl-scope\">environmental</span> laws. Accordingly, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their commitments under the international <span class=\"hl-scope\">environmental</span> agreements, which they have accepted, They shall <span class=\"hl-bind\">strive to ensure</span> that such commitments are fully recognised and implemented by their domestic laws.\n4. The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve <span class=\"hl-scope\">environmental</span> protection standards.", "prefill_scope": "environmental", "prefill_bindingness": "aspirational"}, {"document_name": "United Republic of Tanzania - Turkey BIT (2011)", "article_num": "4", "article_link": "https://edit.wti.org/document/show/8ebd934f-0eea-4fce-bf35-3b10ef41a836?textBlockId=795246f5-7929-4720-82da-8e8f6a6c9f0d&page=1", "article_text": "The Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety and environmental measures. Accordingly, a Party should not waive or offer to waive or otherwise derogate from, such measures as an encouragement fof the establishment, acquisition, expansion or retention in its territory of an investment of an investor. If a Party considers that the other Party has offered such an encouragement, it may request consultations with the other Party and the two Parties shall consult with a view to avoiding any such encouragement.", "highlighted_text": "The Parties recognize that it is inappropriate to encourage investment by relaxing domestic <span class=\"hl-scope\">health</span>, <span class=\"hl-scope\">safety</span> and <span class=\"hl-scope\">environmental</span> measures. Accordingly, a Party <span class=\"hl-bind\">should not waive</span> or offer to waive or otherwise derogate from, such measures as an encouragement fof the establishment, acquisition, expansion or retention in its territory of an investment of an investor. If a Party considers that the other Party has offered such an encouragement, it may request consultations with the other Party and the two Parties shall consult with a view to avoiding any such encouragement.", "prefill_scope": "health, safety, environmental", "prefill_bindingness": "hortatory"}, {"document_name": "BLEU - Serbia BIT (2004)", "article_num": "6", "article_link": "https://edit.wti.org/document/show/6c14fa67-9a59-424e-857f-2acfdafa96d3?textBlockId=bcd5d095-0bec-45c8-9b5f-8ff56be42b4b&page=1", "article_text": "1. Recognizing the right of each Contracting Party to establish its own national labour standards, and to adopt or modify accordingly its labour legislation, each Contracting Party shall strive to ensure that its national legislation provide for labour standards consistent with the internationally recognized labour rights and shall strive to improve those standards in that light.\n2. The Contracting Parties recognize that it is inappropriate to encourage investment by relaxing national labour legislation. Accordingly, each Contracting Party shall strive to ensure that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such legislation as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their obligations as members of the International Labour Organization and their commitments under the International Labour Organization Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall strive to ensure that such labour principles and the internationally recognized labour rights are recognized and protected by national legislation.\n4. The Contracting Parties recognize that co-operation between them provides enhanced opportunities to improve labour standards. Upon request by either Contracting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "highlighted_text": "1. Recognizing the right of each Contracting Party to establish its own national <span class=\"hl-scope\">labour</span> standards, and to adopt or modify accordingly its <span class=\"hl-scope\">labour</span> legislation, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that its national legislation provide for <span class=\"hl-scope\">labour</span> standards consistent with the internationally recognized <span class=\"hl-scope\">labour</span> rights and shall strive to improve those standards in that light.\n2. The Contracting Parties <span class=\"hl-bind\">recognize that it is inappropriate</span> to encourage investment by relaxing national <span class=\"hl-scope\">labour</span> legislation. Accordingly, each Contracting Party shall <span class=\"hl-bind\">strive to ensure</span> that it does not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such legislation as an encouragement for the establishment, maintenance or expansion in its territory of an investment.\n3. The Contracting Parties reaffirm their obligations as members of the International <span class=\"hl-scope\">Labour</span> Organization and their commitments under the International <span class=\"hl-scope\">Labour</span> Organization Declaration on Fundamental Principles and Rights at Work and its Follow-up. The Contracting Parties shall <span class=\"hl-bind\">strive to ensure</span> that such <span class=\"hl-scope\">labour</span> principles and the internationally recognized <span class=\"hl-scope\">labour</span> rights are recognized and protected by national legislation.\n4. The Contracting Parties recognize that co-operation between them provides enhanced opportunities to improve <span class=\"hl-scope\">labour</span> standards. Upon request by either Contracting Party, the other Contracting Party shall accept to hold expert consultations on any matter falling under the purpose of this Article.", "prefill_scope": "labour", "prefill_bindingness": "aspirational"}, {"document_name": "Japan - Lao People's Democratic Republic BIT (2008)", "article_num": "24", "article_link": "https://edit.wti.org/document/show/c00a676d-44b9-4ac7-83d0-a529371bb522?textBlockId=0fe282f7-4783-4902-9cbd-4ab42ce2eed5&page=2", "article_text": "The Contracting Parties recognise that it is inappropriate to encourage investment by investors of the other Contracting Party by relaxing environmental measures. To this effect each Contracting Party should not waive or otherwise derogate from such environmental measures as an encouragement for the establishment, acquisition or expansion in its Area of investments by investors of the other Contracting Party.", "highlighted_text": "The Contracting Parties recognise that it is inappropriate to encourage investment by investors of the other Contracting Party by relaxing <span class=\"hl-scope\">environmental</span> measures. To this effect each Contracting Party <span class=\"hl-bind\">should not waive</span> or otherwise derogate from such <span class=\"hl-scope\">environmental</span> measures as an encouragement for the establishment, acquisition or expansion in its Area of investments by investors of the other Contracting Party.", "prefill_scope": "environmental", "prefill_bindingness": "hortatory"}, {"document_name": "BLEU - Togo BIT (2009)", "article_num": "6", "article_link": "https://edit.wti.org/document/show/8ecfb8bd-108b-4e6d-8d4e-89a5aede202e?textBlockId=a0e9a69a-9a45-41c5-9c82-c668d7f07520&page=1", "article_text": "1. Recognising that each Contracting Party has the right to set its own standards of labour protection and to adopt or amend its appropriate laws accordingly, each Contracting Party shall ensure that its laws and regulations lay down labour standards consistent with the universally recognised rights of workers set forth in paragraph 6 of Article 1, and shall continuously improve such standards.\n2. The Contracting Parties recognise that it is inappropriate to ease labour legislation in order to encourage investment. In this regard, each Contracting Party will ensure that it is not granted exemption or derogation from any other way to such legislation, nor be offered opportunities for exemption or derogation to promote the establishment, maintenance or expansion of an investment in its territory.\n3. The Contracting Parties reaffirm their obligations as members of the International Labor Organization as well as that their commitments under the ILO Declaration on Fundamental Principles and Rights at Work and its follow-up. The Contracting Parties shall ensure that the universally accepted principles and rights of workers set forth in paragraph 6 of Article 1 are recognized and protected in their domestic legislation.\n4. The Parties recognise that enhanced mutual cooperation provides opportunities to improve labour standards of protection. At the request of one of the Parties, the other Party shall accept that representatives of their Governments shall meet for consultations on any matter falling within the scope of this Article.", "highlighted_text": "1. Recognising that each Contracting Party has the right to set its own standards of <span class=\"hl-scope\">labour</span> protection and to adopt or amend its appropriate laws accordingly, each Contracting Party shall ensure that its laws and regulations lay down <span class=\"hl-scope\">labour</span> standards consistent with the universally recognised rights of workers set forth in paragraph 6 of Article 1, and shall continuously improve such standards.\n2. The Contracting Parties <span class=\"hl-bind\">recognise that it is inappropriate</span> to ease <span class=\"hl-scope\">labour</span> legislation in order to encourage investment. In this regard, each Contracting Party will ensure that it is not granted exemption or derogation from any other way to such legislation, nor be offered opportunities for exemption or derogation to promote the establishment, maintenance or expansion of an investment in its territory.\n3. The Contracting Parties reaffirm their obligations as members of the International <span class=\"hl-scope\">Labor</span> Organization as well as that their commitments under the ILO Declaration on Fundamental Principles and Rights at Work and its follow-up. The Contracting Parties shall ensure that the universally accepted principles and rights of workers set forth in paragraph 6 of Article 1 are recognized and protected in their domestic legislation.\n4. The Parties recognise that enhanced mutual cooperation provides opportunities to improve <span class=\"hl-scope\">labour</span> standards of protection. At the request of one of the Parties, the other Party shall accept that representatives of their Governments shall meet for consultations on any matter falling within the scope of this Article.", "prefill_scope": "labour", "prefill_bindingness": "aspirational"}, {"document_name": "Japan - Saudi Arabia BIT (2013)", "article_num": "21", "article_link": "https://edit.wti.org/document/show/43db12cc-7489-4c91-9297-2a5f275239b5?textBlockId=346e010f-657a-4958-9127-24b5473455a1&page=2", "article_text": "The Contracting Parties recognize that it is inappropriate to encourage investment by investors of the other Contracting Party by relaxing environmental measures. To this effect each Contracting Party should not waive or otherwise derogate from such environmental measures as an encouragement for the establishment, acquisition or expansion of investments by investors of the other Contracting Party.", "highlighted_text": "The Contracting Parties recognize that it is inappropriate to encourage investment by investors of the other Contracting Party by relaxing <span class=\"hl-scope\">environmental</span> measures. To this effect each Contracting Party <span class=\"hl-bind\">should not waive</span> or otherwise derogate from such <span class=\"hl-scope\">environmental</span> measures as an encouragement for the establishment, acquisition or expansion of investments by investors of the other Contracting Party.", "prefill_scope": "environmental", "prefill_bindingness": "hortatory"}, {"document_name": "Cambodia - Japan BIT (2007)", "article_num": "24", "article_link": "https://edit.wti.org/document/show/78a4e375-f1e5-4bb3-bfb5-8178243e3a10?textBlockId=2debc447-1e44-47d6-911c-00d2e6f23fbc&page=2", "article_text": "The Contracting Parties shall refrain from encouraging investment by investors of the other Contracting Party by relaxing environmental measures. To this effect each Contracting Party should not waive or otherwise derogate from such environmental measures as an encouragement for the establishment, acquisition or expansion in its Area of investments by investors of the other Contracting Party.", "highlighted_text": "The Contracting Parties <span class=\"hl-bind\">shall refrain</span> from encouraging investment by investors of the other Contracting Party by relaxing <span class=\"hl-scope\">environmental</span> measures. To this effect each Contracting Party <span class=\"hl-bind\">should not waive</span> or otherwise derogate from such <span class=\"hl-scope\">environmental</span> measures as an encouragement for the establishment, acquisition or expansion in its Area of investments by investors of the other Contracting Party.", "prefill_scope": "environmental", "prefill_bindingness": "hortatory"}];
+        const labels = {};
+        const STORAGE_KEY = 'nlsSample20Labels';
+
+        function init() {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) {
+                try {
+                    Object.assign(labels, JSON.parse(saved));
+                } catch (e) {
+                    console.error('Error loading:', e);
+                }
+            }
+
+            const tbody = document.getElementById('data-table');
+            data.forEach((art, i) => {
+                // Use saved label if exists, otherwise use prefill
+                const label = labels[i] || {
+                    scope: art.prefill_scope,
+                    bindingness: art.prefill_bindingness,
+                    confirmed: false
+                };
+                
+                // Save prefill if no saved data
+                if (!labels[i]) {
+                    labels[i] = label;
+                }
+
+                const row = document.createElement('tr');
+                row.id = 'row-' + i;
+                row.innerHTML = `
+                    <td>${i + 1}</td>
+                    <td class="info-cell">
+                        <div class="name">${art.document_name}</div>
+                        <div class="article-num">Article ${art.article_num}</div>
+                        <a href="${art.article_link}" target="_blank">View source</a>
+                    </td>
+                    <td class="article-text">${art.highlighted_text}</td>
+                    <td class="annotation-cell">
+                        <input type="text" id="scope-${i}" placeholder="e.g., environmental, labour" 
+                               value="${label.scope || ''}" onchange="saveInput(${i})">
+                    </td>
+                    <td class="annotation-cell">
+                        <select id="bind-${i}" onchange="saveInput(${i})">
+                            <option value="">-- Select --</option>
+                            <option value="mandatory" ${label.bindingness === 'mandatory' ? 'selected' : ''}>mandatory</option>
+                            <option value="hortatory" ${label.bindingness === 'hortatory' ? 'selected' : ''}>hortatory</option>
+                            <option value="aspirational" ${label.bindingness === 'aspirational' ? 'selected' : ''}>aspirational</option>
+                        </select>
+                    </td>
+                    <td class="confirm-cell">
+                        <input type="checkbox" id="confirm-${i}" 
+                               ${label.confirmed ? 'checked' : ''} 
+                               onchange="toggleConfirm(${i})">
+                    </td>
+                `;
+                tbody.appendChild(row);
+            });
+
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(labels));
+            updateProgress();
+            updateRowStyles();
+        }
+
+        function saveInput(index) {
+            const scope = document.getElementById('scope-' + index).value.trim();
+            const bindingness = document.getElementById('bind-' + index).value;
+            const confirmed = document.getElementById('confirm-' + index).checked;
+
+            labels[index] = { scope, bindingness, confirmed };
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(labels));
+        }
+
+        function toggleConfirm(index) {
+            const scope = document.getElementById('scope-' + index).value.trim();
+            const bindingness = document.getElementById('bind-' + index).value;
+            const confirmed = document.getElementById('confirm-' + index).checked;
+
+            labels[index] = { scope, bindingness, confirmed };
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(labels));
+            updateProgress();
+            updateRowStyles();
+        }
+
+        function updateProgress() {
+            const total = data.length;
+            const confirmed = Object.values(labels).filter(l => l.confirmed).length;
+            const remaining = total - confirmed;
+            const pct = (confirmed / total) * 100;
+
+            document.getElementById('total-count').textContent = total;
+            document.getElementById('confirmed-count').textContent = confirmed;
+            document.getElementById('remaining-count').textContent = remaining;
+            document.getElementById('total-widget').textContent = total;
+            document.getElementById('confirmed-widget').textContent = confirmed;
+            document.getElementById('progress-bar').style.width = pct + '%';
+        }
+
+        function updateRowStyles() {
+            data.forEach((_, i) => {
+                const row = document.getElementById('row-' + i);
+                if (labels[i]?.confirmed) {
+                    row.classList.add('confirmed-row');
+                } else {
+                    row.classList.remove('confirmed-row');
+                }
+            });
+        }
+
+        function exportData() {
+            const exportData = data.map((art, i) => ({
+                document_name: art.document_name,
+                article_num: art.article_num,
+                article_link: art.article_link,
+                article_text: art.article_text,
+                scope: labels[i]?.scope || null,
+                bindingness: labels[i]?.bindingness || null,
+                confirmed: labels[i]?.confirmed || false
+            }));
+
+            const dataStr = JSON.stringify(exportData, null, 2);
+            const blob = new Blob([dataStr], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'nls_annotations.json';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function clearAutoSave() {
+            if (confirm('Clear all saved annotations and reset to prefilled values?')) {
+                localStorage.removeItem(STORAGE_KEY);
+                Object.keys(labels).forEach(k => delete labels[k]);
+                
+                data.forEach((art, i) => {
+                    labels[i] = {
+                        scope: art.prefill_scope,
+                        bindingness: art.prefill_bindingness,
+                        confirmed: false
+                    };
+                    document.getElementById('scope-' + i).value = art.prefill_scope;
+                    document.getElementById('bind-' + i).value = art.prefill_bindingness;
+                    document.getElementById('confirm-' + i).checked = false;
+                });
+
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(labels));
+                updateProgress();
+                updateRowStyles();
+            }
+        }
+
+        init();
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+Few-shot LLM, model=Qwen/Qwen3-4B-Instruct-2507, num_shots=5, n=117 clauses
+test=data/labeled/nls_test_117.json  fewshot=data/labeled/nls_fewshot_15.json
+
+Metrics (percent)
+  Scope:       F1=98.73%  Exact=94.87%  P=98.73%  R=98.73%
+  Bindingness: Acc=82.91%  MacroF1=75.91%
+  Reproduction check vs expected {'scope_f1': 98.73, 'scope_exact': 94.87, 'bind_accuracy': 84.62, 'bind_macro_f1': 77.86}: MISMATCH
+  got: scope_f1=98.73, scope_exact=94.87, bind_accuracy=82.91, bind_macro_f1=75.91
+
+Bindingness confusion matrix (rows = gold, cols = predicted)
+                 mandatory    hortatory aspirational        total
+mandatory               22            8            0           30
+hortatory                0           67            3           70
+aspirational             1            8            8           17
+total                   23           83           11          117
+
+Misclassified bindingness (20)
+- Austria - Kazakhstan BIT (2010) | art. 5 | gold=aspirational pred=hortatory | raw='hortatory'
+    (1) The Parties do not encourage an investment by weakening the requirements of its national legislation in the field of labour. (2) For the purposes of this Article, national legislation in the field of labour is directly related to the following internationally recognised labour rights: (a) The ri
+- BLEU - Ethiopia BIT (2006) | art. 6 | gold=aspirational pred=hortatory | raw='hortatory'
+    1. Recognising the right of each Contracting Party to establish its own domestic labour standards, and to adopt or modify accordingly its labour legislation, each Contracting Party shall strive to ensure that its legislation provide for labour standards consistent with the internationally recognised
+- BLEU - Guatemala BIT (2005) | art. 13 | gold=aspirational pred=hortatory | raw='hortatory'
+    1. The Contracting Parties recognise the right of each one to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental laws. Each Contracting Party shall strive to ensure that its laws pr
+- BLEU - Togo BIT (2009) | art. 5 | gold=aspirational pred=hortatory | raw='hortatory'
+    1. Recognising that each Contracting Party has the right to establish its own levels of environmental protection and determine its policies and priorities and the matters of environment and development and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ensu
+- Bahrain - BLEU BIT (2006) | art. 5 | gold=aspirational pred=hortatory | raw='hortatory'
+    1. Recognising the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental laws, each Contracting Party shall strive to ensure that its laws provide fo
+- BLEU - Serbia BIT (2004) | art. 6 | gold=aspirational pred=hortatory | raw='hortatory'
+    1. Recognizing the right of each Contracting Party to establish its own national labour standards, and to adopt or modify accordingly its labour legislation, each Contracting Party shall strive to ensure that its national legislation provide for labour standards consistent with the internationally r
+- BLEU - Togo BIT (2009) | art. 6 | gold=aspirational pred=mandatory | raw='mandatory'
+    1. Recognising that each Contracting Party has the right to set its own standards of labour protection and to adopt or amend its appropriate laws accordingly, each Contracting Party shall ensure that its laws and regulations lay down labour standards consistent with the universally recognised rights
+- BLEU - Congo, Democratic Republic of the BIT (2005) | art. 6 | gold=mandatory pred=hortatory | raw='hortatory'
+    1. Recognising that each Contracting Party has the right to determine its own labour standards of protection and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ensure that its legislation provides labour standards consistent with the internationally recogni
+- Colombia - France BIT (2014) | art. 10 | gold=mandatory pred=hortatory | raw='hortatory'
+    Labour 1. Without prejudice to article 6, nothing in this Agreement shall be construed as preventing a contracting party adopts or maintains or enforce any measure to ensure that investment activity in its territory is undertaken in pursuance of environmental legislation, health and employment in th
+- Mexico - Trinidad and Tobago BIT (2006) | art. 31 | gold=aspirational pred=hortatory | raw='hortatory'
+    The Contracting Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety or environmental measures. If a Contracting Party considers that the other Contracting Party has offered such an encouragement, it may request consultations under Article 30 with th
+- BLEU - Botswana BIT (2006) | art. 5 | gold=hortatory pred=aspirational | raw='aspirational'
+    1. Recognising the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental legislation, each Contracting Party shall strive to ensure that its legislat
+- BLEU - Colombia BIT (2009) | art. VIII | gold=aspirational pred=hortatory | raw='hortatory'
+    1. The Contracting Parties recognize: a. The right of each Contracting Party to establish its own domestic labour standards, and to adopt or modify accordingly its labour legislation; b. That each Contracting Party shall endeavour to ensure that the principles set forth in paragraph 6 of Article I b
+- BLEU - Congo, Democratic Republic of the BIT (2005) | art. 5 | gold=mandatory pred=hortatory | raw='hortatory'
+    1. Recognising that each Contracting Party has the right to establish its own levels of environmental protection and determine its policies and priorities in relation to the environment and development; and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ens
+- BLEU - Madagascar BIT (2005) | art. 5 | gold=mandatory pred=hortatory | raw='hortatory'
+    1. Recognising that each Contracting Party has the right to establish its own levels of environmental protection and determine its policies and priorities in relation to the environment and development; and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ens
+- BLEU - Madagascar BIT (2005) | art. 6 | gold=mandatory pred=hortatory | raw='hortatory'
+    1. Recognising that each Contracting Party has the right to determine its own labour standards of protection and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ensure that its legislation provides labour standards consistent with the internationally recogni
+- BLEU - Montenegro BIT (2010) | art. 5 | gold=hortatory pred=aspirational | raw='aspirational'
+    1. Recognising the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental legislation, each Contracting Party shall strive to ensure that its legislat
+- BLEU - Peru BIT (2005) | art. 6 | gold=hortatory pred=aspirational | raw='aspirational'
+    1. Recognising the right of each Contracting Party to establish its own domestic labour standards, and to adopt or modify accordingly its labour legislation, each Contracting Party shall strive to ensure that its legislation provide for labour standards consistent with the internationally recognised
+- BLEU - Rwanda BIT (2007) | art. 5 | gold=mandatory pred=hortatory | raw='hortatory'
+    1. Recognising that each Contracting Party has the right to establish its own levels of environmental protection and determine its policies and priorities in relation to the environment and development; and to adopt or modify accordingly Ad hoc its laws, each Contracting Party shall endeavour to ens
+- BLEU - Rwanda BIT (2007) | art. 6 | gold=mandatory pred=hortatory | raw='hortatory'
+    1. Recognising that each Contracting Party has the right to determine its own labour standards of protection and to adopt or modify laws accordingly its ad hoc, each Contracting Party shall endeavour to ensure that its legislation provides labour standards consistent with the internationally recogni
+- Bahrain - Bangladesh BIT (2015) | art. 4 | gold=mandatory pred=hortatory | raw='hortatory'
+    Investment objectives should be achieved without relaxing health, safety and environmental measures of general application. If the Contracting Party in whose territory the investment is made, suffers from a loss, destruction or damages with regard to its public health or life or the environment, inc
+
+Misclassified scope (6)
+- Bangladesh - Turkey BIT (2012) | art. 4 | gold=['environmental', 'health'] pred=['environmental'] | raw='public health, environmental'
+    1. A Contracting Party shall not waive or otherwise derogate from its national public health and environmental policies as an encouragement or otherwise, to the establishment, acquisition, expansion, operation, management, maintenance, use, enjoyment and sale or other disposal of an investment of an
+- Canada - Côte d'Ivoire BIT (2014) | art. 15 | gold=['environmental', 'health', 'safety'] pred=['environmental', 'health', 'labour', 'safety'] | raw='health, safety, environmental, labour, human rights, community relations, anti-corruption'
+    1. The Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety or environmental measures. Accordingly, a Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, those measures to encourage the establishment, acqu
+- Iran, Islamic Republic of - Slovakia BIT (2016) | art. 10 | gold=['environmental', 'health', 'labour', 'safety'] pred=['environmental', 'labour', 'safety'] | raw='labour, public health, safety, environmental'
+    1. The Contracting Parties recognize that it is inappropriate to encourage investment by relaxing labor, public health, safety or environmental measures. They shall not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such measures as an encouragement for the establish
+- Canada - Mali BIT (2014) | art. 15 | gold=['environmental', 'health', 'safety'] pred=['environmental', 'health', 'labour', 'safety'] | raw='health, safety, environmental, labour, human rights, community relations, anti-corruption'
+    1. The Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety, or environmental measures. Accordingly, a Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, those measures to encourage the establishment, acq
+- Iraq - Saudi Arabia BIT (2019) | art. 19 | gold=['environmental'] pred=['environmental', 'safety'] | raw='environmental, safety'
+    The Contracting Parties recognize that it is not appropriate to encourage investors of the other Contracting Party to invest by leniency in procedures related to environmental safety, and accordingly, each Contracting Party must not condone or lower those environmental measures as a way to encourage
+- Lithuania - Turkey BIT (2018) | art. 17 | gold=['environmental', 'health', 'labour', 'safety'] pred=['environmental', 'labour', 'safety'] | raw='labor, public health, safety, environmental'
+    1. The Contracting Parties recognize that it is inappropriate to encourage investment by relaxing labor, public health, safety or environmental measures. They shall not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such measures as an encouragement for the establish

@@ -1,0 +1,118 @@
+{
+ "dataset": "A",
+ "config": "src/tool/runs/0917_final/0917_a_30b.yaml",
+ "config_sha256": "837b07cd704373a282011874f95222ae9c01a02020c86d7ac57c4f93feb3e48a",
+ "written": "2026-09-18T03:50:08.172957+00:00",
+ "embedding_model": "nlpaueb/legal-bert-base-uncased",
+ "generation_schema": "generation_v4",
+ "generation_model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+ "generation_dry_run": false,
+ "prompt": "sentence_difference_v4.txt",
+ "prompt_version": "v4_0917",
+ "prompt_sha256": "4020cb1a4c6475c3936bd8fda460a0a04b0c1e361a2dd096f6c59f66d7b7df1f",
+ "temperature": 0,
+ "max_tokens": 1200,
+ "evidence_model": "Qwen3-30B-A3B-Instruct-2507",
+ "ranking": null,
+ "lemmatizer": "spacy:en_core_web_sm",
+ "counts": {
+  "article_pairs": 600,
+  "articles": 310,
+  "sentences": 1686,
+  "unique_sentences": 888,
+  "enumeration_stripped": 162,
+  "sentences_with_keyword": 572,
+  "articles_shared_with_other_types": 34,
+  "identical": 277,
+  "matched": 2192,
+  "near_identical": 55,
+  "unique_matched": 1656,
+  "unmatched": 1755,
+  "unique_pairs_generated": 1698,
+  "parse_errors": 0,
+  "near_identical_items": 43,
+  "consistency_flags": {
+   "same_meaning_not_boolean": 0,
+   "explanation_empty": 0,
+   "grounding_malformed": 0,
+   "contrast_kind_missing": 2,
+   "false_without_contrast": 0,
+   "false_without_meaning_kind": 3,
+   "true_with_meaning_kind": 2,
+   "contrast_not_in_explanation": 59,
+   "any": 43,
+   "stylistic_not_in_explanation": 94
+  },
+  "contrast_kind_by_same_meaning": {
+   "False": {
+    "meaning": 2677,
+    "stylistic": 417,
+    "missing": 2
+   },
+   "True": {
+    "stylistic": 559,
+    "meaning": 3
+   }
+  },
+  "grounding_status": {
+   "valid": 1059,
+   "invalid": 270,
+   "partial": 368,
+   "empty": 1
+  },
+  "grounding_lists": {
+   "outputs": 1698,
+   "grounded": 1427,
+   "both_empty": 1,
+   "empty_a": 7,
+   "quotes_a": 3259,
+   "blank_entries_a": 0,
+   "empty_b": 9,
+   "quotes_b": 3076,
+   "blank_entries_b": 1
+  },
+  "nls_unresolved": 3
+ },
+ "files": {
+  "sentence_pairs": {
+   "path": "/Users/sam/Desktop/mnt/tool/a_0917_final_30b/sentence_pairs.json",
+   "exists": true,
+   "bytes": 2340315,
+   "sha256": "fff9172d6e1e89380b70d3e0bdda096e30d21e175012546b7433cf46e9b7ad8d",
+   "modified": "2026-09-17T20:25:58.041732+00:00"
+  },
+  "pair_differences": {
+   "path": "/Users/sam/Desktop/mnt/tool/a_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json",
+   "exists": true,
+   "bytes": 13508563,
+   "sha256": "1b9007409fd852d1aa56a48ded713d1587a8c37f2853a9c483a1b19331c33718",
+   "modified": "2026-09-18T03:50:07.980926+00:00"
+  },
+  "keyword_recovery": {
+   "path": "/Users/sam/Desktop/mnt/tool/a_0917_final_30b/keyword_recovery.json",
+   "exists": true,
+   "bytes": 117752,
+   "sha256": "3f570c11250272cb3a548a5c050fd72d8f2ce652bd20d9ae406355d5763521da",
+   "modified": "2026-09-17T20:32:52.327876+00:00"
+  },
+  "nls_package": {
+   "path": "/Users/sam/Desktop/mnt/tool/a_0917_final_30b/nls_package.json",
+   "exists": true,
+   "bytes": 605821,
+   "sha256": "4014587526730ca75a2c43110f3d8893893cc0526f9dd956fd1340e55fc589c9",
+   "modified": "2026-09-17T20:32:47.644841+00:00"
+  }
+ },
+ "tables": [
+  "contrast_kinds.csv",
+  "contrast_kinds.md",
+  "dataset_statistics.csv",
+  "dataset_statistics.md",
+  "grounding.csv",
+  "grounding.md",
+  "keyword_recovery.csv",
+  "keyword_recovery.md",
+  "span_validation.csv",
+  "span_validation.md"
+ ]
+}

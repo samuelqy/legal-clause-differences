@@ -1,0 +1,241 @@
+% Chapter 7 tables from the final run (0917_final, prompt v4_0917), generated 2026-09-17, revised 2026-09-18.
+% from mnt/tool/{a,b,t}_0917_final_{30b,qwen36,qwen38}/tables/*.csv, manifest.json, timing.tsv.
+% Models: Qwen3-30B = Qwen3-30B-A3B-Instruct-2507; Qwen3.6-35B = Qwen3.6-35B-A3B (thinking off); Qwen3.8-27B (thinking off).
+% Chapter block: paste into chapters/7-tool.tex. Appendix block: pasted into appendices/tool-pool-stats.tex (label app:tool-pool-stats) on 2026-09-18
+% (tab:tool-type-stats stays in appendices/tool-pool-stats.tex if that file is kept).
+%
+% Organisation (0918, agreed): four short chapter tables, order verbatim, keyword, consistency.
+%   tab:tool-datasets          pool statistics, 7 rows
+%   tab:tool-verbatim          check 1, contrast quotes only
+%   tab:tool-keyword-recovery  check 2, models as rows, different-meaning verdicts only
+%   tab:tool-consistency-flags check 3, percent only, verdict rules merged
+% Everything cut from the chapter tables is in the appendix block:
+%   tab:tool-pool-detail       remaining pool rows and parsed outputs per model
+%   tab:tool-grounding         grounding-quote panel
+%   tab:tool-keyword-same      keyword recovery for same-meaning verdicts, with pair counts
+%   tab:tool-consistency-counts consistency flag counts, all rows
+%   tab:tool-type-stats, tab:tool-outputs unchanged.
+% Prose words: "verbatim check" (not span validation), "contrast group" (not difference pair).
+
+%% ===================== CHAPTER 7 =====================
+
+\begin{table}[htbp]
+    \centering
+    \caption{The three precomputed pools. Pool A is a seeded sample of 100 article pairs per clause type. Matched pairs are sentence-pair occurrences over all article pairs; generation items count each unique (sentence A, sentence B, clause type) triple once. Parsed outputs is the lowest count over the three models; the rest were cut off at the 1,200-token limit. Full counts are in Appendix~\ref{app:tool-pool-stats}.}
+    \label{tab:tool-datasets}
+    \begin{tabular}{lrrr}
+        \toprule
+         & \shortstack[r]{A: Canadian\\pool} & \shortstack[r]{B: corpus-wide\\ranked} & \shortstack[r]{T: five\\treaty pairs} \\
+        \midrule
+        Clause types & 6 & 5 & 38 \\
+        Treaties & 121 & 385 & 10 \\
+        Article pairs & 600 & 500 & 135 \\
+        Sentences & 1,686 & 2,767 & 1,162 \\
+        Matched sentence pairs & 2,192 & 3,143 & 424 \\
+        Generation items & 1,698 & 2,920 & 418 \\
+        Parsed outputs (min over models) & 1,677 & 2,915 & 407 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Verbatim check on contrast quotes by pool and model. A contrast group is two quotes, one per side, at a place where the wording differs. A quote passes when it is verbatim (exact, or after whitespace, quote and case folding) and non-degenerate (under 90\% of its sentence). A group is valid when both quotes pass; groups where one side is empty by design (a model-proposed absence) are excluded from the valid share. Verbatim and non-degenerate are shares of non-empty quotes. The same check on grounding quotes is in Table~\ref{tab:tool-grounding}.}
+    \label{tab:tool-verbatim}
+    \begin{tabular}{llrrrr}
+        \toprule
+        Pool & Model & Groups & Valid & Verbatim & \shortstack[r]{Non-\\degenerate} \\
+        \midrule
+        A & Qwen3-30B & 3,658 & 54.5\% & 92.1\% & 85.1\% \\
+        A & Qwen3.6-35B & 4,538 & 62.3\% & 94.7\% & 92.3\% \\
+        A & Qwen3.8-27B & 4,210 & 75.4\% & 97.3\% & 96.5\% \\
+        B & Qwen3-30B & 6,388 & 25.3\% & 92.2\% & 58.5\% \\
+        B & Qwen3.6-35B & 7,281 & 43.7\% & 94.6\% & 77.6\% \\
+        B & Qwen3.8-27B & 6,531 & 55.1\% & 95.7\% & 88.4\% \\
+        T & Qwen3-30B & 848 & 49.4\% & 92.3\% & 82.2\% \\
+        T & Qwen3.6-35B & 1,000 & 61.1\% & 94.9\% & 88.9\% \\
+        T & Qwen3.8-27B & 977 & 72.5\% & 96.7\% & 94.5\% \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Keyword recovery by model and pool, for pairs with a different-meaning verdict. A pair is eligible when its clause type has a keyword vocabulary and the two sentences fire different keyword sets; the keywords in the symmetric difference are then searched in the explanation text, quotes excluded. Any: share of pairs whose explanation names at least one differing keyword; all: share where it names every one. Eligible pairs number 422 to 428 in A, 2,357 to 2,370 in B and 22 to 23 in T, varying with each model's verdicts. The keyword tags are never shown to the model. Same-meaning verdicts are in Table~\ref{tab:tool-keyword-same}.}
+    \label{tab:tool-keyword-recovery}
+    \begin{tabular}{lrrrrrr}
+        \toprule
+         & \multicolumn{2}{c}{A} & \multicolumn{2}{c}{B} & \multicolumn{2}{c}{T} \\
+        \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+        Model & Any & All & Any & All & Any & All \\
+        \midrule
+        Qwen3-30B & 68.7\% & 49.5\% & 82.2\% & 60.6\% & 73.9\% & 56.5\% \\
+        Qwen3.6-35B & 60.0\% & 39.6\% & 76.0\% & 52.9\% & 81.8\% & 59.1\% \\
+        Qwen3.8-27B & 59.7\% & 40.5\% & 71.7\% & 48.5\% & 82.6\% & 52.2\% \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Consistency flags by pool and model, as percentages. The first row is over parsed outputs: a different-meaning verdict with no meaning contrast, or a same-meaning verdict with one. The second and third rows are over contrast groups: a group with no kind, and a meaning group none of whose content words occurs in the explanation. The last row is the share of parsed outputs with at least one flag. Counts are in Table~\ref{tab:tool-consistency-counts}.}
+    \label{tab:tool-consistency-flags}
+    \begin{tabular}{lrrrrrrrrr}
+        \toprule
+         & \multicolumn{3}{c}{A} & \multicolumn{3}{c}{B} & \multicolumn{3}{c}{T} \\
+        \cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+        Flag & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} \\
+        \midrule
+        Verdict contradicts contrasts & 0.3 & 0.7 & 0.0 & 0.2 & 0.2 & 0.0 & 0.2 & 0.2 & 0.0 \\
+        Contrast group with no kind & 0.1 & 0.9 & 0.0 & 0.2 & 0.5 & 0.0 & 0.0 & 0.0 & 0.1 \\
+        Meaning group not named & 2.2 & 2.1 & 1.9 & 1.8 & 2.0 & 2.0 & 1.6 & 0.8 & 2.4 \\
+        Any flag & 2.5 & 4.3 & 2.9 & 2.6 & 4.1 & 3.4 & 2.0 & 1.5 & 2.9 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+%% ===================== APPENDIX (app:tool-pool-stats) =====================
+
+\begin{table}[htbp]
+    \centering
+    \caption{Pool A of the comparison tool (Chapter~\ref{ch:tool}) by clause type: 100 seeded article pairs per type. Multi-article treaties are treaties with more than one article under the label. Keyword vocabulary is the size of the Level-3 keyword list for the type; zero means the type has no list and is excluded from keyword recovery. Thirty-four articles carry both the National Treatment and the MFN label and are counted under each.}
+    \label{tab:tool-type-stats}
+    \begin{tabular}{lrrrrrrrr}
+        \toprule
+        Clause type & Treaties & Articles & \shortstack[r]{Multi-article\\treaties} & \shortstack[r]{Article\\pairs} & Sentences & Matched & \shortstack[r]{Unique\\matched} & \shortstack[r]{Keyword\\vocabulary} \\
+        \midrule
+        Expropriation & 47 & 47 & 0 & 100 & 259 & 335 & 252 & 44 \\
+        Transfers & 45 & 45 & 0 & 100 & 363 & 580 & 377 & 30 \\
+        National Treatment & 31 & 48 & 17 & 100 & 141 & 223 & 146 & 23 \\
+        MFN Treatment & 35 & 51 & 16 & 100 & 161 & 258 & 190 & 25 \\
+        General Exception & 41 & 46 & 5 & 100 & 412 & 500 & 451 & 0 \\
+        \gls{NLS} & 88 & 107 & 19 & 100 & 460 & 296 & 282 & 0 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Pool detail, completing Table~\ref{tab:tool-datasets}. Identical, near-identical and without-counterpart counts are sentence occurrences over all article pairs; unique pairs count each ordered (sentence A, sentence B) text pair once. Parsed outputs are per model over the generation items of Table~\ref{tab:tool-datasets}; the remainder are answers cut off at the 1,200-token limit, mostly long Definition and Conditions-for-Submitting-Claims sentences.}
+    \label{tab:tool-pool-detail}
+    \begin{tabular}{lrrr}
+        \toprule
+         & A & B & T \\
+        \midrule
+        Articles & 310 & 421 & 204 \\
+        Identical sentence pairs & 277 & 0 & 109 \\
+        Near-identical matched pairs & 55 & 0 & 13 \\
+        Sentences without counterpart & 1,755 & 8 & 401 \\
+        Unique matched pairs & 1,656 & 2,920 & 412 \\
+        \midrule
+        Parsed outputs, Qwen3-30B & 1,698 & 2,916 & 407 \\
+        Parsed outputs, Qwen3.6-35B & 1,677 & 2,915 & 407 \\
+        Parsed outputs, Qwen3.8-27B & 1,698 & 2,917 & 416 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Model outputs by pool and model: verdicts per parsed output and contrast groups by verdict and kind. A contrast group is one linked pair of quotes (A side, B side) at a place where the wording differs; its kind is \emph{meaning} or \emph{stylistic}. The group totals are the denominators of the group-level rows of Table~\ref{tab:tool-consistency-counts}.}
+    \label{tab:tool-outputs}
+    \begin{tabular}{lrrrrrrrrr}
+        \toprule
+         & \multicolumn{3}{c}{A} & \multicolumn{3}{c}{B} & \multicolumn{3}{c}{T} \\
+        \cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+         & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} \\
+        \midrule
+        Parsed outputs & 1,698 & 1,677 & 1,698 & 2,916 & 2,915 & 2,917 & 407 & 407 & 416 \\
+        \quad verdict same meaning & 330 & 377 & 390 & 46 & 54 & 54 & 85 & 101 & 95 \\
+        \quad verdict different meaning & 1,368 & 1,300 & 1,308 & 2,870 & 2,861 & 2,863 & 322 & 306 & 321 \\
+        Contrast groups & 3,658 & 4,538 & 4,210 & 6,388 & 7,281 & 6,531 & 848 & 1,000 & 977 \\
+        \quad stylistic, in same-meaning verdicts & 559 & 909 & 821 & 114 & 195 & 150 & 129 & 187 & 168 \\
+        \quad meaning, in same-meaning verdicts & 3 & 4 & 0 & 0 & 2 & 0 & 1 & 0 & 0 \\
+        \quad stylistic, in different-meaning verdicts & 417 & 655 & 662 & 238 & 774 & 494 & 94 & 183 & 185 \\
+        \quad meaning, in different-meaning verdicts & 2,677 & 2,928 & 2,727 & 6,024 & 6,275 & 5,887 & 624 & 630 & 623 \\
+        \quad no kind given & 2 & 42 & 0 & 12 & 35 & 0 & 0 & 0 & 1 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Verbatim check in full, by pool and model, for both kinds of quote. Contrast groups (upper panel): valid when both quotes pass, allowed absence when one side is empty by design and the other passes, invalid otherwise. Grounding quotes (lower panel) are two independent lists, one per sentence, and the unit is the parsed output: valid when every grounding quote passes, partial when some pass, invalid when none does. Percentages are over non-empty quotes.}
+    \label{tab:tool-grounding}
+    \begin{tabular}{llrrrrrrrr}
+        \toprule
+        Pool & Model & Units & Valid & \shortstack[r]{Partial or\\absence} & Invalid & Quotes & Verbatim & \shortstack[r]{Non-\\degenerate} & \shortstack[r]{Both\\checks} \\
+        \midrule
+        \multicolumn{10}{l}{\emph{Contrast quotes} (units: contrast groups; partial column: allowed absence)} \\
+        \midrule
+        A & Qwen3-30B & 3,658 & 1,993 & 558 & 1,107 & 6,066 & 92.1\% & 85.1\% & 79.0\% \\
+        A & Qwen3.6-35B & 4,538 & 2,825 & 974 & 739 & 7,770 & 94.7\% & 92.3\% & 88.0\% \\
+        A & Qwen3.8-27B & 4,210 & 3,176 & 663 & 371 & 7,706 & 97.3\% & 96.5\% & 94.0\% \\
+        B & Qwen3-30B & 6,388 & 1,614 & 1,192 & 3,582 & 8,920 & 92.2\% & 58.5\% & 54.0\% \\
+        B & Qwen3.6-35B & 7,281 & 3,185 & 1,812 & 2,284 & 11,691 & 94.6\% & 77.6\% & 73.6\% \\
+        B & Qwen3.8-27B & 6,531 & 3,597 & 1,737 & 1,197 & 11,213 & 95.7\% & 88.4\% & 84.7\% \\
+        T & Qwen3-30B & 848 & 419 & 148 & 281 & 1,352 & 92.3\% & 82.2\% & 76.5\% \\
+        T & Qwen3.6-35B & 1,000 & 611 & 182 & 207 & 1,692 & 94.9\% & 88.9\% & 85.0\% \\
+        T & Qwen3.8-27B & 977 & 708 & 162 & 107 & 1,774 & 96.7\% & 94.5\% & 91.7\% \\
+        \midrule
+        \multicolumn{10}{l}{\emph{Grounding quotes} (units: parsed outputs; partial column: partial outputs)} \\
+        \midrule
+        A & Qwen3-30B & 1,698 & 1,059 & 368 & 270 & 6,335 & 92.0\% & 88.5\% & 81.8\% \\
+        A & Qwen3.6-35B & 1,677 & 1,430 & 210 & 37 & 7,788 & 96.3\% & 98.6\% & 94.9\% \\
+        A & Qwen3.8-27B & 1,698 & 1,620 & 76 & 2 & 7,793 & 99.2\% & 99.7\% & 98.9\% \\
+        B & Qwen3-30B & 2,916 & 995 & 874 & 1,047 & 9,881 & 93.6\% & 72.4\% & 67.8\% \\
+        B & Qwen3.6-35B & 2,915 & 2,182 & 590 & 143 & 12,522 & 95.5\% & 96.2\% & 91.8\% \\
+        B & Qwen3.8-27B & 2,917 & 2,711 & 200 & 4 & 12,292 & 98.3\% & 99.7\% & 98.0\% \\
+        T & Qwen3-30B & 407 & 245 & 88 & 74 & 1,434 & 93.1\% & 86.2\% & 80.6\% \\
+        T & Qwen3.6-35B & 407 & 326 & 64 & 17 & 1,659 & 96.0\% & 96.9\% & 92.9\% \\
+        T & Qwen3.8-27B & 416 & 391 & 24 & 0 & 1,783 & 98.9\% & 99.6\% & 98.5\% \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Keyword recovery in full, by pool, verdict and model, with eligible pair counts. Definitions as in Table~\ref{tab:tool-keyword-recovery}. The same-meaning rows are the disagreement case, where the model judges the meaning the same although the sentences differ on a coded keyword. No eligible output failed to parse in any run.}
+    \label{tab:tool-keyword-same}
+    \begin{tabular}{llrrrrrrrrr}
+        \toprule
+         & & \multicolumn{3}{c}{Qwen3-30B} & \multicolumn{3}{c}{Qwen3.6-35B} & \multicolumn{3}{c}{Qwen3.8-27B} \\
+        \cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(lr){9-11}
+        Pool & Verdict & Pairs & Any & All & Pairs & Any & All & Pairs & Any & All \\
+        \midrule
+        A & different & 428 & 68.7\% & 49.5\% & 422 & 60.0\% & 39.6\% & 422 & 59.7\% & 40.5\% \\
+        A & same & 36 & 83.3\% & 80.6\% & 40 & 70.0\% & 62.5\% & 42 & 59.5\% & 59.5\% \\
+        B & different & 2,370 & 82.2\% & 60.6\% & 2,357 & 76.0\% & 52.9\% & 2,364 & 71.7\% & 48.5\% \\
+        B & same & 7 & 85.7\% & 71.4\% & 18 & 77.8\% & 61.1\% & 12 & 91.7\% & 83.3\% \\
+        T & different & 23 & 73.9\% & 56.5\% & 22 & 81.8\% & 59.1\% & 23 & 82.6\% & 52.2\% \\
+        T & same & 1 & 100.0\% & 100.0\% & 2 & 50.0\% & 50.0\% & 1 & 100.0\% & 100.0\% \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Consistency flags in full, by pool and model, as count and percentage. Output-level flags are over the parsed outputs of Table~\ref{tab:tool-outputs}; group-level flags over contrast groups of that kind. The two verdict rows are merged in Table~\ref{tab:tool-consistency-flags}. The stylistic row is reported for comparison and raises no flag, since a stylistic group may be covered collectively in the explanation.}
+    \label{tab:tool-consistency-counts}
+    \begin{tabular}{llrrrrrrrrr}
+        \toprule
+         & & \multicolumn{3}{c}{A} & \multicolumn{3}{c}{B} & \multicolumn{3}{c}{T} \\
+        \cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(lr){9-11}
+        Flag & Level & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} & \shortstack[r]{Qwen3\\30B} & \shortstack[r]{Qwen3.6\\35B} & \shortstack[r]{Qwen3.8\\27B} \\
+        \midrule
+        Different-meaning verdict, no meaning contrast & output & 3 (0.2) & 7 (0.4) & 0 (0.0) & 5 (0.2) & 3 (0.1) & 0 (0.0) & 0 (0.0) & 1 (0.2) & 0 (0.0) \\
+        Same-meaning verdict with a meaning contrast & output & 2 (0.1) & 4 (0.2) & 0 (0.0) & 0 (0.0) & 2 (0.1) & 0 (0.0) & 1 (0.2) & 0 (0.0) & 0 (0.0) \\
+        Contrast group with no kind & group & 2 (0.1) & 42 (0.9) & 0 (0.0) & 12 (0.2) & 35 (0.5) & 0 (0.0) & 0 (0.0) & 0 (0.0) & 1 (0.1) \\
+        Meaning group not named in explanation & group & 59 (2.2) & 63 (2.1) & 53 (1.9) & 109 (1.8) & 124 (2.0) & 117 (2.0) & 10 (1.6) & 5 (0.8) & 15 (2.4) \\
+        Grounding lists malformed & output & 0 (0.0) & 0 (0.0) & 0 (0.0) & 0 (0.0) & 0 (0.0) & 2 (0.1) & 0 (0.0) & 0 (0.0) & 0 (0.0) \\
+        Any flag & output & 43 (2.5) & 72 (4.3) & 50 (2.9) & 75 (2.6) & 120 (4.1) & 98 (3.4) & 8 (2.0) & 6 (1.5) & 12 (2.9) \\
+        \midrule
+        Stylistic group not named (no flag) & group & 94 (9.6) & 414 (26.5) & 291 (19.6) & 33 (9.4) & 393 (40.6) & 178 (27.6) & 15 (6.7) & 76 (20.5) & 65 (18.4) \\
+        \bottomrule
+    \end{tabular}
+\end{table}

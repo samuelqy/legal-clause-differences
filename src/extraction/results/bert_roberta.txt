@@ -1,0 +1,485 @@
+Some weights of the model checkpoint at roberta-large-mnli were not used when initializing RobertaForSequenceClassification: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+- This IS expected if you are initializing RobertaForSequenceClassification from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaForSequenceClassification from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Device set to use cuda:0
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Running bert...
+Loaded model: roberta-large-mnli
+
+======================================================================
+PER-ARTICLE RESULTS
+======================================================================
+
+[0] Austria - Kazakhstan BIT (2010)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=mandatory gold=aspirational ✗
+
+[1] Burkina Faso - Canada BIT (2015)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[2] Bangladesh - Turkey BIT (2012)
+    Scope:  pred=['environmental', 'health'] gold=['environmental', 'health'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[3] BLEU - United Arab Emirates BIT (2004)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[4] BLEU - Ethiopia BIT (2006)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=aspirational ✗
+
+[5] Austria - Kosovo BIT (2010)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[6] Austria - Kosovo BIT (2010)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[7] BLEU - Guatemala BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[8] BLEU - Togo BIT (2009)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[9] Bahrain - BLEU BIT (2006)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[10] United Republic of Tanzania - Turkey BIT (2011)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[11] BLEU - Serbia BIT (2004)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[12] Japan - Lao People's Democratic Republic BIT (2008)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[13] BLEU - Togo BIT (2009)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[14] Japan - Saudi Arabia BIT (2013)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[15] Cambodia - Japan BIT (2007)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[16] Argentina - United Arab Emirates BIT (2018)
+    Scope:  pred=['environmental', 'health'] gold=['environmental', 'health'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[17] Armenia - Japan BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[18] Austria - Tajikistan BIT (2010)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[19] BLEU - Botswana BIT (2006)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[20] BLEU - Colombia BIT (2009)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[21] BLEU - Congo, Democratic Republic of the BIT (2005)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[22] BLEU - Mauritius BIT (2005)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[23] BLEU - Montenegro BIT (2010)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[24] BLEU - Mozambique BIT (2006)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[25] BLEU - Nicaragua BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[26] BLEU - Oman BIT (2008)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[27] BLEU - Peru BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[28] Brazil - Ecuador BIT (2019)
+    Scope:  pred=['health', 'labour'] gold=['environmental', 'health', 'labour'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[29] Canada - Côte d'Ivoire BIT (2014)
+    Scope:  pred=['environmental', 'labour'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[30] China - EU Comprehensive Agreement on Investment (2021)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[31] Colombia - France BIT (2014)
+    Scope:  pred=['labour'] gold=['environmental', 'health', 'labour'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[32] Georgia - Japan BIT (2021)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[33] Iran, Islamic Republic of - Slovakia BIT (2016)
+    Scope:  pred=['environmental'] gold=['environmental', 'health', 'labour', 'safety'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[34] Israel - Japan BIT (2017)
+    Scope:  pred=['environmental', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[35] Japan - Papua New Guinea BIT (2011)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[36] Japan - United Arab Emirates BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[37] Japan - Uruguay BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[38] Japan - Uzbekistan BIT (2008)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[39] Japan - Viet Nam BIT (2003)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[40] Mexico - Trinidad and Tobago BIT (2006)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[41] Nigeria - Singapore BIT (2016)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[42] Serbia - Turkey BIT (2018)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[43] Angola - Mozambique BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[44] Angola - United Arab Emirates BIT (2017)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[45] Argentina - Japan BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[46] Austria - Kyrgyzstan BIT (2016)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[47] Austria - Kyrgyzstan BIT (2016)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[48] Austria - Nigeria BIT (2013)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[49] Austria - Tajikistan BIT (2010)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[50] BLEU - Botswana BIT (2006)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[51] BLEU - Colombia BIT (2009)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[52] BLEU - Congo, Democratic Republic of the BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[53] BLEU - Ethiopia BIT (2006)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[54] BLEU - Guatemala BIT (2005)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[55] BLEU - Kosovo BIT (2010)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[56] BLEU - Libya BIT (2004)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[57] BLEU - Madagascar BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[58] BLEU - Madagascar BIT (2005)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[59] BLEU - Mauritius BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[60] BLEU - Montenegro BIT (2010)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[61] BLEU - Nicaragua BIT (2005)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[62] BLEU - Oman BIT (2008)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[63] BLEU - Panama BIT (2009)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[64] BLEU - Peru BIT (2005)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[65] BLEU - Qatar BIT (2007)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[66] BLEU - Qatar BIT (2007)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[67] BLEU - Rwanda BIT (2007)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[68] BLEU - Rwanda BIT (2007)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[69] BLEU - Serbia BIT (2004)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[70] BLEU - Sudan BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[71] BLEU - Sudan BIT (2005)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[72] BLEU - Tajikistan BIT (2009)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[73] BLEU - Tajikistan BIT (2009)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[74] BLEU - United Arab Emirates BIT (2004)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[75] Bahrain - BLEU BIT (2006)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[76] Bahrain - Bangladesh BIT (2015)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[77] Barbados - BLEU BIT (2009)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[78] Barbados - BLEU BIT (2009)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[79] Benin - Canada BIT (2013)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[80] Brazil - Chile CFIA (2015)
+    Scope:  pred=['labour'] gold=['environmental', 'health', 'labour'] ✗
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[81] Brazil - United Arab Emirates BIT (2019)
+    Scope:  pred=['health', 'labour'] gold=['environmental', 'health', 'labour'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[82] Cameroon - Canada BIT (2014)
+    Scope:  pred=['environmental', 'labour'] gold=['environmental', 'health', 'labour', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[83] Canada - Guinea BIT (2015)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[84] Canada - Hong Kong, China SAR BIT (2016)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[85] Canada - Jordan BIT (2009)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[86] Canada - Kosovo BIT (2018)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[87] Canada - Kuwait BIT (2011)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[88] Canada - Mali BIT (2014)
+    Scope:  pred=['environmental', 'labour'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[89] Canada - Mongolia BIT (2016)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[90] Canada - Nigeria BIT (2014)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[91] Canada - Peru BIT (2006)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[92] Canada - Senegal BIT (2014)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[93] Canada - United Republic of Tanzania BIT (2013)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[94] China - EU Comprehensive Agreement on Investment (2021)
+    Scope:  pred=['labour'] gold=['labour'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[95] China - Hong Kong CEPA Investment Agreement (2017)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[96] China - United Republic of Tanzania BIT (2013)
+    Scope:  pred=['environmental', 'health'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[97] Colombia - Japan BIT (2011)
+    Scope:  pred=['environmental'] gold=['environmental', 'health', 'labour', 'safety'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[98] Colombia - Spain BIT (2021)
+    Scope:  pred=['environmental'] gold=['environmental', 'labour'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[99] Colombia - United Arab Emirates BIT (2017)
+    Scope:  pred=['environmental', 'labour'] gold=['environmental', 'labour'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[100] Guatemala - Trinidad and Tobago BIT (2013)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[101] Iraq - Japan BIT (2012)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[102] Iraq - Saudi Arabia BIT (2019)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[103] Japan - Jordan BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[104] Japan - Korea, Republic of BIT (2002)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[105] Japan - Kuwait BIT (2012)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[106] Japan - Mozambique BIT (2013)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[107] Japan - Oman BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[108] Japan - Peru BIT (2008)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[109] Japan - Ukraine BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[110] Lithuania - Turkey BIT (2018)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[111] Mali - United Arab Emirates BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[112] Morocco - Nigeria BIT (2016)
+    Scope:  pred=['labour'] gold=['health', 'labour', 'safety'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[113] Rwanda - United States of America BIT (2008)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[114] Rwanda - United States of America BIT (2008)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[115] United States of America - Uruguay BIT (2005)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[116] United States of America - Uruguay BIT (2005)
+    Scope:  pred=['labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=mandatory gold=hortatory ✗
+
+======================================================================
+RESULTS: BERT
+======================================================================
+Scope:      F1=89.38%  Exact=74.36%  P=93.95%  R=85.23%
+Bindingness: Acc=51.28%  F1=44.64%

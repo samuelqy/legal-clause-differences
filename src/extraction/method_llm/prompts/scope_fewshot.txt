@@ -1,0 +1,41 @@
+Extract all policy domains that are protected in this treaty clause.
+
+Common domains include: environmental, labour, health, safety
+
+Here are some examples:
+
+---
+ARTICLE:
+The Parties do not encourage an investment by weakening the requirements of its national legislation in the field of environment.
+
+DOMAINS: environmental
+---
+ARTICLE:
+The Contracting Parties recognise that it is inappropriate to encourage an investment by weakening domestic labour laws.
+
+DOMAINS: labour
+---
+ARTICLE:
+The Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety or environmental measures. Accordingly, a Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such measures as an encouragement for the establishment, acquisition, expansion or retention in its territory of an investment of an investor.
+
+DOMAINS: environmental, health, safety
+---
+ARTICLE:
+The Contracting Parties recognize that it is inappropriate to encourage investment by relaxing domestic labor or environmental measures. Accordingly, a Contracting Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such measures as an encouragement for the establishment, acquisition, expansion or retention in its territory of an investment of an investor.
+
+DOMAINS: environmental, labour
+---
+ARTICLE:
+Each Contracting Party shall refrain from encouraging investments by investors of the other Contracting Party by relaxing its health, safety or environmental measures, or by lowering its labour standards. To this effect, each Contracting Party should not waive or otherwise derogate from such measures or standards as an encouragement for the establishment, acquisition or expansion in its Territory of investments by investors of the other Contracting Party.
+
+DOMAINS: environmental, health, labour, safety
+---
+
+Now extract the domains from this article:
+
+ARTICLE:
+{article_text}
+
+Respond with ONLY a comma-separated list of domains mentioned. Use lowercase.
+
+DOMAINS:

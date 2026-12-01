@@ -1,0 +1,60 @@
+Treaty pairs (5, articles >= 100 chars):
+  Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996): 15+18 articles, 14 aligned pairs (14 by label, 0 by title), unaligned 2+5
+  Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009): 14+15 articles, 17 aligned pairs (17 by label, 0 by title), unaligned 0+0
+  Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009): 18+18 articles, 18 aligned pairs (18 by label, 0 by title), unaligned 1+0
+  Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016): 35+38 articles, 33 aligned pairs (31 by label, 2 by title), unaligned 10+14
+  Canada Model BIT (2004) vs Canada Model FIPA (2021): 52+57 articles, 53 aligned pairs (52 by label, 1 by title), unaligned 16+27
+  matches the frozen manifest tool/sel_0917/t_selected_pairs.json (135 pairs)
+
+135 article pairs over 204 articles
+
+Keyword vocabulary per clause type: Applicable law=12, Award=5, Compensation for Losses=12, Conditions for Submitting Claims=46, Conduct of Arbitration Proceeding=7, Consolidation=4, Consultation=7, Definition=76, Denial of benefits=12, Enforcement of an award=5, Exclusion from ISDS=0, Experts=1, Expropriation=44, Fair and Equitable Treatment=11, Final provisions=2, Financial Services=1, Formation of Tribunal=43, General Exception Clause=0, General ISDS Clause=0, General Protection and Treatment Clause=0, Interim Measures=2, Interim measures of protection and final award=0, Most-Favoured-Nation Treatment=25, National Treatment=23, Non-Conforming Measures=7, Non-derogation=17, Objectives=0, Performance requirements=27, Political Subdivisions=3, Promotion and Admission=36, Scope of Application=0, Senior Management, Boards of Directors and Entry of Personnel=0, Senior management, boards of directors and entry of personnel=0, State-to-state Arbitration=6, Subrogation=6, Taxation=1, Transfers=30, Transparency=19
+4 articles carry more than one clause-type label and are counted under each
+
+Embedding 899 unique sentences (nlpaueb/legal-bert-base-uncased):
+  embedding cache: 25854 sentences in /workspace/thesis-code/mnt/tool/embeddings/nlpaueb_legal_bert_base_uncased_L256.npz
+  899 cached, 0 to embed
+
+1162 sentences (899 unique), 187 enumeration markers stripped, 338 carry a keyword
+clause type                         pairs  ident   match  near    uniq  unmatch
+Applicable law                          1      0       6     0       6        0
+Award                                   1      0       4     0       4       10
+Compensation for Losses                 4      0       5     2       5        1
+Conditions for Submitting Claims       23      0      61     0      61      101
+Conduct of Arbitration Proceeding       1      0       2     0       2        0
+Consolidation                           3      0      21     1      21       16
+Consultation                            3      5       2     0       2        4
+Definition                              4      1      10     0      10        7
+Denial of benefits                      2      0       2     0       2        3
+Enforcement of an award                 2      3       6     0       5        4
+Exclusion from ISDS                     1      0       1     0       1        0
+Experts                                 1      0       1     0       1        0
+Expropriation                           5      5      15     1      15        8
+Fair and Equitable Treatment            2      1       5     0       5        1
+Final provisions                        3      7       9     0       7       19
+Financial Services                      1      9       2     0       2        0
+Formation of Tribunal                  12      0      25     0      25       50
+General Exception Clause                8      1      36     1      36       35
+General ISDS Clause                     3     12      20     0      20       18
+General Protection and Treatment        1      0       4     0       4        2
+Interim Measures                        1      0       3     1       3        3
+Interim measures of protection an       1      1       5     0       5        1
+Most-Favoured-Nation Treatment          5      0      12     2      12       11
+National Treatment                      3      0       7     0       7        9
+Non-Conforming Measures                 1      0       6     0       6        1
+Non-derogation                          4      1       3     0       3        0
+Objectives                              1      0       1     0       1        0
+Performance requirements                3      3       6     0       6       11
+Political Subdivisions                  2      0       2     0       2        3
+Promotion and Admission                 4      7       8     0       8       10
+Scope of Application                    7      2      15     0      15       32
+Senior Management, Boards of Dire       1      0       3     0       3        1
+Senior management, boards of dire       1      0       3     0       3        0
+State-to-state Arbitration              5     30      61     4      58       10
+Subrogation                             5      6       7     1       7        5
+Taxation                                3      4      19     0      19        9
+Transfers                               5     10      22     0      22       10
+Transparency                            2      1       4     0       4        6
+all                                   135    109     424    13     412      401
+
+Saved to /workspace/thesis-code/mnt/tool/final_0917/preflight/t_sentence_pairs.json

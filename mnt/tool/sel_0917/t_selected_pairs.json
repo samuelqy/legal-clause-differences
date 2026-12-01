@@ -1,0 +1,1402 @@
+{
+ "meta": {
+  "task": "ch7_dataset_t_selection",
+  "dataset": "T",
+  "written": "2026-09-17T19:06:56.011462+00:00",
+  "config": "src/tool/runs/0917_final/0917_t_30b.yaml",
+  "treaty_pairs": [
+   {
+    "label": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+    "a": "b2771579-ebf6-420a-8293-9cb581590fc1",
+    "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace"
+   },
+   {
+    "label": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+    "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1",
+    "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a"
+   },
+   {
+    "label": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+    "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1",
+    "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748"
+   },
+   {
+    "label": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+    "a": "d2554820-6f2a-439a-982f-87ef12f12348",
+    "b": "99aa1d21-e392-4129-ad10-80daf3a33552"
+   },
+   {
+    "label": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+    "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1",
+    "b": "df095419-503c-4721-81aa-a244792816c5"
+   }
+  ],
+  "min_chars": 100,
+  "method": "every article of each treaty; aligned by shared Level-2 label, else by equal case-folded title (build_pairs.build_treaty_pairs); deterministic",
+  "implementation": "src/tool/pipeline/select_pairs.py",
+  "implementation_sha256": "d97ae00374a5c845eefd5610baba01fb7fe1d3f518d06e536603cd94b1b61f8d",
+  "n_pairs": 135
+ },
+ "stats": {
+  "Applicable law": {
+   "selected_pairs": 1
+  },
+  "Award": {
+   "selected_pairs": 1
+  },
+  "Compensation for Losses": {
+   "selected_pairs": 4
+  },
+  "Conditions for Submitting Claims": {
+   "selected_pairs": 23
+  },
+  "Conduct of Arbitration Proceeding": {
+   "selected_pairs": 1
+  },
+  "Consolidation": {
+   "selected_pairs": 3
+  },
+  "Consultation": {
+   "selected_pairs": 3
+  },
+  "Definition": {
+   "selected_pairs": 4
+  },
+  "Denial of benefits": {
+   "selected_pairs": 2
+  },
+  "Enforcement of an award": {
+   "selected_pairs": 2
+  },
+  "Exclusion from ISDS": {
+   "selected_pairs": 1
+  },
+  "Experts": {
+   "selected_pairs": 1
+  },
+  "Expropriation": {
+   "selected_pairs": 5
+  },
+  "Fair and Equitable Treatment": {
+   "selected_pairs": 2
+  },
+  "Final provisions": {
+   "selected_pairs": 3
+  },
+  "Financial Services": {
+   "selected_pairs": 1
+  },
+  "Formation of Tribunal": {
+   "selected_pairs": 12
+  },
+  "General Exception Clause": {
+   "selected_pairs": 8
+  },
+  "General ISDS Clause": {
+   "selected_pairs": 3
+  },
+  "General Protection and Treatment Clause": {
+   "selected_pairs": 1
+  },
+  "Interim Measures": {
+   "selected_pairs": 1
+  },
+  "Interim measures of protection and final award": {
+   "selected_pairs": 1
+  },
+  "Most-Favoured-Nation Treatment": {
+   "selected_pairs": 5
+  },
+  "National Treatment": {
+   "selected_pairs": 3
+  },
+  "Non-Conforming Measures": {
+   "selected_pairs": 1
+  },
+  "Non-derogation": {
+   "selected_pairs": 4
+  },
+  "Objectives": {
+   "selected_pairs": 1
+  },
+  "Performance requirements": {
+   "selected_pairs": 3
+  },
+  "Political Subdivisions": {
+   "selected_pairs": 2
+  },
+  "Promotion and Admission": {
+   "selected_pairs": 4
+  },
+  "Scope of Application": {
+   "selected_pairs": 7
+  },
+  "Senior Management, Boards of Directors and Entry of Personnel": {
+   "selected_pairs": 1
+  },
+  "Senior management, boards of directors and entry of personnel": {
+   "selected_pairs": 1
+  },
+  "State-to-state Arbitration": {
+   "selected_pairs": 5
+  },
+  "Subrogation": {
+   "selected_pairs": 5
+  },
+  "Taxation": {
+   "selected_pairs": 3
+  },
+  "Transfers": {
+   "selected_pairs": 5
+  },
+  "Transparency": {
+   "selected_pairs": 2
+  },
+  "treaty_pairs": [
+   {
+    "label": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+    "a": "b2771579-ebf6-420a-8293-9cb581590fc1",
+    "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace",
+    "articles_a": 15,
+    "articles_b": 18,
+    "too_short_a": 0,
+    "too_short_b": 0,
+    "aligned_a": 13,
+    "aligned_b": 13,
+    "unaligned_a": [
+     "XIII",
+     "XIV"
+    ],
+    "unaligned_b": [
+     "V",
+     "XI",
+     "XII",
+     "XVI",
+     "XVII"
+    ],
+    "article_pairs": 14,
+    "by_label": 14,
+    "by_title": 0
+   },
+   {
+    "label": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+    "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1",
+    "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a",
+    "articles_a": 14,
+    "articles_b": 15,
+    "too_short_a": 0,
+    "too_short_b": 0,
+    "aligned_a": 14,
+    "aligned_b": 15,
+    "unaligned_a": [],
+    "unaligned_b": [],
+    "article_pairs": 17,
+    "by_label": 17,
+    "by_title": 0
+   },
+   {
+    "label": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+    "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1",
+    "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748",
+    "articles_a": 18,
+    "articles_b": 18,
+    "too_short_a": 0,
+    "too_short_b": 0,
+    "aligned_a": 17,
+    "aligned_b": 18,
+    "unaligned_a": [
+     "IV"
+    ],
+    "unaligned_b": [],
+    "article_pairs": 18,
+    "by_label": 18,
+    "by_title": 0
+   },
+   {
+    "label": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+    "a": "d2554820-6f2a-439a-982f-87ef12f12348",
+    "b": "99aa1d21-e392-4129-ad10-80daf3a33552",
+    "articles_a": 35,
+    "articles_b": 38,
+    "too_short_a": 1,
+    "too_short_b": 0,
+    "aligned_a": 24,
+    "aligned_b": 24,
+    "unaligned_a": [
+     "1",
+     "5",
+     "6",
+     "17",
+     "18",
+     "20",
+     "27",
+     "28",
+     "29",
+     "35"
+    ],
+    "unaligned_b": [
+     "1",
+     "4",
+     "5",
+     "12",
+     "15",
+     "16",
+     "20",
+     "22",
+     "27",
+     "29",
+     "31",
+     "34",
+     "36",
+     "37"
+    ],
+    "article_pairs": 33,
+    "by_label": 31,
+    "by_title": 2
+   },
+   {
+    "label": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+    "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1",
+    "b": "df095419-503c-4721-81aa-a244792816c5",
+    "articles_a": 52,
+    "articles_b": 57,
+    "too_short_a": 0,
+    "too_short_b": 0,
+    "aligned_a": 36,
+    "aligned_b": 30,
+    "unaligned_a": [
+     "4",
+     "11",
+     "12",
+     "17",
+     "20",
+     "22",
+     "23",
+     "35",
+     "37",
+     "38",
+     "39",
+     "40",
+     "41",
+     "46",
+     "49",
+     "51"
+    ],
+    "unaligned_b": [
+     "3",
+     "4",
+     "7",
+     "16",
+     "18",
+     "19",
+     "20",
+     "24",
+     "25",
+     "26",
+     "29",
+     "31",
+     "32",
+     "33",
+     "35",
+     "36",
+     "37",
+     "42",
+     "44",
+     "45",
+     "46",
+     "47",
+     "48",
+     "50",
+     "51",
+     "52",
+     "55"
+    ],
+    "article_pairs": 53,
+    "by_label": 52,
+    "by_title": 1
+   }
+  ]
+ },
+ "pairs": [
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0000",
+   "clause_type": "Definition",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:I",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:I",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0001",
+   "clause_type": "Promotion and Admission",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:II",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:II",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0002",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:III",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:III",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0003",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:IV",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:III",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0004",
+   "clause_type": "National Treatment",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:IV",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IV",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0005",
+   "clause_type": "General Exception Clause",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:V",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VI",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0006",
+   "clause_type": "Compensation for Losses",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VI",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VII",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0007",
+   "clause_type": "Expropriation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VII",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VIII",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0008",
+   "clause_type": "Transfers",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VIII",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IX",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0009",
+   "clause_type": "Subrogation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:IX",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:X",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0010",
+   "clause_type": "General ISDS Clause",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:X",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:XIII",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0011",
+   "clause_type": "Consultation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:XI",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:XIV",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0012",
+   "clause_type": "State-to-state Arbitration",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:XII",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:XV",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "targentina_canada_bit_1991_vs_barbados_ca_0013",
+   "clause_type": "Final provisions",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:XV",
+   "b": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:XVIII",
+   "treaty_pair": "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0000",
+   "clause_type": "Definition",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:I",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:I",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0001",
+   "clause_type": "Promotion and Admission",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:II",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:II",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0002",
+   "clause_type": "General Protection and Treatment Clause",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:III",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:III",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0003",
+   "clause_type": "General Exception Clause",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:IV",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IV",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0004",
+   "clause_type": "General Exception Clause",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:IV",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0005",
+   "clause_type": "Compensation for Losses",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:V",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:V",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0006",
+   "clause_type": "Expropriation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VI",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VI",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0007",
+   "clause_type": "Transfers",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VII",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VII",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0008",
+   "clause_type": "Subrogation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VIII",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VIII",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0009",
+   "clause_type": "General ISDS Clause",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:IX",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:X",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0010",
+   "clause_type": "Consultation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:X",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:XI",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0011",
+   "clause_type": "State-to-state Arbitration",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:XI",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:XII",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0012",
+   "clause_type": "Non-derogation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:XII",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:XIII",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0013",
+   "clause_type": "Non-derogation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:XII",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:XIV",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0014",
+   "clause_type": "Non-derogation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:XIII",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:XIII",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0015",
+   "clause_type": "Non-derogation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:XIII",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:XIV",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_czech_republic_bit_1990_vs_canada_0016",
+   "clause_type": "Final provisions",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:XIV",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:XV",
+   "treaty_pair": "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0000",
+   "clause_type": "Definition",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:I",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:I",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0001",
+   "clause_type": "Promotion and Admission",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:II",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:II",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0002",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:III",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0003",
+   "clause_type": "Performance requirements",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:V",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:V",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0004",
+   "clause_type": "General Exception Clause",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IV",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0005",
+   "clause_type": "General Exception Clause",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0006",
+   "clause_type": "Compensation for Losses",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VII",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VII",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0007",
+   "clause_type": "Expropriation",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VIII",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VIII",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0008",
+   "clause_type": "Transfers",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:IX",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IX",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0009",
+   "clause_type": "Subrogation",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:X",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:X",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0010",
+   "clause_type": "Financial Services",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XI",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0011",
+   "clause_type": "Taxation",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XII",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XII",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0012",
+   "clause_type": "General ISDS Clause",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XIII",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XIII",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0013",
+   "clause_type": "Consultation",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XIV",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XIV",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0014",
+   "clause_type": "State-to-state Arbitration",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XV",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XV",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0015",
+   "clause_type": "Transparency",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XVI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XVI",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0016",
+   "clause_type": "Scope of Application",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XVII",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XVII",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_latvia_bit_1995_vs_canada_latvia__0017",
+   "clause_type": "Final provisions",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:XVIII",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:XVIII",
+   "treaty_pair": "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0000",
+   "clause_type": "Scope of Application",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:2",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:2",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0001",
+   "clause_type": "Scope of Application",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:2",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:38",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0002",
+   "clause_type": "Promotion and Admission",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:3",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:3",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0003",
+   "clause_type": "Fair and Equitable Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:4",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:6",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0004",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:8",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:17",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0005",
+   "clause_type": "Performance requirements",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:9",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:9",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0006",
+   "clause_type": "Expropriation",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:10",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:10",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0007",
+   "clause_type": "Compensation for Losses",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:11",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:7",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0008",
+   "clause_type": "Transfers",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:12",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:11",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0009",
+   "clause_type": "Subrogation",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:13",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:13",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0010",
+   "clause_type": "Taxation",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:14",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:14",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0011",
+   "clause_type": "State-to-state Arbitration",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:15",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:35",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0012",
+   "clause_type": "Denial of benefits",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:16",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:18",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0013",
+   "clause_type": "Objectives",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:19",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:19",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0014",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:21",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:21",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0015",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:21",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:23",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0016",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:21",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:24",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0017",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:22",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:21",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0018",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:22",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:23",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0019",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:22",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:24",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0020",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:23",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:21",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0021",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:23",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:23",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0022",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:23",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:24",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0023",
+   "clause_type": "Formation of Tribunal",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:24",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:25",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0024",
+   "clause_type": "Formation of Tribunal",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:24",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:28",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0025",
+   "clause_type": "Formation of Tribunal",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:25",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:25",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0026",
+   "clause_type": "Formation of Tribunal",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:25",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:28",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0027",
+   "clause_type": "Consolidation",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:26",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:26",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0028",
+   "clause_type": "Applicable law",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:30",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:30",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0029",
+   "clause_type": "Enforcement of an award",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:32",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:33",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0030",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:33",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:17",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0031",
+   "clause_type": "Senior management, boards of directors and entry of personnel",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:7",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:8",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "title"
+  },
+  {
+   "pair_id": "tcanada_china_bit_2012_vs_canada_hong_kon_0032",
+   "clause_type": "Interim measures of protection and final award",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:31",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:32",
+   "treaty_pair": "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)",
+   "alignment": "title"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0000",
+   "clause_type": "Definition",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:1",
+   "b": "df095419-503c-4721-81aa-a244792816c5:1",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0001",
+   "clause_type": "Scope of Application",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:2",
+   "b": "df095419-503c-4721-81aa-a244792816c5:2",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0002",
+   "clause_type": "Scope of Application",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:2",
+   "b": "df095419-503c-4721-81aa-a244792816c5:57",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0003",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0004",
+   "clause_type": "National Treatment",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0005",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0006",
+   "clause_type": "National Treatment",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0007",
+   "clause_type": "Fair and Equitable Treatment",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:8",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0008",
+   "clause_type": "Performance requirements",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:7",
+   "b": "df095419-503c-4721-81aa-a244792816c5:12",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0009",
+   "clause_type": "Political Subdivisions",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:8",
+   "b": "df095419-503c-4721-81aa-a244792816c5:56",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0010",
+   "clause_type": "Non-Conforming Measures",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:9",
+   "b": "df095419-503c-4721-81aa-a244792816c5:21",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0011",
+   "clause_type": "General Exception Clause",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:10",
+   "b": "df095419-503c-4721-81aa-a244792816c5:22",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0012",
+   "clause_type": "Expropriation",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13",
+   "b": "df095419-503c-4721-81aa-a244792816c5:9",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0013",
+   "clause_type": "Transfers",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:14",
+   "b": "df095419-503c-4721-81aa-a244792816c5:10",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0014",
+   "clause_type": "Subrogation",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:15",
+   "b": "df095419-503c-4721-81aa-a244792816c5:14",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0015",
+   "clause_type": "Taxation",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:16",
+   "b": "df095419-503c-4721-81aa-a244792816c5:11",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0016",
+   "clause_type": "Denial of benefits",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:18",
+   "b": "df095419-503c-4721-81aa-a244792816c5:17",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0017",
+   "clause_type": "Transparency",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:19",
+   "b": "df095419-503c-4721-81aa-a244792816c5:15",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0018",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:21",
+   "b": "df095419-503c-4721-81aa-a244792816c5:27",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0019",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:21",
+   "b": "df095419-503c-4721-81aa-a244792816c5:28",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0020",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:24",
+   "b": "df095419-503c-4721-81aa-a244792816c5:27",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0021",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:24",
+   "b": "df095419-503c-4721-81aa-a244792816c5:28",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0022",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:25",
+   "b": "df095419-503c-4721-81aa-a244792816c5:27",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0023",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:25",
+   "b": "df095419-503c-4721-81aa-a244792816c5:28",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0024",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:26",
+   "b": "df095419-503c-4721-81aa-a244792816c5:27",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0025",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:26",
+   "b": "df095419-503c-4721-81aa-a244792816c5:28",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0026",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:27",
+   "b": "df095419-503c-4721-81aa-a244792816c5:27",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0027",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:27",
+   "b": "df095419-503c-4721-81aa-a244792816c5:28",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0028",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:28",
+   "b": "df095419-503c-4721-81aa-a244792816c5:27",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0029",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:28",
+   "b": "df095419-503c-4721-81aa-a244792816c5:28",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0030",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:29",
+   "b": "df095419-503c-4721-81aa-a244792816c5:30",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0031",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:29",
+   "b": "df095419-503c-4721-81aa-a244792816c5:49",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0032",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:30",
+   "b": "df095419-503c-4721-81aa-a244792816c5:30",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0033",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:30",
+   "b": "df095419-503c-4721-81aa-a244792816c5:49",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0034",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:31",
+   "b": "df095419-503c-4721-81aa-a244792816c5:30",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0035",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:31",
+   "b": "df095419-503c-4721-81aa-a244792816c5:49",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0036",
+   "clause_type": "Consolidation",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:32",
+   "b": "df095419-503c-4721-81aa-a244792816c5:34",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0037",
+   "clause_type": "Consolidation",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:32",
+   "b": "df095419-503c-4721-81aa-a244792816c5:53",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0038",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:33",
+   "b": "df095419-503c-4721-81aa-a244792816c5:27",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0039",
+   "clause_type": "Conditions for Submitting Claims",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:33",
+   "b": "df095419-503c-4721-81aa-a244792816c5:28",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0040",
+   "clause_type": "Conduct of Arbitration Proceeding",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:34",
+   "b": "df095419-503c-4721-81aa-a244792816c5:43",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0041",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:36",
+   "b": "df095419-503c-4721-81aa-a244792816c5:30",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0042",
+   "clause_type": "Formation of Tribunal",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:36",
+   "b": "df095419-503c-4721-81aa-a244792816c5:49",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0043",
+   "clause_type": "Experts",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:42",
+   "b": "df095419-503c-4721-81aa-a244792816c5:38",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0044",
+   "clause_type": "Interim Measures",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:43",
+   "b": "df095419-503c-4721-81aa-a244792816c5:39",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0045",
+   "clause_type": "Award",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:44",
+   "b": "df095419-503c-4721-81aa-a244792816c5:40",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0046",
+   "clause_type": "Enforcement of an award",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:45",
+   "b": "df095419-503c-4721-81aa-a244792816c5:41",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0047",
+   "clause_type": "Exclusion from ISDS",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:47",
+   "b": "df095419-503c-4721-81aa-a244792816c5:23",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0048",
+   "clause_type": "State-to-state Arbitration",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:48",
+   "b": "df095419-503c-4721-81aa-a244792816c5:54",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0049",
+   "clause_type": "Political Subdivisions",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:50",
+   "b": "df095419-503c-4721-81aa-a244792816c5:56",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0050",
+   "clause_type": "Scope of Application",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:52",
+   "b": "df095419-503c-4721-81aa-a244792816c5:2",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0051",
+   "clause_type": "Scope of Application",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:52",
+   "b": "df095419-503c-4721-81aa-a244792816c5:57",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "label"
+  },
+  {
+   "pair_id": "tcanada_model_bit_2004_vs_canada_model_fi_0052",
+   "clause_type": "Senior Management, Boards of Directors and Entry of Personnel",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:6",
+   "b": "df095419-503c-4721-81aa-a244792816c5:13",
+   "treaty_pair": "Canada Model BIT (2004) vs Canada Model FIPA (2021)",
+   "alignment": "title"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+clause type,parsed outputs,same_meaning true,same_meaning false,contrast groups,stylistic in true,meaning in true,stylistic in false,meaning in false,kind missing,explanation empty,grounding malformed,false without contrast,false without meaning kind,true with meaning kind,contrast not in explanation,any flag,stylistic not in explanation
+Expropriation,907,3,904,2149,10,0,273,1860,6,0,0,0,1,0,26,27,131
+Transfers,642,6,636,1762,22,0,149,1583,8,0,0,0,1,0,46,39,68
+National Treatment,397,6,391,1017,22,1,133,857,4,0,0,0,0,1,9,13,65
+Most-Favoured-Nation Treatment,439,3,436,1037,13,0,124,900,0,0,0,0,0,0,6,6,56
+General Exception Clause,530,36,494,1316,128,1,95,1075,17,0,0,0,1,1,37,35,73
+all,2915,54,2861,7281,195,2,774,6275,35,0,0,0,3,2,124,120,393

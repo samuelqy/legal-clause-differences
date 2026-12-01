@@ -1,0 +1,47 @@
+Classify the legal obligation strength of this treaty clause.
+
+Categories:
+- mandatory: Binding legal obligations using imperative modal verbs. Parties are legally prohibited from lowering standards.
+  Key markers: "shall not", "shall", "may not", "must not", "will ensure", "no party may"
+- hortatory: Expectations or best-effort obligations. Softer language creating political/moral commitments rather than strict legal duties.
+  Key markers: "should not", "should", "shall endeavour", "strive to ensure"
+- aspirational: Weakest form - merely acknowledges that lowering standards is inappropriate. No operative obligation, only recognition statements.
+  Key markers: "recognise that it is inappropriate", "do not encourage", "recognize the unacceptability"
+
+Here are some examples:
+
+---
+ARTICLE:
+The Parties do not encourage an investment by weakening the requirements of its national legislation in the field of environment.
+
+CLASSIFICATION: aspirational
+---
+ARTICLE:
+The Contracting Parties recognise that it is inappropriate to encourage an investment by weakening domestic labour laws.
+
+CLASSIFICATION: aspirational
+---
+ARTICLE:
+The Parties recognize that it is inappropriate to encourage investment by relaxing domestic health, safety or environmental measures. Accordingly, a Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such measures as an encouragement for the establishment, acquisition, expansion or retention in its territory of an investment of an investor.
+
+CLASSIFICATION: hortatory
+---
+ARTICLE:
+The Contracting Parties recognize that it is inappropriate to encourage investment by relaxing domestic labor or environmental measures. Accordingly, a Contracting Party should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, such measures as an encouragement for the establishment, acquisition, expansion or retention in its territory of an investment of an investor.
+
+CLASSIFICATION: hortatory
+---
+ARTICLE:
+No Contracting Party shall relax its domestic labour legislation to encourage investment, or investment maintenance or the expansion of the investment that shall be made in its territory.
+
+CLASSIFICATION: mandatory
+---
+
+Now classify this article:
+
+ARTICLE:
+{article_text}
+
+Respond with ONLY one word: mandatory, hortatory, or aspirational
+
+CLASSIFICATION:

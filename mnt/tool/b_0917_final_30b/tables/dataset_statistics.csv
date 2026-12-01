@@ -1,0 +1,7 @@
+clause type,treaties,articles,multi-article treaties,article pairs,sentences,identical,matched,near-identical,unmatched,unique matched pairs,generated outputs,keyword vocabulary
+Expropriation,101,101,0,100,1035,0,1017,0,0,907,907,44
+Transfers,86,86,0,100,592,0,695,0,0,642,640,30
+National Treatment,67,67,0,100,274,0,405,0,0,399,399,23
+Most-Favoured-Nation Treatment,114,115,1,100,521,0,464,0,0,441,441,25
+General Exception Clause,69,70,1,100,419,0,562,0,8,531,529,0
+all,385,421,2,500,2767,0,3143,0,8,2920,2916,

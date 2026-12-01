@@ -1,0 +1,129 @@
+# Ch 7 final run, dataset T (2026-09-17): the five frozen treaty pairs, whole treaties side by side,
+# generated with Qwen/Qwen3.6-35B-A3B on prompt v4 (sentence_difference_v4.txt,
+# grounding as quote lists, no shared spans);
+# runner src/tool/runs/0917_final/run.sh; the three model configs of one dataset
+# differ only in the model, its thinking switch, server flags,
+# output directory (tool/t_0917_final_qwen36/) and, for A, the Chapter 6 evidence file of the
+# same model. Selection, matching, prompt and decoding are held fixed.
+# Relative paths resolve under THESIS_MNT.
+
+dataset: T
+
+# --- Pair selection ------------------------------------------------------
+# Five Canadian treaty pairs, the
+# same demonstration selection as the 0912, 0915 and 0917 runs. Every article
+# of each treaty; two articles are aligned when they share a Level-2 label
+# (clause_type = that label, keyword tags as in A), else when their titles are
+# equal after case folding (clause_type = the title, no keyword vocabulary).
+# Articles under min_chars are not paired; unaligned articles are listed in
+# sentence_pairs.json stats.selection.treaty_pairs. `manifest` is the frozen
+# list of aligned article pairs (select_pairs.py); step 1 checks it reproduces
+# them exactly.
+pools:
+  treaty_pairs:
+    manifest: tool/sel_0917/t_selected_pairs.json
+    min_chars: 100
+    pairs:
+      - label: "Argentina - Canada BIT (1991) vs Barbados - Canada BIT (1996)"
+        a: b2771579-ebf6-420a-8293-9cb581590fc1
+        b: 36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace
+      - label: "Canada - Czech Republic BIT (1990) vs Canada - Czech Republic BIT (2009)"
+        a: 7c3dc606-4f94-4d17-b1c2-e399592906f1
+        b: 8040545e-ff6d-4e90-8e3e-e2b3348cf90a
+      - label: "Canada - Latvia BIT (1995) vs Canada - Latvia BIT (2009)"
+        a: a73af104-2ef6-4064-8456-46c2dc0c5ca1
+        b: b05d7dd4-75ef-4ee2-80c7-54a507209748
+      - label: "Canada - China BIT (2012) vs Canada - Hong Kong, China SAR BIT (2016)"
+        a: d2554820-6f2a-439a-982f-87ef12f12348
+        b: 99aa1d21-e392-4129-ad10-80daf3a33552
+      - label: "Canada Model BIT (2004) vs Canada Model FIPA (2021)"
+        a: d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1
+        b: df095419-503c-4721-81aa-a244792816c5
+  nls:
+    enabled: false
+
+# --- Sentence extraction (Xiang et al. Step 1, first-word bug fixed) -------
+segmentation:
+  min_words: 5            # fragments under 5 words never enter the matrix
+
+# --- Embedding (Xiang et al. Step 2) --------------------------------------
+embedding:
+  model: nlpaueb/legal-bert-base-uncased
+  batch_size: 128
+  max_seq_length: 256
+  device: cuda            # falls back to cpu when no GPU is visible
+  cache_dir: tool/embeddings   # one .npz per model, keyed by sentence text; covers the corpus
+
+# --- Sentence pairing (Xiang et al. Step 4, thresholds unchanged) ---------
+pairing:
+  identical_min: 0.999    # above this the two sentences are the same text
+  match_min: 0.8          # candidate band [0.8, 1.0)
+  match_max: 1.0
+  # A pair above identical_min whose texts are not the same string is matched
+  # (near_identical: true) and generated; exact string matches bypass the LLM.
+  near_identical_to_matched: true
+
+# All aligned article pairs (a number here would keep only the first N per clause type).
+limit: null
+
+sentence_pairs_output: tool/t_0917_final_qwen36/sentence_pairs.json
+
+# --- Generation (step 3), prompt v4, identical for the three models --------
+model: Qwen/Qwen3.6-35B-A3B
+# Qwen3.5+ are hybrid-thinking models. The 30B-A3B Instruct-2507 has no
+# thinking mode, so thinking is switched off to keep the three models
+# like-for-like (same switch as Ch 6).
+enable_thinking: false
+port: 8000                # api_base is derived: http://localhost:<port>/v1; one server at a time, the same port for every model
+temperature: 0
+max_tokens: 1200             # explanations of one to three sentences plus the quote lists
+prompt: sentence_difference_v4.txt
+prompt_version: v4_0917
+# Keyword tags are withheld from the prompt so they stay an independent check.
+include_keyword_hint: false
+# Run safeguards: at most this many requests open at once, and every answer
+# appended to <output>.partial.jsonl so a rerun resumes after a crash.
+concurrency: 64
+output: tool/t_0917_final_qwen36/pair_differences_qwen3_6_35b_a3b.json
+# Answers for (sentence pair, clause type) items already produced under prompt
+# v4 by THIS model for A or B are copied into this run's checkpoint, not
+# requested again. Never point these at another model or another prompt.
+reuse_checkpoints:
+  - tool/a_0917_final_qwen36/pair_differences_qwen3_6_35b_a3b.partial.jsonl
+  - tool/b_0917_final_qwen36/pair_differences_qwen3_6_35b_a3b.partial.jsonl
+
+server:
+# Qwen3.6-35B-A3B is a hybrid Mamba/attention MoE (3B active), about 70 GB
+# bf16: TP=1 needs one card with >= 100 GB (an H200 fits; an 80 GB card does
+# not). Same flags as Ch 6 (0818_qwen36.yaml).
+  cuda_visible_devices: "0"   # the box has one card; run_all.sh runs the models one after another
+  max_model_len: 8192
+  tensor_parallel_size: 1
+  gpu_memory_utilization: 0.9
+  # Hybrid Mamba/attention model: cap the batch (Ch 6 ran with 256).
+  max_num_seqs: 256
+  # MoE model: vLLM on Blackwell auto-selects the FlashInfer CUTLASS MoE kernel,
+  # whose JIT needs nvcc >= 12.9; Triton is the portable path.
+  moe_backend: triton
+  # FlashInfer sampler switch kept for Blackwell boxes with CUDA 12.8; greedy
+  # decoding never uses it.
+  env:
+    VLLM_USE_FLASHINFER_SAMPLER: "0"
+
+
+# --- Keyword recovery (step 5, experiment 1) ------------------------------
+keyword_recovery:
+  # Types with a keyword vocabulary. General Exception (0 keywords) and NLS
+  # are excluded by construction.
+  clause_types:
+    - Expropriation
+    - Transfers
+    - National Treatment
+    - Most-Favoured-Nation Treatment
+  lemmatizer: spacy       # spacy (en_core_web_sm) with suffix-stemmer fallback
+  output: tool/t_0917_final_qwen36/keyword_recovery.json
+
+# --- Tables and manifest (step 5) -----------------------------------------
+report:
+  tables_dir: tool/t_0917_final_qwen36/tables
+  manifest: tool/t_0917_final_qwen36/manifest.json

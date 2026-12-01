@@ -1,0 +1,117 @@
+# Ch 7 final run, dataset A (2026-09-17): the frozen seeded sample of the Canadian pool and the NLS pool,
+# generated with Qwen/Qwen3-30B-A3B-Instruct-2507 on prompt v4 (sentence_difference_v4.txt,
+# grounding as quote lists, no shared spans);
+# runner src/tool/runs/0917_final/run.sh; the three model configs of one dataset
+# differ only in the model, its thinking switch, server flags,
+# output directory (tool/a_0917_final_30b/) and, for A, the Chapter 6 evidence file of the
+# same model. Selection, matching, prompt and decoding are held fixed.
+# Relative paths resolve under THESIS_MNT.
+
+dataset: A
+
+# --- Pair selection ------------------------------------------------------
+# The frozen manifest is authoritative (written once by select_pairs.py with
+# seed 20260917, shared by the three models): 100 article pairs per generic
+# type sampled from every cross-treaty pair of the Canadian pool (party ISO
+# code CAN, 300-6000 chars), plus 100 pairs sampled from every pair of the
+# resolved NLS clauses. `sample` records how the manifest was made; step 1
+# reads the manifest and checks every pair against this pool.
+pools:
+  selection_manifest: tool/sel_0917/a_selected_pairs.json
+  generic:
+    clause_types:
+      - Expropriation
+      - Transfers
+      - National Treatment
+      - Most-Favoured-Nation Treatment
+      - General Exception Clause
+    country_code: CAN
+    min_chars: 300
+    max_chars: 6000
+    sample:
+      article_pairs_per_type: 100
+      seed: 20260917
+  nls:
+    enabled: true
+    sample:
+      article_pairs: 100
+
+# --- Sentence extraction (Xiang et al. Step 1, first-word bug fixed) -------
+segmentation:
+  min_words: 5            # fragments under 5 words never enter the matrix
+
+# --- Embedding (Xiang et al. Step 2) --------------------------------------
+embedding:
+  model: nlpaueb/legal-bert-base-uncased
+  batch_size: 128
+  max_seq_length: 256
+  device: cuda            # falls back to cpu when no GPU is visible
+  cache_dir: tool/embeddings   # one .npz per model, keyed by sentence text; covers the corpus
+
+# --- Sentence pairing (Xiang et al. Step 4, thresholds unchanged) ---------
+pairing:
+  identical_min: 0.999    # above this the two sentences are the same text
+  match_min: 0.8          # candidate band [0.8, 1.0)
+  match_max: 1.0
+  # A pair above identical_min whose texts are not the same string is matched
+  # (near_identical: true) and generated; exact string matches bypass the LLM.
+  near_identical_to_matched: true
+
+# All manifest pairs (a number here would keep only the first N per clause type).
+limit: null
+
+sentence_pairs_output: tool/a_0917_final_30b/sentence_pairs.json
+
+# --- Generation (step 3), prompt v4, identical for the three models --------
+model: Qwen/Qwen3-30B-A3B-Instruct-2507
+port: 8000                # api_base is derived: http://localhost:<port>/v1; one server at a time, the same port for every model
+temperature: 0
+max_tokens: 1200             # explanations of one to three sentences plus the quote lists
+prompt: sentence_difference_v4.txt
+prompt_version: v4_0917
+# Keyword tags are withheld from the prompt so they stay an independent check.
+include_keyword_hint: false
+# Run safeguards: at most this many requests open at once, and every answer
+# appended to <output>.partial.jsonl so a rerun resumes after a crash.
+concurrency: 64
+output: tool/a_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json
+
+server:
+# Qwen3-30B-A3B is a MoE (3B active), about 60 GB bf16: TP=1 needs one card
+# with >= 80 GB.
+  cuda_visible_devices: "0"   # the box has one card; run_all.sh runs the models one after another
+  max_model_len: 8192
+  tensor_parallel_size: 1
+  gpu_memory_utilization: 0.9
+  # MoE model: vLLM on Blackwell auto-selects the FlashInfer CUTLASS MoE kernel,
+  # whose JIT needs nvcc >= 12.9; Triton is the portable path.
+  moe_backend: triton
+  # FlashInfer sampler switch kept for Blackwell boxes with CUDA 12.8; greedy
+  # decoding never uses it.
+  env:
+    VLLM_USE_FLASHINFER_SAMPLER: "0"
+
+
+# --- NLS packaging (step 4) -----------------------------------------------
+# The Chapter 6 zero-shot evidence of the same model.
+nls_package:
+  evidence_file: evidence/evidence_zeroshot_0818.json
+  evidence_model: Qwen3-30B-A3B-Instruct-2507
+  output: tool/a_0917_final_30b/nls_package.json
+
+# --- Keyword recovery (step 5, experiment 1) ------------------------------
+keyword_recovery:
+  # Types with a keyword vocabulary. General Exception (0 keywords) and NLS
+  # are excluded by construction.
+  clause_types:
+    - Expropriation
+    - Transfers
+    - National Treatment
+    - Most-Favoured-Nation Treatment
+  lemmatizer: spacy       # spacy (en_core_web_sm) with suffix-stemmer fallback
+  output: tool/a_0917_final_30b/keyword_recovery.json
+
+# --- Tables and manifest (step 5) -----------------------------------------
+report:
+  tables_dir: tool/a_0917_final_30b/tables
+  manifest: tool/a_0917_final_30b/manifest.json

@@ -1,0 +1,1025 @@
+Running llm...
+Loading LLM: Qwen/Qwen3-4B with TP=8
+INFO 01-31 23:25:35 [utils.py:253] non-default args: {'max_model_len': 8192, 'tensor_parallel_size': 8, 'disable_log_stats': True, 'model': 'Qwen/Qwen3-4B'}
+INFO 01-31 23:25:36 [model.py:514] Resolved architecture: Qwen3ForCausalLM
+INFO 01-31 23:25:36 [model.py:1661] Using max model len 8192
+INFO 01-31 23:25:36 [scheduler.py:230] Chunked prefill is enabled with max_num_batched_tokens=16384.
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:37 [core.py:93] Initializing a V1 LLM engine (v0.13.0) with config: model='Qwen/Qwen3-4B', speculative_config=None, tokenizer='Qwen/Qwen3-4B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=8, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False), seed=0, served_model_name=Qwen/Qwen3-4B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'compile_sizes': [], 'compile_ranges_split_points': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': True, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False}, 'local_cache_dir': None}
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m WARNING 01-31 23:25:37 [multiproc_executor.py:882] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:43 [parallel_state.py:1203] world_size=8 rank=7 local_rank=7 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:43 [parallel_state.py:1203] world_size=8 rank=3 local_rank=3 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:43 [parallel_state.py:1203] world_size=8 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:44 [parallel_state.py:1203] world_size=8 rank=2 local_rank=2 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:44 [parallel_state.py:1203] world_size=8 rank=6 local_rank=6 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:44 [parallel_state.py:1203] world_size=8 rank=4 local_rank=4 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:44 [parallel_state.py:1203] world_size=8 rank=5 local_rank=5 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:44 [parallel_state.py:1203] world_size=8 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:32811 backend=nccl
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:44 [pynccl.py:111] vLLM is using nccl==2.27.5
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 4 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 4, EP rank 4
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 6 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 6, EP rank 6
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 5 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 5, EP rank 5
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 1 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 1, EP rank 1
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 7 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 7, EP rank 7
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 2 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 2, EP rank 2
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 3 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 3, EP rank 3
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:25:48 [parallel_state.py:1411] rank 0 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:25:48 [gpu_model_runner.py:3562] Starting to load model Qwen/Qwen3-4B...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:25:48 [cuda.py:351] Using FLASH_ATTN attention backend out of potential backends: ('FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION')
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:00<00:00, 10.98it/s]
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:00<00:00,  8.81it/s]
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m 
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:25:51 [default_loader.py:308] Loading weights took 0.36 seconds
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:25:52 [gpu_model_runner.py:3659] Model loading took 0.9491 GiB memory and 2.786647 seconds
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:25:57 [backends.py:643] Using cache directory: /home/samuel/.cache/vllm/torch_compile_cache/468954cdf7/rank_0_0/backbone for vLLM's torch.compile
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:25:57 [backends.py:703] Dynamo bytecode transform time: 5.30 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP1 pid=2505099)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 0.953 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP6 pid=2505109)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 0.967 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 1.396 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:26:01 [monitor.py:34] torch.compile takes 6.70 s in total
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP3 pid=2505103)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 0.959 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP7 pid=2505111)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 0.980 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP4 pid=2505105)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 0.978 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP2 pid=2505101)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 0.982 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP5 pid=2505107)[0;0m INFO 01-31 23:26:01 [backends.py:226] Directly load the compiled graph(s) for compile range (1, 16384) from the cache, took 0.984 s
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:26:03 [gpu_worker.py:375] Available KV cache memory: 63.80 GiB
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:26:03 [kv_cache_utils.py:1291] GPU KV cache size: 3,716,832 tokens
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:26:03 [kv_cache_utils.py:1296] Maximum concurrency for 8,192 tokens per request: 453.71x
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m 2026-01-31 23:26:03,608 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP1 pid=2505099)[0;0m 2026-01-31 23:26:03,608 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP5 pid=2505107)[0;0m 2026-01-31 23:26:03,608 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP4 pid=2505105)[0;0m 2026-01-31 23:26:03,609 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP6 pid=2505109)[0;0m 2026-01-31 23:26:03,608 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP7 pid=2505111)[0;0m 2026-01-31 23:26:03,609 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP3 pid=2505103)[0;0m 2026-01-31 23:26:03,609 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP2 pid=2505101)[0;0m 2026-01-31 23:26:03,609 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP6 pid=2505109)[0;0m 2026-01-31 23:26:03,625 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP1 pid=2505099)[0;0m 2026-01-31 23:26:03,625 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP4 pid=2505105)[0;0m 2026-01-31 23:26:03,625 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP5 pid=2505107)[0;0m 2026-01-31 23:26:03,626 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP2 pid=2505101)[0;0m 2026-01-31 23:26:03,626 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP3 pid=2505103)[0;0m 2026-01-31 23:26:03,626 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP7 pid=2505111)[0;0m 2026-01-31 23:26:03,626 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m 2026-01-31 23:26:03,628 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   4%|▍         | 2/51 [00:00<00:02, 16.57it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  10%|▉         | 5/51 [00:00<00:02, 20.54it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  16%|█▌        | 8/51 [00:00<00:01, 21.58it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  22%|██▏       | 11/51 [00:00<00:01, 22.04it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  27%|██▋       | 14/51 [00:00<00:01, 22.23it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  33%|███▎      | 17/51 [00:00<00:01, 22.26it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  39%|███▉      | 20/51 [00:00<00:01, 22.47it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  45%|████▌     | 23/51 [00:01<00:01, 22.28it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  51%|█████     | 26/51 [00:01<00:01, 22.27it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 29/51 [00:01<00:00, 22.03it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  63%|██████▎   | 32/51 [00:01<00:00, 21.97it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  69%|██████▊   | 35/51 [00:01<00:00, 21.62it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  75%|███████▍  | 38/51 [00:01<00:00, 21.41it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  80%|████████  | 41/51 [00:01<00:00, 21.36it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▋ | 44/51 [00:02<00:00, 22.09it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  92%|█████████▏| 47/51 [00:02<00:00, 23.86it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:02<00:00, 25.81it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:02<00:00, 22.67it/s]
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):   6%|▌         | 3/51 [00:00<00:01, 26.74it/s]Capturing CUDA graphs (decode, FULL):  14%|█▎        | 7/51 [00:00<00:01, 29.55it/s]Capturing CUDA graphs (decode, FULL):  22%|██▏       | 11/51 [00:00<00:01, 30.57it/s]Capturing CUDA graphs (decode, FULL):  29%|██▉       | 15/51 [00:00<00:01, 31.07it/s]Capturing CUDA graphs (decode, FULL):  37%|███▋      | 19/51 [00:00<00:01, 31.46it/s]Capturing CUDA graphs (decode, FULL):  45%|████▌     | 23/51 [00:00<00:00, 31.91it/s]Capturing CUDA graphs (decode, FULL):  53%|█████▎    | 27/51 [00:00<00:00, 31.30it/s]Capturing CUDA graphs (decode, FULL):  61%|██████    | 31/51 [00:01<00:00, 31.19it/s]Capturing CUDA graphs (decode, FULL):  69%|██████▊   | 35/51 [00:01<00:00, 31.32it/s]Capturing CUDA graphs (decode, FULL):  76%|███████▋  | 39/51 [00:01<00:00, 31.62it/s]Capturing CUDA graphs (decode, FULL):  84%|████████▍ | 43/51 [00:01<00:00, 32.61it/s]Capturing CUDA graphs (decode, FULL):  94%|█████████▍| 48/51 [00:01<00:00, 36.22it/s][0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP3 pid=2505103)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+Capturing CUDA graphs (decode, FULL): 100%|██████████| 51/51 [00:01<00:00, 33.12it/s]
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP7 pid=2505111)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP6 pid=2505109)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP1 pid=2505099)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP5 pid=2505107)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP2 pid=2505101)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP4 pid=2505105)[0;0m INFO 01-31 23:26:07 [custom_all_reduce.py:216] Registering 1314 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m [0;36m(Worker_TP0 pid=2505097)[0;0m INFO 01-31 23:26:08 [gpu_model_runner.py:4587] Graph capturing finished in 4 secs, took 0.37 GiB
+[0;36m(EngineCore_DP0 pid=2505091)[0;0m INFO 01-31 23:26:08 [core.py:259] init engine (profile, create kv cache, warmup model) took 16.06 seconds
+INFO 01-31 23:26:08 [llm.py:360] Supported tasks: ['generate']
+Loaded prompt: bindingness_v2
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 60.02it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 54.09it/s, est. speed input: 18587.40 toks/s, output: 216.57 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 53.82it/s, est. speed input: 18587.40 toks/s, output: 216.57 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 605.76it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.65it/s, est. speed input: 21831.70 toks/s, output: 298.85 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.33it/s, est. speed input: 21831.70 toks/s, output: 298.85 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 769.88it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 130.24it/s, est. speed input: 39280.82 toks/s, output: 260.77 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 129.43it/s, est. speed input: 39280.82 toks/s, output: 260.77 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 661.35it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.74it/s, est. speed input: 33137.40 toks/s, output: 290.49 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.22it/s, est. speed input: 33137.40 toks/s, output: 290.49 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 619.82it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.85it/s, est. speed input: 42493.50 toks/s, output: 278.76 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.42it/s, est. speed input: 42493.50 toks/s, output: 278.76 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 829.73it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.93it/s, est. speed input: 26258.01 toks/s, output: 299.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.62it/s, est. speed input: 26258.01 toks/s, output: 299.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1427.12it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.41it/s, est. speed input: 16276.22 toks/s, output: 309.85 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.08it/s, est. speed input: 16276.22 toks/s, output: 309.85 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 793.77it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 90.86it/s, est. speed input: 37853.74 toks/s, output: 272.81 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 90.41it/s, est. speed input: 37853.74 toks/s, output: 272.81 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 747.91it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 93.10it/s, est. speed input: 40189.08 toks/s, output: 279.55 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.65it/s, est. speed input: 40189.08 toks/s, output: 279.55 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 906.48it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.47it/s, est. speed input: 36908.73 toks/s, output: 286.66 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.99it/s, est. speed input: 36908.73 toks/s, output: 286.66 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1181.16it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.01it/s, est. speed input: 22940.88 toks/s, output: 316.25 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.67it/s, est. speed input: 22940.88 toks/s, output: 316.25 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 826.79it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.22it/s, est. speed input: 41337.14 toks/s, output: 282.93 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 93.75it/s, est. speed input: 41337.14 toks/s, output: 282.93 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1381.98it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.53it/s, est. speed input: 20027.21 toks/s, output: 310.33 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.23it/s, est. speed input: 20027.21 toks/s, output: 310.33 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 853.72it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.55it/s, est. speed input: 42635.40 toks/s, output: 277.87 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.12it/s, est. speed input: 42635.40 toks/s, output: 277.87 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1391.61it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.39it/s, est. speed input: 25642.47 toks/s, output: 301.44 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 99.87it/s, est. speed input: 25642.47 toks/s, output: 301.44 toks/s] 
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1453.33it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 144.84it/s, est. speed input: 37014.97 toks/s, output: 290.03 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 143.84it/s, est. speed input: 37014.97 toks/s, output: 290.03 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 987.59it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.66it/s, est. speed input: 34917.49 toks/s, output: 293.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.15it/s, est. speed input: 34917.49 toks/s, output: 293.23 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1328.57it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.84it/s, est. speed input: 22815.73 toks/s, output: 315.60 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.51it/s, est. speed input: 22815.73 toks/s, output: 315.60 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1150.07it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.95it/s, est. speed input: 26841.23 toks/s, output: 303.99 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.65it/s, est. speed input: 26841.23 toks/s, output: 303.99 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 859.84it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.16it/s, est. speed input: 44304.67 toks/s, output: 288.74 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.68it/s, est. speed input: 44304.67 toks/s, output: 288.74 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 502.55it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.25it/s, est. speed input: 41010.80 toks/s, output: 292.03 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.74it/s, est. speed input: 41010.80 toks/s, output: 292.03 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 896.22it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.12it/s, est. speed input: 43271.35 toks/s, output: 282.61 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 93.61it/s, est. speed input: 43271.35 toks/s, output: 282.61 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 888.06it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.33it/s, est. speed input: 44551.81 toks/s, output: 292.25 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.81it/s, est. speed input: 44551.81 toks/s, output: 292.25 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 884.31it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.13it/s, est. speed input: 46752.28 toks/s, output: 306.68 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 101.56it/s, est. speed input: 46752.28 toks/s, output: 306.68 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 885.25it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.76it/s, est. speed input: 42825.56 toks/s, output: 278.50 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.30it/s, est. speed input: 42825.56 toks/s, output: 278.50 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 954.34it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 98.99it/s, est. speed input: 41247.97 toks/s, output: 297.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 98.48it/s, est. speed input: 41247.97 toks/s, output: 297.23 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 878.39it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.21it/s, est. speed input: 39320.70 toks/s, output: 288.90 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.66it/s, est. speed input: 39320.70 toks/s, output: 288.90 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 956.95it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.58it/s, est. speed input: 41097.46 toks/s, output: 308.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.05it/s, est. speed input: 41097.46 toks/s, output: 308.00 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 981.12it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 135.53it/s, est. speed input: 50527.24 toks/s, output: 271.39 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 134.57it/s, est. speed input: 50527.24 toks/s, output: 271.39 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 956.08it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 76.45it/s, est. speed input: 28017.65 toks/s, output: 306.02 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 76.13it/s, est. speed input: 28017.65 toks/s, output: 306.02 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 875.45it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.39it/s, est. speed input: 40511.75 toks/s, output: 286.41 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.87it/s, est. speed input: 40511.75 toks/s, output: 286.41 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1031.05it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.55it/s, est. speed input: 27020.95 toks/s, output: 310.41 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.24it/s, est. speed input: 27020.95 toks/s, output: 310.41 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1340.89it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 83.57it/s, est. speed input: 24180.69 toks/s, output: 334.50 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 83.22it/s, est. speed input: 24180.69 toks/s, output: 334.50 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 956.95it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.01it/s, est. speed input: 29438.46 toks/s, output: 300.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.70it/s, est. speed input: 29438.46 toks/s, output: 300.23 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1456.36it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.92it/s, est. speed input: 18725.64 toks/s, output: 319.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.57it/s, est. speed input: 18725.64 toks/s, output: 319.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1369.35it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 80.29it/s, est. speed input: 23152.08 toks/s, output: 321.37 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.95it/s, est. speed input: 23152.08 toks/s, output: 321.37 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1389.30it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.59it/s, est. speed input: 23191.88 toks/s, output: 318.60 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.24it/s, est. speed input: 23191.88 toks/s, output: 318.60 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1398.10it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 144.31it/s, est. speed input: 40924.98 toks/s, output: 288.95 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 143.27it/s, est. speed input: 40924.98 toks/s, output: 288.95 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1382.43it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.61it/s, est. speed input: 22304.34 toks/s, output: 310.68 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.28it/s, est. speed input: 22304.34 toks/s, output: 310.68 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1501.72it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.51it/s, est. speed input: 20539.24 toks/s, output: 318.26 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.17it/s, est. speed input: 20539.24 toks/s, output: 318.26 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1497.43it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.01it/s, est. speed input: 19936.71 toks/s, output: 316.27 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.68it/s, est. speed input: 19936.71 toks/s, output: 316.27 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1349.95it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.90it/s, est. speed input: 22930.78 toks/s, output: 311.82 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.59it/s, est. speed input: 22930.78 toks/s, output: 311.82 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1407.01it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 137.22it/s, est. speed input: 36164.91 toks/s, output: 274.78 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 136.28it/s, est. speed input: 36164.91 toks/s, output: 274.78 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1154.82it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 140.20it/s, est. speed input: 41593.15 toks/s, output: 280.75 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 139.16it/s, est. speed input: 41593.15 toks/s, output: 280.75 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1353.44it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 144.30it/s, est. speed input: 40061.45 toks/s, output: 288.94 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 143.21it/s, est. speed input: 40061.45 toks/s, output: 288.94 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1435.91it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 81.13it/s, est. speed input: 23475.43 toks/s, output: 324.74 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 80.79it/s, est. speed input: 23475.43 toks/s, output: 324.74 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1630.76it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.25it/s, est. speed input: 16585.80 toks/s, output: 317.25 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.94it/s, est. speed input: 16585.80 toks/s, output: 317.25 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1093.12it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.97it/s, est. speed input: 27849.93 toks/s, output: 300.09 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.66it/s, est. speed input: 27849.93 toks/s, output: 300.09 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1702.23it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 67.45it/s, est. speed input: 14178.61 toks/s, output: 269.94 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 67.22it/s, est. speed input: 14178.61 toks/s, output: 269.94 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1788.62it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 83.86it/s, est. speed input: 17632.65 toks/s, output: 335.67 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 83.51it/s, est. speed input: 17632.65 toks/s, output: 335.67 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 966.65it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.56it/s, est. speed input: 40770.64 toks/s, output: 286.92 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.06it/s, est. speed input: 40770.64 toks/s, output: 286.92 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1065.36it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.21it/s, est. speed input: 36137.46 toks/s, output: 282.86 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 93.73it/s, est. speed input: 36137.46 toks/s, output: 282.86 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 953.25it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.83it/s, est. speed input: 41361.48 toks/s, output: 287.71 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.34it/s, est. speed input: 41361.48 toks/s, output: 287.71 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1082.68it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.63it/s, est. speed input: 42761.26 toks/s, output: 308.15 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.06it/s, est. speed input: 42761.26 toks/s, output: 308.15 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 892.41it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 91.51it/s, est. speed input: 43534.10 toks/s, output: 274.77 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 91.08it/s, est. speed input: 43534.10 toks/s, output: 274.77 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1066.44it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.62it/s, est. speed input: 35608.91 toks/s, output: 290.08 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.11it/s, est. speed input: 35608.91 toks/s, output: 290.08 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 959.79it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.11it/s, est. speed input: 41848.79 toks/s, output: 282.57 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 93.62it/s, est. speed input: 41848.79 toks/s, output: 282.57 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 908.64it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 98.06it/s, est. speed input: 41933.22 toks/s, output: 294.42 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.57it/s, est. speed input: 41933.22 toks/s, output: 294.42 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 955.64it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.60it/s, est. speed input: 44693.32 toks/s, output: 290.02 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.12it/s, est. speed input: 44693.32 toks/s, output: 290.02 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1036.40it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.58it/s, est. speed input: 41906.77 toks/s, output: 302.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.05it/s, est. speed input: 41906.77 toks/s, output: 302.00 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 972.48it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 99.92it/s, est. speed input: 41627.83 toks/s, output: 300.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 99.42it/s, est. speed input: 41627.83 toks/s, output: 300.00 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 957.82it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 105.95it/s, est. speed input: 48504.40 toks/s, output: 318.15 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 105.31it/s, est. speed input: 48504.40 toks/s, output: 318.15 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1450.81it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 142.12it/s, est. speed input: 35458.06 toks/s, output: 284.53 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 141.18it/s, est. speed input: 35458.06 toks/s, output: 284.53 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1135.13it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 136.94it/s, est. speed input: 47349.07 toks/s, output: 274.22 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 135.96it/s, est. speed input: 47349.07 toks/s, output: 274.22 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 870.55it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.49it/s, est. speed input: 46958.30 toks/s, output: 286.71 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.99it/s, est. speed input: 46958.30 toks/s, output: 286.71 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 994.62it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 103.20it/s, est. speed input: 43000.48 toks/s, output: 309.88 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.62it/s, est. speed input: 43000.48 toks/s, output: 309.88 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 916.79it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.95it/s, est. speed input: 43912.87 toks/s, output: 288.07 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.46it/s, est. speed input: 43912.87 toks/s, output: 288.07 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 968.66it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.85it/s, est. speed input: 40795.95 toks/s, output: 287.78 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.38it/s, est. speed input: 40795.95 toks/s, output: 287.78 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 948.94it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.99it/s, est. speed input: 45733.20 toks/s, output: 294.21 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.48it/s, est. speed input: 45733.20 toks/s, output: 294.21 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1003.66it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.64it/s, est. speed input: 39840.86 toks/s, output: 287.13 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.20it/s, est. speed input: 39840.86 toks/s, output: 287.13 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1097.12it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 104.53it/s, est. speed input: 40414.41 toks/s, output: 313.88 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 104.00it/s, est. speed input: 40414.41 toks/s, output: 313.88 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 824.84it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 93.21it/s, est. speed input: 43504.92 toks/s, output: 279.86 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 92.73it/s, est. speed input: 43504.92 toks/s, output: 279.86 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 965.76it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 109.48it/s, est. speed input: 45618.87 toks/s, output: 328.74 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 108.83it/s, est. speed input: 45618.87 toks/s, output: 328.74 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 925.49it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 109.55it/s, est. speed input: 50152.98 toks/s, output: 328.97 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 108.89it/s, est. speed input: 50152.98 toks/s, output: 328.97 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1477.91it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 145.55it/s, est. speed input: 37195.18 toks/s, output: 291.43 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 144.42it/s, est. speed input: 37195.18 toks/s, output: 291.43 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1002.22it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.93it/s, est. speed input: 41312.78 toks/s, output: 288.03 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.47it/s, est. speed input: 41312.78 toks/s, output: 288.03 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1203.53it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 99.00it/s, est. speed input: 29939.49 toks/s, output: 297.24 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 98.55it/s, est. speed input: 29939.49 toks/s, output: 297.24 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1131.76it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 97.46it/s, est. speed input: 35916.32 toks/s, output: 292.61 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.98it/s, est. speed input: 35916.32 toks/s, output: 292.61 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1042.84it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.84it/s, est. speed input: 39570.74 toks/s, output: 290.76 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 96.34it/s, est. speed input: 39570.74 toks/s, output: 290.76 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1332.79it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.95it/s, est. speed input: 24177.43 toks/s, output: 320.04 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.60it/s, est. speed input: 24177.43 toks/s, output: 320.04 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1222.47it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.80it/s, est. speed input: 31396.46 toks/s, output: 302.64 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.26it/s, est. speed input: 31396.46 toks/s, output: 302.64 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1062.12it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 124.80it/s, est. speed input: 46515.85 toks/s, output: 249.87 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 124.00it/s, est. speed input: 46515.85 toks/s, output: 249.87 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1098.56it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.10it/s, est. speed input: 28698.65 toks/s, output: 312.61 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.76it/s, est. speed input: 28698.65 toks/s, output: 312.61 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1349.52it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 81.25it/s, est. speed input: 23754.54 toks/s, output: 325.21 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 80.90it/s, est. speed input: 23754.54 toks/s, output: 325.21 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1417.95it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.29it/s, est. speed input: 22891.42 toks/s, output: 313.40 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.94it/s, est. speed input: 22891.42 toks/s, output: 313.40 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1350.82it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.95it/s, est. speed input: 23612.97 toks/s, output: 320.01 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.62it/s, est. speed input: 23612.97 toks/s, output: 320.01 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1336.62it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 83.05it/s, est. speed input: 24281.54 toks/s, output: 332.44 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 82.69it/s, est. speed input: 24281.54 toks/s, output: 332.44 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1396.70it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 81.09it/s, est. speed input: 23952.60 toks/s, output: 324.59 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 80.74it/s, est. speed input: 23952.60 toks/s, output: 324.59 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 991.80it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 76.19it/s, est. speed input: 30290.12 toks/s, output: 305.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.85it/s, est. speed input: 30290.12 toks/s, output: 305.00 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1249.42it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 81.38it/s, est. speed input: 24035.43 toks/s, output: 325.74 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 81.06it/s, est. speed input: 24035.43 toks/s, output: 325.74 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1228.20it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.10it/s, est. speed input: 23911.59 toks/s, output: 300.61 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 74.78it/s, est. speed input: 23911.59 toks/s, output: 300.61 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1322.29it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 81.92it/s, est. speed input: 24199.96 toks/s, output: 327.93 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 81.53it/s, est. speed input: 24199.96 toks/s, output: 327.93 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1374.28it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 84.71it/s, est. speed input: 24769.68 toks/s, output: 339.10 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 84.33it/s, est. speed input: 24769.68 toks/s, output: 339.10 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1359.58it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 84.73it/s, est. speed input: 25027.71 toks/s, output: 339.16 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 84.37it/s, est. speed input: 25027.71 toks/s, output: 339.16 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 888.25it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 80.10it/s, est. speed input: 36972.24 toks/s, output: 240.46 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.76it/s, est. speed input: 36972.24 toks/s, output: 240.46 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1339.18it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.22it/s, est. speed input: 20781.55 toks/s, output: 317.09 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.86it/s, est. speed input: 20781.55 toks/s, output: 317.09 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1266.40it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 76.57it/s, est. speed input: 24611.04 toks/s, output: 306.51 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 76.25it/s, est. speed input: 24611.04 toks/s, output: 306.51 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1193.60it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.07it/s, est. speed input: 32471.91 toks/s, output: 285.48 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.57it/s, est. speed input: 32471.91 toks/s, output: 285.48 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1253.90it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 70.16it/s, est. speed input: 21423.52 toks/s, output: 280.82 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 69.91it/s, est. speed input: 21423.52 toks/s, output: 280.82 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1095.40it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 98.62it/s, est. speed input: 35364.13 toks/s, output: 296.15 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 98.09it/s, est. speed input: 35364.13 toks/s, output: 296.15 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1439.36it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 139.49it/s, est. speed input: 39280.10 toks/s, output: 279.31 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 138.56it/s, est. speed input: 39280.10 toks/s, output: 279.31 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1438.38it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 83.02it/s, est. speed input: 23947.02 toks/s, output: 332.31 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 82.68it/s, est. speed input: 23947.02 toks/s, output: 332.31 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1478.43it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.08it/s, est. speed input: 20586.32 toks/s, output: 316.53 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 78.75it/s, est. speed input: 20586.32 toks/s, output: 316.53 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1408.43it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 87.43it/s, est. speed input: 25304.34 toks/s, output: 350.01 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 87.00it/s, est. speed input: 25304.34 toks/s, output: 350.01 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1432.48it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.93it/s, est. speed input: 26600.39 toks/s, output: 309.07 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 102.37it/s, est. speed input: 26600.39 toks/s, output: 309.07 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1376.08it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.61it/s, est. speed input: 22560.74 toks/s, output: 318.67 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.25it/s, est. speed input: 22560.74 toks/s, output: 318.67 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1375.18it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 137.16it/s, est. speed input: 39033.40 toks/s, output: 274.63 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 136.23it/s, est. speed input: 39033.40 toks/s, output: 274.63 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1379.71it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 140.82it/s, est. speed input: 39804.60 toks/s, output: 282.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 139.76it/s, est. speed input: 39804.60 toks/s, output: 282.00 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1401.37it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.46it/s, est. speed input: 22832.31 toks/s, output: 318.05 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 79.12it/s, est. speed input: 22832.31 toks/s, output: 318.05 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1415.56it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.24it/s, est. speed input: 22503.87 toks/s, output: 309.17 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 76.94it/s, est. speed input: 22503.87 toks/s, output: 309.17 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1086.61it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.34it/s, est. speed input: 30046.71 toks/s, output: 309.59 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 77.03it/s, est. speed input: 30046.71 toks/s, output: 309.59 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1433.46it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 137.16it/s, est. speed input: 37261.31 toks/s, output: 274.69 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 136.06it/s, est. speed input: 37261.31 toks/s, output: 274.69 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 892.03it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 80.86it/s, est. speed input: 37998.93 toks/s, output: 242.76 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 80.47it/s, est. speed input: 37998.93 toks/s, output: 242.76 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1023.00it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.30it/s, est. speed input: 27894.18 toks/s, output: 301.40 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.01it/s, est. speed input: 27894.18 toks/s, output: 301.40 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 898.33it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.87it/s, est. speed input: 34487.26 toks/s, output: 303.69 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.55it/s, est. speed input: 34487.26 toks/s, output: 303.69 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1129.63it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 76.28it/s, est. speed input: 28181.47 toks/s, output: 305.31 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 75.96it/s, est. speed input: 28181.47 toks/s, output: 305.31 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 836.69it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 73.24it/s, est. speed input: 36883.48 toks/s, output: 293.15 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 72.94it/s, est. speed input: 36883.48 toks/s, output: 293.15 toks/s]
+Loaded prompt: scope
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1375.63it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.75it/s, est. speed input: 10106.19 toks/s, output: 327.40 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.63it/s, est. speed input: 10106.19 toks/s, output: 327.40 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1801.68it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.90it/s, est. speed input: 7744.28 toks/s, output: 328.42 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.77it/s, est. speed input: 7744.28 toks/s, output: 328.42 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1727.47it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.97it/s, est. speed input: 11141.61 toks/s, output: 320.02 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.76it/s, est. speed input: 11141.61 toks/s, output: 320.02 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1520.78it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.91it/s, est. speed input: 13756.85 toks/s, output: 319.76 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.68it/s, est. speed input: 13756.85 toks/s, output: 319.76 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1136.98it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.82it/s, est. speed input: 15133.94 toks/s, output: 320.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.71it/s, est. speed input: 15133.94 toks/s, output: 320.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1526.87it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.83it/s, est. speed input: 10451.31 toks/s, output: 327.97 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.72it/s, est. speed input: 10451.31 toks/s, output: 327.97 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2510.06it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.20it/s, est. speed input: 3172.84 toks/s, output: 343.95 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.14it/s, est. speed input: 3172.84 toks/s, output: 343.95 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1283.45it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.73it/s, est. speed input: 10621.47 toks/s, output: 330.69 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.66it/s, est. speed input: 10621.47 toks/s, output: 330.69 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1217.15it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.80it/s, est. speed input: 11195.32 toks/s, output: 331.35 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.73it/s, est. speed input: 11195.32 toks/s, output: 331.35 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1402.78it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.27it/s, est. speed input: 9658.88 toks/s, output: 335.54 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.20it/s, est. speed input: 9658.88 toks/s, output: 335.54 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1789.38it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.27it/s, est. speed input: 7710.03 toks/s, output: 331.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.16it/s, est. speed input: 7710.03 toks/s, output: 331.00 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1092.84it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.75it/s, est. speed input: 14236.13 toks/s, output: 320.34 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.65it/s, est. speed input: 14236.13 toks/s, output: 320.34 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2048.00it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 65.56it/s, est. speed input: 8597.31 toks/s, output: 327.98 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 65.33it/s, est. speed input: 8597.31 toks/s, output: 327.98 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1144.73it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.64it/s, est. speed input: 20546.10 toks/s, output: 308.37 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.45it/s, est. speed input: 20546.10 toks/s, output: 308.37 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2179.99it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 65.99it/s, est. speed input: 8456.26 toks/s, output: 330.16 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 65.74it/s, est. speed input: 8456.26 toks/s, output: 330.16 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2102.41it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 65.30it/s, est. speed input: 8366.91 toks/s, output: 326.69 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 65.09it/s, est. speed input: 8366.91 toks/s, output: 326.69 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1536.38it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.29it/s, est. speed input: 14569.27 toks/s, output: 316.59 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.09it/s, est. speed input: 14569.27 toks/s, output: 316.59 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2003.97it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.99it/s, est. speed input: 5995.09 toks/s, output: 332.97 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.91it/s, est. speed input: 5995.09 toks/s, output: 332.97 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1515.83it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.44it/s, est. speed input: 10502.96 toks/s, output: 325.22 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.34it/s, est. speed input: 10502.96 toks/s, output: 325.22 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1158.01it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.74it/s, est. speed input: 15244.02 toks/s, output: 320.33 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.62it/s, est. speed input: 15244.02 toks/s, output: 320.33 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1239.09it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.59it/s, est. speed input: 10764.77 toks/s, output: 329.46 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.53it/s, est. speed input: 10764.77 toks/s, output: 329.46 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1150.07it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.85it/s, est. speed input: 15233.66 toks/s, output: 321.09 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.75it/s, est. speed input: 15233.66 toks/s, output: 321.09 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1233.26it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.14it/s, est. speed input: 15566.43 toks/s, output: 330.09 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.03it/s, est. speed input: 15566.43 toks/s, output: 330.09 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1222.47it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.72it/s, est. speed input: 15759.98 toks/s, output: 334.19 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.60it/s, est. speed input: 15759.98 toks/s, output: 334.19 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1142.86it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.35it/s, est. speed input: 12147.39 toks/s, output: 327.25 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.29it/s, est. speed input: 12147.39 toks/s, output: 327.25 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1346.05it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.11it/s, est. speed input: 10729.78 toks/s, output: 334.07 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.04it/s, est. speed input: 10729.78 toks/s, output: 334.07 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1358.26it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.83it/s, est. speed input: 10356.12 toks/s, output: 331.60 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.76it/s, est. speed input: 10356.12 toks/s, output: 331.60 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1351.69it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 64.59it/s, est. speed input: 17652.47 toks/s, output: 323.14 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 64.36it/s, est. speed input: 17652.47 toks/s, output: 323.14 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1417.95it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 43.65it/s, est. speed input: 10702.65 toks/s, output: 305.69 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 43.55it/s, est. speed input: 10702.65 toks/s, output: 305.69 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1369.35it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 18.22it/s, est. speed input: 4355.80 toks/s, output: 346.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 18.20it/s, est. speed input: 4355.80 toks/s, output: 346.23 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1272.93it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 95.23it/s, est. speed input: 28322.49 toks/s, output: 285.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 94.81it/s, est. speed input: 28322.49 toks/s, output: 285.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1569.72it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.90it/s, est. speed input: 10371.83 toks/s, output: 328.41 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.79it/s, est. speed input: 10371.83 toks/s, output: 328.41 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1952.66it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.41it/s, est. speed input: 6226.88 toks/s, output: 345.84 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.33it/s, est. speed input: 6226.88 toks/s, output: 345.84 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1349.52it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.06it/s, est. speed input: 9825.68 toks/s, output: 333.61 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.99it/s, est. speed input: 9825.68 toks/s, output: 333.61 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2335.36it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.11it/s, est. speed input: 4187.42 toks/s, output: 352.12 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.04it/s, est. speed input: 4187.42 toks/s, output: 352.12 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1917.83it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.42it/s, est. speed input: 6028.72 toks/s, output: 336.92 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.35it/s, est. speed input: 6028.72 toks/s, output: 336.92 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1899.59it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.70it/s, est. speed input: 6187.07 toks/s, output: 339.45 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.64it/s, est. speed input: 6187.07 toks/s, output: 339.45 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2101.35it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.62it/s, est. speed input: 5871.63 toks/s, output: 338.67 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.55it/s, est. speed input: 5871.63 toks/s, output: 338.67 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2133.42it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.23it/s, est. speed input: 5959.99 toks/s, output: 335.16 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.15it/s, est. speed input: 5959.99 toks/s, output: 335.16 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2038.05it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 66.07it/s, est. speed input: 8663.18 toks/s, output: 330.53 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 65.87it/s, est. speed input: 8663.18 toks/s, output: 330.53 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2164.24it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.34it/s, est. speed input: 6047.71 toks/s, output: 338.55 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.22it/s, est. speed input: 6047.71 toks/s, output: 338.55 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1856.71it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.90it/s, est. speed input: 8005.59 toks/s, output: 335.45 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.79it/s, est. speed input: 8005.59 toks/s, output: 335.45 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2011.66it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.37it/s, est. speed input: 6582.64 toks/s, output: 338.71 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.26it/s, est. speed input: 6582.64 toks/s, output: 338.71 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1849.34it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 26.46it/s, est. speed input: 4474.25 toks/s, output: 344.10 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 26.42it/s, est. speed input: 4474.25 toks/s, output: 344.10 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1938.22it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.92it/s, est. speed input: 5691.00 toks/s, output: 341.37 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.85it/s, est. speed input: 5691.00 toks/s, output: 341.37 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1974.72it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.17it/s, est. speed input: 6186.46 toks/s, output: 343.60 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.10it/s, est. speed input: 6186.46 toks/s, output: 343.60 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2711.25it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.28it/s, est. speed input: 3222.67 toks/s, output: 353.61 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.20it/s, est. speed input: 3222.67 toks/s, output: 353.61 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1526.31it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 43.57it/s, est. speed input: 10638.58 toks/s, output: 305.12 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 43.48it/s, est. speed input: 10638.58 toks/s, output: 305.12 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2480.37it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.08it/s, est. speed input: 3245.94 toks/s, output: 351.87 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.01it/s, est. speed input: 3245.94 toks/s, output: 351.87 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2505.56it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 40.06it/s, est. speed input: 3327.38 toks/s, output: 360.70 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.98it/s, est. speed input: 3327.38 toks/s, output: 360.70 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1331.95it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.81it/s, est. speed input: 11014.28 toks/s, output: 331.44 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.74it/s, est. speed input: 11014.28 toks/s, output: 331.44 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1363.11it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.19it/s, est. speed input: 16192.03 toks/s, output: 316.11 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 62.97it/s, est. speed input: 16192.03 toks/s, output: 316.11 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1291.35it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.82it/s, est. speed input: 11199.65 toks/s, output: 331.49 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.76it/s, est. speed input: 11199.65 toks/s, output: 331.49 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1296.54it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.96it/s, est. speed input: 10975.58 toks/s, output: 341.72 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.90it/s, est. speed input: 10975.58 toks/s, output: 341.72 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1206.65it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.01it/s, est. speed input: 12540.43 toks/s, output: 324.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 35.94it/s, est. speed input: 12540.43 toks/s, output: 324.23 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1410.32it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.85it/s, est. speed input: 8886.47 toks/s, output: 331.78 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.79it/s, est. speed input: 8886.47 toks/s, output: 331.78 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1250.54it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.32it/s, est. speed input: 11520.22 toks/s, output: 326.99 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.26it/s, est. speed input: 11520.22 toks/s, output: 326.99 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1259.93it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 35.48it/s, est. speed input: 10651.03 toks/s, output: 319.45 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 35.42it/s, est. speed input: 10651.03 toks/s, output: 319.45 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1132.98it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.59it/s, est. speed input: 20656.13 toks/s, output: 308.16 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.39it/s, est. speed input: 20656.13 toks/s, output: 308.16 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1286.60it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.98it/s, est. speed input: 11271.03 toks/s, output: 350.90 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.90it/s, est. speed input: 11271.03 toks/s, output: 350.90 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1353.44it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.44it/s, est. speed input: 10826.57 toks/s, output: 337.08 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.38it/s, est. speed input: 10826.57 toks/s, output: 337.08 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1203.19it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.87it/s, est. speed input: 16139.27 toks/s, output: 342.22 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.74it/s, est. speed input: 16139.27 toks/s, output: 342.22 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2176.60it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 62.17it/s, est. speed input: 7592.51 toks/s, output: 311.03 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.97it/s, est. speed input: 7592.51 toks/s, output: 311.03 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1555.75it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.09it/s, est. speed input: 13767.14 toks/s, output: 315.62 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 62.88it/s, est. speed input: 13767.14 toks/s, output: 315.62 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1091.41it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.01it/s, est. speed input: 16760.27 toks/s, output: 322.22 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.91it/s, est. speed input: 16760.27 toks/s, output: 322.22 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1343.47it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.44it/s, est. speed input: 10827.06 toks/s, output: 337.10 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.38it/s, est. speed input: 10827.06 toks/s, output: 337.10 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1213.98it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.39it/s, est. speed input: 14990.36 toks/s, output: 317.86 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.28it/s, est. speed input: 14990.36 toks/s, output: 317.86 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1259.93it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.79it/s, est. speed input: 10970.99 toks/s, output: 331.25 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.72it/s, est. speed input: 10970.99 toks/s, output: 331.25 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1173.89it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.91it/s, est. speed input: 15913.65 toks/s, output: 328.50 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.80it/s, est. speed input: 15913.65 toks/s, output: 328.50 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1305.01it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.93it/s, est. speed input: 17913.52 toks/s, output: 309.81 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.75it/s, est. speed input: 17913.52 toks/s, output: 309.81 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1382.43it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 34.50it/s, est. speed input: 8939.25 toks/s, output: 310.55 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 34.43it/s, est. speed input: 8939.25 toks/s, output: 310.55 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1159.93it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 43.38it/s, est. speed input: 14717.47 toks/s, output: 303.80 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 43.28it/s, est. speed input: 14717.47 toks/s, output: 303.80 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1273.70it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.16it/s, est. speed input: 11323.46 toks/s, output: 352.54 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.08it/s, est. speed input: 11323.46 toks/s, output: 352.54 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1153.87it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.99it/s, est. speed input: 16180.40 toks/s, output: 343.10 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.87it/s, est. speed input: 16180.40 toks/s, output: 343.10 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2204.05it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.72it/s, est. speed input: 6113.10 toks/s, output: 334.20 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.61it/s, est. speed input: 6113.10 toks/s, output: 334.20 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1305.01it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.97it/s, est. speed input: 13938.23 toks/s, output: 321.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.87it/s, est. speed input: 13938.23 toks/s, output: 321.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1809.45it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.84it/s, est. speed input: 8203.72 toks/s, output: 328.04 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.73it/s, est. speed input: 8203.72 toks/s, output: 328.04 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1550.00it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.71it/s, est. speed input: 8851.76 toks/s, output: 330.48 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.64it/s, est. speed input: 8851.76 toks/s, output: 330.48 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1331.10it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.15it/s, est. speed input: 12978.45 toks/s, output: 323.19 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.04it/s, est. speed input: 12978.45 toks/s, output: 323.19 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1767.51it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.17it/s, est. speed input: 8261.06 toks/s, output: 330.33 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.05it/s, est. speed input: 8261.06 toks/s, output: 330.33 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1740.38it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.29it/s, est. speed input: 6865.45 toks/s, output: 335.71 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.21it/s, est. speed input: 6865.45 toks/s, output: 335.71 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1446.81it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.99it/s, est. speed input: 12010.20 toks/s, output: 343.04 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.87it/s, est. speed input: 12010.20 toks/s, output: 343.04 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1475.83it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 18.35it/s, est. speed input: 4405.49 toks/s, output: 348.72 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 18.33it/s, est. speed input: 4405.49 toks/s, output: 348.72 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1822.03it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 49.08it/s, est. speed input: 8105.17 toks/s, output: 343.74 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.96it/s, est. speed input: 8105.17 toks/s, output: 343.74 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1874.13it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.62it/s, est. speed input: 7863.43 toks/s, output: 333.49 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.52it/s, est. speed input: 7863.43 toks/s, output: 333.49 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1855.07it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.63it/s, est. speed input: 8008.13 toks/s, output: 333.57 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.52it/s, est. speed input: 8008.13 toks/s, output: 333.57 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1925.76it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 49.13it/s, est. speed input: 8113.25 toks/s, output: 344.07 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 49.01it/s, est. speed input: 8113.25 toks/s, output: 344.07 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1787.85it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 44.77it/s, est. speed input: 7527.19 toks/s, output: 313.54 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 44.67it/s, est. speed input: 7527.19 toks/s, output: 313.54 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1347.78it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 17.67it/s, est. speed input: 4771.84 toks/s, output: 335.75 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 17.65it/s, est. speed input: 4771.84 toks/s, output: 335.75 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1796.28it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 49.17it/s, est. speed input: 8267.06 toks/s, output: 344.34 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 49.04it/s, est. speed input: 8267.06 toks/s, output: 344.34 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1589.96it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.44it/s, est. speed input: 9068.30 toks/s, output: 332.23 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 47.32it/s, est. speed input: 9068.30 toks/s, output: 332.23 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1820.44it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 49.19it/s, est. speed input: 8270.85 toks/s, output: 344.49 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 49.06it/s, est. speed input: 8270.85 toks/s, output: 344.49 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1870.79it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.91it/s, est. speed input: 8076.13 toks/s, output: 342.52 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.80it/s, est. speed input: 8076.13 toks/s, output: 342.52 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1883.39it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.83it/s, est. speed input: 8208.61 toks/s, output: 341.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 48.71it/s, est. speed input: 8208.61 toks/s, output: 341.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1064.54it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.57it/s, est. speed input: 20585.99 toks/s, output: 308.04 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 61.38it/s, est. speed input: 20585.99 toks/s, output: 308.04 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1954.48it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.55it/s, est. speed input: 13595.96 toks/s, output: 301.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.02it/s, est. speed input: 13595.96 toks/s, output: 301.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1769.00it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.85it/s, est. speed input: 9095.53 toks/s, output: 328.08 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 46.73it/s, est. speed input: 9095.53 toks/s, output: 328.08 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1592.37it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.39it/s, est. speed input: 7791.84 toks/s, output: 327.62 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.33it/s, est. speed input: 7791.84 toks/s, output: 327.62 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1749.81it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 41.43it/s, est. speed input: 7380.18 toks/s, output: 331.59 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 41.34it/s, est. speed input: 7380.18 toks/s, output: 331.59 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1580.97it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 62.70it/s, est. speed input: 14497.53 toks/s, output: 313.66 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 62.49it/s, est. speed input: 14497.53 toks/s, output: 313.66 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1942.71it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 100.24it/s, est. speed input: 15459.73 toks/s, output: 300.96 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 99.76it/s, est. speed input: 15459.73 toks/s, output: 300.96 toks/s] 
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1931.08it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.27it/s, est. speed input: 6326.84 toks/s, output: 353.58 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 39.19it/s, est. speed input: 6326.84 toks/s, output: 353.58 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2167.60it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 64.95it/s, est. speed input: 8646.71 toks/s, output: 324.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 64.73it/s, est. speed input: 8646.71 toks/s, output: 324.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1949.03it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.90it/s, est. speed input: 6305.35 toks/s, output: 350.21 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 38.83it/s, est. speed input: 6305.35 toks/s, output: 350.21 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2129.09it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 64.18it/s, est. speed input: 8416.36 toks/s, output: 321.09 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 63.96it/s, est. speed input: 8416.36 toks/s, output: 321.09 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1970.08it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.66it/s, est. speed input: 5878.28 toks/s, output: 339.05 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.59it/s, est. speed input: 5878.28 toks/s, output: 339.05 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2030.16it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.79it/s, est. speed input: 5936.44 toks/s, output: 340.22 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.72it/s, est. speed input: 5936.44 toks/s, output: 340.22 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2047.00it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.57it/s, est. speed input: 5827.04 toks/s, output: 338.26 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.51it/s, est. speed input: 5827.04 toks/s, output: 338.26 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1903.91it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.73it/s, est. speed input: 6041.22 toks/s, output: 339.72 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.65it/s, est. speed input: 6041.22 toks/s, output: 339.72 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1931.97it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.62it/s, est. speed input: 6173.19 toks/s, output: 338.69 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 37.55it/s, est. speed input: 6173.19 toks/s, output: 338.69 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1379.25it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.79it/s, est. speed input: 9607.47 toks/s, output: 331.21 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.72it/s, est. speed input: 9607.47 toks/s, output: 331.21 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 2060.07it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 25.33it/s, est. speed input: 3648.21 toks/s, output: 329.30 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 25.30it/s, est. speed input: 3648.21 toks/s, output: 329.30 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1107.55it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 44.52it/s, est. speed input: 15237.27 toks/s, output: 311.78 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 44.42it/s, est. speed input: 15237.27 toks/s, output: 311.78 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1518.03it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.81it/s, est. speed input: 8949.05 toks/s, output: 331.37 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.74it/s, est. speed input: 8949.05 toks/s, output: 331.37 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1182.49it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.67it/s, est. speed input: 14946.19 toks/s, output: 319.84 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 45.57it/s, est. speed input: 14946.19 toks/s, output: 319.84 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1535.25it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.80it/s, est. speed input: 8909.56 toks/s, output: 331.26 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 36.73it/s, est. speed input: 8909.56 toks/s, output: 331.26 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 1017.79it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 35.82it/s, est. speed input: 13474.18 toks/s, output: 322.44 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00, 35.75it/s, est. speed input: 13474.18 toks/s, output: 322.44 toks/s]
+
+======================================================================
+PER-ARTICLE RESULTS
+======================================================================
+
+[0] Austria - Kazakhstan BIT (2010)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[1] Burkina Faso - Canada BIT (2015)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[2] Bangladesh - Turkey BIT (2012)
+    Scope:  pred=['environmental', 'health'] gold=['environmental', 'health'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[3] BLEU - United Arab Emirates BIT (2004)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[4] BLEU - Ethiopia BIT (2006)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[5] Austria - Kosovo BIT (2010)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[6] Austria - Kosovo BIT (2010)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[7] BLEU - Guatemala BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[8] BLEU - Togo BIT (2009)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[9] Bahrain - BLEU BIT (2006)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[10] United Republic of Tanzania - Turkey BIT (2011)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[11] BLEU - Serbia BIT (2004)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[12] Japan - Lao People's Democratic Republic BIT (2008)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[13] BLEU - Togo BIT (2009)
+    Scope:  pred=['labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[14] Japan - Saudi Arabia BIT (2013)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[15] Cambodia - Japan BIT (2007)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[16] Argentina - United Arab Emirates BIT (2018)
+    Scope:  pred=['environmental', 'health'] gold=['environmental', 'health'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[17] Armenia - Japan BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[18] Austria - Tajikistan BIT (2010)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[19] BLEU - Botswana BIT (2006)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[20] BLEU - Colombia BIT (2009)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[21] BLEU - Congo, Democratic Republic of the BIT (2005)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[22] BLEU - Mauritius BIT (2005)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[23] BLEU - Montenegro BIT (2010)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[24] BLEU - Mozambique BIT (2006)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[25] BLEU - Nicaragua BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[26] BLEU - Oman BIT (2008)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[27] BLEU - Peru BIT (2005)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[28] Brazil - Ecuador BIT (2019)
+    Scope:  pred=['environmental', 'health', 'labour'] gold=['environmental', 'health', 'labour'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[29] Canada - Côte d'Ivoire BIT (2014)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[30] China - EU Comprehensive Agreement on Investment (2021)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[31] Colombia - France BIT (2014)
+    Scope:  pred=['environmental', 'health', 'labour'] gold=['environmental', 'health', 'labour'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[32] Georgia - Japan BIT (2021)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[33] Iran, Islamic Republic of - Slovakia BIT (2016)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[34] Israel - Japan BIT (2017)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[35] Japan - Papua New Guinea BIT (2011)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[36] Japan - United Arab Emirates BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[37] Japan - Uruguay BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[38] Japan - Uzbekistan BIT (2008)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[39] Japan - Viet Nam BIT (2003)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[40] Mexico - Trinidad and Tobago BIT (2006)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[41] Nigeria - Singapore BIT (2016)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[42] Serbia - Turkey BIT (2018)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[43] Angola - Mozambique BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[44] Angola - United Arab Emirates BIT (2017)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[45] Argentina - Japan BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[46] Austria - Kyrgyzstan BIT (2016)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[47] Austria - Kyrgyzstan BIT (2016)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[48] Austria - Nigeria BIT (2013)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[49] Austria - Tajikistan BIT (2010)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=aspirational ✓
+
+[50] BLEU - Botswana BIT (2006)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[51] BLEU - Colombia BIT (2009)
+    Scope:  pred=['labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=aspirational ✗
+
+[52] BLEU - Congo, Democratic Republic of the BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[53] BLEU - Ethiopia BIT (2006)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[54] BLEU - Guatemala BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[55] BLEU - Kosovo BIT (2010)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[56] BLEU - Libya BIT (2004)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[57] BLEU - Madagascar BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[58] BLEU - Madagascar BIT (2005)
+    Scope:  pred=['labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[59] BLEU - Mauritius BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[60] BLEU - Montenegro BIT (2010)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[61] BLEU - Nicaragua BIT (2005)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[62] BLEU - Oman BIT (2008)
+    Scope:  pred=['labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[63] BLEU - Panama BIT (2009)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[64] BLEU - Peru BIT (2005)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[65] BLEU - Qatar BIT (2007)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[66] BLEU - Qatar BIT (2007)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[67] BLEU - Rwanda BIT (2007)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[68] BLEU - Rwanda BIT (2007)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[69] BLEU - Serbia BIT (2004)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[70] BLEU - Sudan BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[71] BLEU - Sudan BIT (2005)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[72] BLEU - Tajikistan BIT (2009)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[73] BLEU - Tajikistan BIT (2009)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[74] BLEU - United Arab Emirates BIT (2004)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[75] Bahrain - BLEU BIT (2006)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[76] Bahrain - Bangladesh BIT (2015)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[77] Barbados - BLEU BIT (2009)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[78] Barbados - BLEU BIT (2009)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[79] Benin - Canada BIT (2013)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[80] Brazil - Chile CFIA (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[81] Brazil - United Arab Emirates BIT (2019)
+    Scope:  pred=['environmental', 'health', 'labour'] gold=['environmental', 'health', 'labour'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[82] Cameroon - Canada BIT (2014)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[83] Canada - Guinea BIT (2015)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[84] Canada - Hong Kong, China SAR BIT (2016)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[85] Canada - Jordan BIT (2009)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[86] Canada - Kosovo BIT (2018)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[87] Canada - Kuwait BIT (2011)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[88] Canada - Mali BIT (2014)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'safety'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[89] Canada - Mongolia BIT (2016)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[90] Canada - Nigeria BIT (2014)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[91] Canada - Peru BIT (2006)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[92] Canada - Senegal BIT (2014)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[93] Canada - United Republic of Tanzania BIT (2013)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[94] China - EU Comprehensive Agreement on Investment (2021)
+    Scope:  pred=['labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[95] China - Hong Kong CEPA Investment Agreement (2017)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[96] China - United Republic of Tanzania BIT (2013)
+    Scope:  pred=['environmental', 'health', 'safety'] gold=['environmental', 'health', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[97] Colombia - Japan BIT (2011)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[98] Colombia - Spain BIT (2021)
+    Scope:  pred=['environmental', 'labour'] gold=['environmental', 'labour'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[99] Colombia - United Arab Emirates BIT (2017)
+    Scope:  pred=['environmental', 'labour'] gold=['environmental', 'labour'] ✓
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[100] Guatemala - Trinidad and Tobago BIT (2013)
+    Scope:  pred=['environmental'] gold=['environmental'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[101] Iraq - Japan BIT (2012)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[102] Iraq - Saudi Arabia BIT (2019)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[103] Japan - Jordan BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[104] Japan - Korea, Republic of BIT (2002)
+    Scope:  pred=['environmental', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=hortatory gold=hortatory ✓
+
+[105] Japan - Kuwait BIT (2012)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[106] Japan - Mozambique BIT (2013)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[107] Japan - Oman BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=hortatory ✗
+
+[108] Japan - Peru BIT (2008)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[109] Japan - Ukraine BIT (2015)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[110] Lithuania - Turkey BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=aspirational gold=mandatory ✗
+
+[111] Mali - United Arab Emirates BIT (2018)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental', 'health', 'labour', 'safety'] ✓
+    Bind:   pred=mandatory gold=mandatory ✓
+
+[112] Morocco - Nigeria BIT (2016)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['health', 'labour', 'safety'] ✓
+    Bind:   pred=hortatory gold=mandatory ✗
+
+[113] Rwanda - United States of America BIT (2008)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[114] Rwanda - United States of America BIT (2008)
+    Scope:  pred=['health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[115] United States of America - Uruguay BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['environmental'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+[116] United States of America - Uruguay BIT (2005)
+    Scope:  pred=['environmental', 'health', 'labour', 'safety'] gold=['labour'] ✗
+    Bind:   pred=aspirational gold=hortatory ✗
+
+======================================================================
+RESULTS: LLM
+======================================================================
+Scope:      F1=76.95%  Exact=43.59%  P=62.53%  R=100.00%
+Bindingness: Acc=43.59%  F1=42.63%
+ERROR 01-31 23:26:15 [core_client.py:606] Engine core proc EngineCore_DP0 died unexpectedly, shutting down client.

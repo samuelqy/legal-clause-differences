@@ -1,0 +1,29 @@
+Generic pool (CAN, 300-6000 chars):
+  selection manifest tool/sel_0917/a_selected_pairs.json (with NLS pool)
+  Expropriation: 100 manifest pairs over 47 treaties (pool 47 treaties, 47 articles, 1,081 pairs)
+  Transfers: 100 manifest pairs over 45 treaties (pool 45 treaties, 45 articles, 990 pairs)
+  National Treatment: 100 manifest pairs over 31 treaties (pool 31 treaties, 48 articles, 1,111 pairs)
+  Most-Favoured-Nation Treatment: 100 manifest pairs over 35 treaties (pool 35 treaties, 52 articles, 1,309 pairs)
+  General Exception Clause: 100 manifest pairs over 41 treaties (pool 41 treaties, 46 articles, 1,030 pairs)
+  Non-lowering of Standards (NLS): 100 manifest pairs over 88 treaties (pool 98 treaties, 129 articles, 8,225 pairs)
+
+600 article pairs over 310 articles
+
+Keyword vocabulary per clause type: Expropriation=44, Transfers=30, National Treatment=23, Most-Favoured-Nation Treatment=25, General Exception Clause=0, Non-lowering of Standards (NLS)=0
+34 articles carry more than one clause-type label and are counted under each
+
+Embedding 888 unique sentences (nlpaueb/legal-bert-base-uncased):
+  embedding cache: 25854 sentences in /workspace/thesis-code/mnt/tool/embeddings/nlpaueb_legal_bert_base_uncased_L256.npz
+  888 cached, 0 to embed
+
+1686 sentences (888 unique), 162 enumeration markers stripped, 572 carry a keyword
+clause type                         pairs  ident   match  near    uniq  unmatch
+Expropriation                         100     77     335    11     252      269
+Transfers                             100     67     580     5     377      388
+National Treatment                    100     33     223     3     146       78
+Most-Favoured-Nation Treatment        100     33     258     8     190       58
+General Exception Clause              100     51     500    26     451      731
+Non-lowering of Standards (NLS)       100     16     296     2     282      231
+all                                   600    277    2192    55    1656     1755
+
+Saved to /workspace/thesis-code/mnt/tool/final_0917/preflight/a_sentence_pairs.json

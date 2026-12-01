@@ -1,0 +1,98 @@
+# Ch 7 site (2026-09-17): the comparison-tool site over the FINAL run
+# outputs (prompt v4, schema generation_v4, three models on the frozen A, B
+# and T selections). Nine datasets (three models x
+# A, B, T), all under tool/{a,b,t}_0917_final_<tag>/; output directory
+# tool/ui_0917. The page (src/tool/ui/index.html) reads grounding as quote
+# lists and has no shared-span control.
+# One config drives the build:
+#   src/tool/ui/build_ui.py  reads each dataset's pipeline files, writes one
+#                            data file per (dataset, clause type), or per
+#                            (dataset, treaty pair) for `mode: treaty_pairs`,
+#                            plus an index, and copies src/tool/ui/index.html.
+# Runner: src/tool/runs/0917_ui/run.sh. Relative paths resolve under THESIS_MNT.
+# Build only after the final run has produced the nine directories; a
+# dataset whose files are missing is skipped with a warning.
+#
+# Output layout (static site, no build step, opens from a double-click):
+#   <output_dir>/index.html
+#   <output_dir>/data/index.js            datasets, clause types or treaty pairs,
+#                                         article lists, NLS clauses, example index
+#   <output_dir>/data/<dataset>/<group>.js articles, sentence partitions, pairs,
+#                                         analyses (and evidence for NLS)
+
+output_dir: tool/ui_0917
+
+# Datasets in selector order: the baseline model first (A, B, T), then the
+# two other models. `sentence_pairs` and `pair_differences` are pipeline
+# outputs (schema generation_v4); `nls_package` and `keyword_recovery` are
+# optional.
+datasets:
+  - id: a
+    label: "A: Canadian pool + NLS, seeded sample (Qwen3-30B-A3B)"
+    sentence_pairs: tool/a_0917_final_30b/sentence_pairs.json
+    pair_differences: tool/a_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json
+    nls_package: tool/a_0917_final_30b/nls_package.json
+    keyword_recovery: tool/a_0917_final_30b/keyword_recovery.json
+    manifest: tool/a_0917_final_30b/manifest.json
+  - id: b
+    label: "B: corpus-wide ranked pairs, 500 (Qwen3-30B-A3B)"
+    sentence_pairs: tool/b_0917_final_30b/sentence_pairs.json
+    pair_differences: tool/b_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json
+    keyword_recovery: tool/b_0917_final_30b/keyword_recovery.json
+    manifest: tool/b_0917_final_30b/manifest.json
+  - id: t
+    label: "T: five treaty pairs, whole treaties (Qwen3-30B-A3B)"
+    mode: treaty_pairs
+    sentence_pairs: tool/t_0917_final_30b/sentence_pairs.json
+    pair_differences: tool/t_0917_final_30b/pair_differences_qwen3_30b_a3b_instruct_2507.json
+    keyword_recovery: tool/t_0917_final_30b/keyword_recovery.json
+    manifest: tool/t_0917_final_30b/manifest.json
+  - id: a_qwen36
+    label: "A (Qwen3.6-35B-A3B)"
+    sentence_pairs: tool/a_0917_final_qwen36/sentence_pairs.json
+    pair_differences: tool/a_0917_final_qwen36/pair_differences_qwen3_6_35b_a3b.json
+    nls_package: tool/a_0917_final_qwen36/nls_package.json
+    keyword_recovery: tool/a_0917_final_qwen36/keyword_recovery.json
+    manifest: tool/a_0917_final_qwen36/manifest.json
+  - id: b_qwen36
+    label: "B (Qwen3.6-35B-A3B)"
+    sentence_pairs: tool/b_0917_final_qwen36/sentence_pairs.json
+    pair_differences: tool/b_0917_final_qwen36/pair_differences_qwen3_6_35b_a3b.json
+    keyword_recovery: tool/b_0917_final_qwen36/keyword_recovery.json
+    manifest: tool/b_0917_final_qwen36/manifest.json
+  - id: t_qwen36
+    label: "T (Qwen3.6-35B-A3B)"
+    mode: treaty_pairs
+    sentence_pairs: tool/t_0917_final_qwen36/sentence_pairs.json
+    pair_differences: tool/t_0917_final_qwen36/pair_differences_qwen3_6_35b_a3b.json
+    keyword_recovery: tool/t_0917_final_qwen36/keyword_recovery.json
+    manifest: tool/t_0917_final_qwen36/manifest.json
+  - id: a_qwen38
+    label: "A (Qwen3.8-27B)"
+    sentence_pairs: tool/a_0917_final_qwen38/sentence_pairs.json
+    pair_differences: tool/a_0917_final_qwen38/pair_differences_qwen3_8_27b.json
+    nls_package: tool/a_0917_final_qwen38/nls_package.json
+    keyword_recovery: tool/a_0917_final_qwen38/keyword_recovery.json
+    manifest: tool/a_0917_final_qwen38/manifest.json
+  - id: b_qwen38
+    label: "B (Qwen3.8-27B)"
+    sentence_pairs: tool/b_0917_final_qwen38/sentence_pairs.json
+    pair_differences: tool/b_0917_final_qwen38/pair_differences_qwen3_8_27b.json
+    keyword_recovery: tool/b_0917_final_qwen38/keyword_recovery.json
+    manifest: tool/b_0917_final_qwen38/manifest.json
+  - id: t_qwen38
+    label: "T (Qwen3.8-27B)"
+    mode: treaty_pairs
+    sentence_pairs: tool/t_0917_final_qwen38/sentence_pairs.json
+    pair_differences: tool/t_0917_final_qwen38/pair_differences_qwen3_8_27b.json
+    keyword_recovery: tool/t_0917_final_qwen38/keyword_recovery.json
+    manifest: tool/t_0917_final_qwen38/manifest.json
+
+# Highlights are drawn only for spans whose mechanical checks pass (verbatim and
+# non-degenerate); failing spans stay in the data and are listed in the detail
+# panel with their outcome, never highlighted.
+highlight_requires_pass: true
+
+# Example index entries (same-gold-value NLS pairs ranked by unmatched and
+# non-identical sentence counts) exposed in the UI's example picker.
+example_index_top: 40

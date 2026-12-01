@@ -1,0 +1,624 @@
+{
+  "meta": {
+    "task": "ch6_zeroshot_evidence_extraction",
+    "config": "src/evidence/configs/0816_pilot.yaml",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "api_base": "http://localhost:8000/v1",
+    "temperature": 0,
+    "max_tokens": 1000,
+    "prompts": {
+      "scope": "scope_evidence.txt",
+      "bindingness": "bindingness_evidence.txt"
+    },
+    "n_clauses": 10,
+    "limit": 10
+  },
+  "results": [
+    {
+      "document_name": "BLEU - Libya BIT (2004)",
+      "article_num": "6",
+      "article_link": "https://edit.wti.org/document/show/2b3de63b-dfc0-4d7b-850e-83d3f66a77ec?textBlockId=248a1420-2148-4c77-962f-10b95a665273&page=1",
+      "scope": [
+        "labour"
+      ],
+      "bindingness": "aspirational",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "labour",
+              "spans": [
+                {
+                  "quote": "each Contracting Party shall strive to ensure that its laws provide for labor standards consistent with the internationally recognised labor rights set forth in paragraph 6 of Article 1",
+                  "article": "6",
+                  "char_start": 256,
+                  "char_end": 441
+                }
+              ],
+              "rationale": "This sentence explicitly mandates that each party ensure its laws uphold internationally recognised labour rights, directly supporting the labour scope."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "aspirational",
+              "spans": [
+                {
+                  "quote": "The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic labor laws.",
+                  "article": "6",
+                  "char_start": 504,
+                  "char_end": 619
+                },
+                {
+                  "quote": "The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve labor standards.",
+                  "article": "6",
+                  "char_start": 1344,
+                  "char_end": 1468
+                }
+              ],
+              "rationale": "The clause uses recognition statements that express moral or political awareness without imposing legal obligations, consistent with the aspirational class."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "Austria - Kazakhstan BIT (2010)",
+      "article_num": "5",
+      "article_link": "https://edit.wti.org/document/show/15851600-aeee-4bfd-aba0-a625e9c9548c?textBlockId=4207ff14-3f5e-4627-b0c6-ea9ec8b63a91&page=1",
+      "scope": [
+        "labour"
+      ],
+      "bindingness": "aspirational",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "labour",
+              "spans": [
+                {
+                  "quote": "national legislation in the field of labour",
+                  "article": "5",
+                  "char_start": 84,
+                  "char_end": 127
+                }
+              ],
+              "rationale": "This phrase directly identifies the domain of labour laws and standards that the clause aims to protect."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "aspirational",
+              "spans": [
+                {
+                  "quote": "The Parties do not encourage an investment by weakening the requirements of its national legislation in the field of labour.",
+                  "article": "5",
+                  "char_start": 4,
+                  "char_end": 128
+                }
+              ],
+              "rationale": "The clause states a general recognition that weakening labour standards is inappropriate, using the non-binding phrase 'do not encourage' without imposing a legal obligation to act, which aligns with the aspirational class."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "Burkina Faso - Canada BIT (2015)",
+      "article_num": "15",
+      "article_link": "https://edit.wti.org/document/show/6145ab88-db09-438c-b022-17e4b6f1a528?textBlockId=7f0673d6-9b02-45ff-a399-fe10f0325898&page=2",
+      "scope": [
+        "health",
+        "safety",
+        "environmental"
+      ],
+      "bindingness": "hortatory",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "health",
+              "spans": [
+                {
+                  "quote": "health, safety or environmental measures",
+                  "article": "15",
+                  "char_start": 92,
+                  "char_end": 132
+                }
+              ],
+              "rationale": "The phrase 'health, safety or environmental measures' explicitly includes health as a protected policy domain, directly supporting the label."
+            },
+            {
+              "label": "safety",
+              "spans": [
+                {
+                  "quote": "health, safety or environmental measures",
+                  "article": "15",
+                  "char_start": 92,
+                  "char_end": 132
+                }
+              ],
+              "rationale": "The phrase 'health, safety or environmental measures' explicitly includes safety as a protected policy domain, directly supporting the label."
+            },
+            {
+              "label": "environmental",
+              "spans": [
+                {
+                  "quote": "health, safety or environmental measures",
+                  "article": "15",
+                  "char_start": 92,
+                  "char_end": 132
+                }
+              ],
+              "rationale": "The phrase 'health, safety or environmental measures' explicitly includes environmental as a protected policy domain, directly supporting the label."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "hortatory",
+              "spans": [
+                {
+                  "quote": "should not waive or otherwise derogate from, or offer to waive or otherwise derogate from, those measures",
+                  "article": "15",
+                  "char_start": 155,
+                  "char_end": 260
+                },
+                {
+                  "quote": "shall consult with a view to avoiding the encouragement",
+                  "article": "15",
+                  "char_start": 526,
+                  "char_end": 581
+                }
+              ],
+              "rationale": "The use of 'should not' and 'shall consult with a view to' indicates a soft legal obligation, reflecting a best-effort commitment rather than a strict legal duty."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "Bangladesh - Turkey BIT (2012)",
+      "article_num": "4",
+      "article_link": "https://edit.wti.org/document/show/9e907ee4-8fe6-4215-9c7d-2fb7f037a222?textBlockId=a66cc328-5a4d-4d05-a8b1-53b27323c8df&page=1",
+      "scope": [
+        "health",
+        "environmental"
+      ],
+      "bindingness": "mandatory",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "health",
+              "spans": [
+                {
+                  "quote": "public health",
+                  "article": "4",
+                  "char_start": 80,
+                  "char_end": 93
+                }
+              ],
+              "rationale": "The phrase 'public health' directly supports the health label as it refers to measures protecting the well-being of the population."
+            },
+            {
+              "label": "environmental",
+              "spans": [
+                {
+                  "quote": "environmental policies",
+                  "article": "4",
+                  "char_start": 98,
+                  "char_end": 120
+                }
+              ],
+              "rationale": "The term 'environmental policies' explicitly refers to environmental protection, justifying the environmental label."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "mandatory",
+              "spans": [
+                {
+                  "quote": "shall not waive or otherwise derogate from its national public health and environmental policies",
+                  "article": "4",
+                  "char_start": 24,
+                  "char_end": 120
+                },
+                {
+                  "quote": "shall reserve the right to exercise all legal measures",
+                  "article": "4",
+                  "char_start": 370,
+                  "char_end": 424
+                }
+              ],
+              "rationale": "The use of 'shall not' and 'shall reserve' constitutes imperative modal verbs that impose binding legal obligations, prohibiting derogation and mandating the exercise of legal measures."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "BLEU - United Arab Emirates BIT (2004)",
+      "article_num": "5",
+      "article_link": "https://edit.wti.org/document/show/41a83a80-7838-494f-8b33-905da5fa0675?textBlockId=ab6f4555-fecb-436e-95d6-6ac21d1ca4fe&page=1",
+      "scope": [
+        "environmental"
+      ],
+      "bindingness": "mandatory",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "environmental",
+              "spans": [
+                {
+                  "quote": "domestic environmental legislation",
+                  "article": "5",
+                  "char_start": 464,
+                  "char_end": 498
+                }
+              ],
+              "rationale": "The phrase 'domestic environmental legislation' directly refers to laws and measures related to environmental protection, supporting the environmental scope."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "mandatory",
+              "spans": [
+                {
+                  "quote": "shall strive to ensure that its legislation provide for high levels of environmental protection",
+                  "article": "5",
+                  "char_start": 260,
+                  "char_end": 355
+                },
+                {
+                  "quote": "shall strive to continue to improve this legislation",
+                  "article": "5",
+                  "char_start": 360,
+                  "char_end": 412
+                },
+                {
+                  "quote": "No Contracting Party shall change or relax its domestic environmental legislation to encourage investment, or investment maintenance or the expansion of the investment that shall be made in its territory",
+                  "article": "5",
+                  "char_start": 417,
+                  "char_end": 620
+                }
+              ],
+              "rationale": "The clause contains mandatory language through the use of 'shall' in multiple imperative obligations, including 'shall strive to ensure' and the absolute prohibition 'shall not change or relax', which together impose binding legal duties."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "BLEU - Mozambique BIT (2006)",
+      "article_num": "7",
+      "article_link": "https://edit.wti.org/document/show/2b3e5301-e565-49a2-bb77-cbed9b1b384d?textBlockId=71970f1d-6274-4306-9d57-3742b4152e97&page=1",
+      "scope": [
+        "environmental"
+      ],
+      "bindingness": "aspirational",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "environmental",
+              "spans": [
+                {
+                  "quote": "domestic environmental protection and environmental development policies and priorities",
+                  "article": "7",
+                  "char_start": 83,
+                  "char_end": 170
+                },
+                {
+                  "quote": "environmental laws",
+                  "article": "7",
+                  "char_start": 211,
+                  "char_end": 229
+                },
+                {
+                  "quote": "relaxing domestic environmental laws",
+                  "article": "7",
+                  "char_start": 392,
+                  "char_end": 428
+                },
+                {
+                  "quote": "waive or otherwise derogate from, or offer to waive or otherwise derogate from, such laws",
+                  "article": "7",
+                  "char_start": 506,
+                  "char_end": 595
+                },
+                {
+                  "quote": "international environmental agreements",
+                  "article": "7",
+                  "char_start": 764,
+                  "char_end": 802
+                },
+                {
+                  "quote": "improve environmental protection standards",
+                  "article": "7",
+                  "char_start": 1045,
+                  "char_end": 1087
+                }
+              ],
+              "rationale": "The clause explicitly references environmental protection, environmental laws, and international environmental agreements, all of which fall under the environmental policy domain."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "aspirational",
+              "spans": [
+                {
+                  "quote": "Recognizing the right of each Contracting Party to establish its own levels of domestic environmental protection and environmental development policies and priorities, and to adopt or modify accordingly its environmental laws",
+                  "article": "7",
+                  "char_start": 4,
+                  "char_end": 229
+                },
+                {
+                  "quote": "The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic environmental laws.",
+                  "article": "7",
+                  "char_start": 306,
+                  "char_end": 429
+                }
+              ],
+              "rationale": "The clause uses recognition language that acknowledges a normative principle without imposing a legal obligation, consistent with the aspirational class."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "BLEU - Kosovo BIT (2010)",
+      "article_num": "6",
+      "article_link": "https://edit.wti.org/document/show/9b7dbb3d-e821-46dc-90ff-08141b9c98ea?textBlockId=0ce78cba-222e-4405-9ba2-fb40875f964a&page=1",
+      "scope": [
+        "labour"
+      ],
+      "bindingness": "aspirational",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "labour",
+              "spans": [
+                {
+                  "quote": "domestic Iabour standards",
+                  "article": "6",
+                  "char_start": 72,
+                  "char_end": 97
+                }
+              ],
+              "rationale": "The phrase 'domestic Iabour standards' directly refers to national labour regulations, which is a core element of the labour policy domain protected by the clause."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "aspirational",
+              "spans": [
+                {
+                  "quote": "recognise that it is inappropriate",
+                  "article": "6",
+                  "char_start": 430,
+                  "char_end": 464
+                },
+                {
+                  "quote": "shall strive to ensure",
+                  "article": "6",
+                  "char_start": 181,
+                  "char_end": 203
+                }
+              ],
+              "rationale": "The clause uses 'recognise that it is inappropriate' to express a moral acknowledgment without legal force, and 'shall strive to ensure' as a hortatory obligation, together indicating an aspirational rather than binding commitment."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "BLEU - Ethiopia BIT (2006)",
+      "article_num": "6",
+      "article_link": "https://edit.wti.org/document/show/ac8e2af9-1c2b-4071-b49b-1a47963464df?textBlockId=7352ae5a-80e9-4f3d-9e7e-bcab99984296&page=1",
+      "scope": [
+        "labour"
+      ],
+      "bindingness": "aspirational",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "labour",
+              "spans": [
+                {
+                  "quote": "each Contracting Party shall strive to ensure that its legislation provide for labour standards consistent with the internationally recognised labour rights set forth in paragraph 6 of Article 1",
+                  "article": "6",
+                  "char_start": 158,
+                  "char_end": 352
+                }
+              ],
+              "rationale": "This sentence explicitly mandates that each party ensure its legislation supports internationally recognised labour rights, directly supporting the labour scope."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "aspirational",
+              "spans": [
+                {
+                  "quote": "The Contracting Parties recognise that it is inappropriate to encourage investment by relaxing domestic labour legislation.",
+                  "article": "6",
+                  "char_start": 415,
+                  "char_end": 538
+                },
+                {
+                  "quote": "The Contracting Parties recognise that co-operation between them provides enhanced opportunities to improve labour standards.",
+                  "article": "6",
+                  "char_start": 1282,
+                  "char_end": 1407
+                }
+              ],
+              "rationale": "The clause uses recognition statements that express moral or political awareness without imposing legal obligations, consistent with the aspirational class."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "Japan - Morocco BIT (2020)",
+      "article_num": "19",
+      "article_link": "https://edit.wti.org/document/show/e092ac48-58c1-4564-993e-45ecd5909883?textBlockId=54f13fc4-231f-40e9-a24b-c9dec7372c77&page=2",
+      "scope": [
+        "health",
+        "safety",
+        "environmental",
+        "labour"
+      ],
+      "bindingness": "hortatory",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "health",
+              "spans": [
+                {
+                  "quote": "health, safety or environmental measures",
+                  "article": "19",
+                  "char_start": 126,
+                  "char_end": 166
+                }
+              ],
+              "rationale": "The phrase 'health, safety or environmental measures' explicitly includes health as a protected policy domain."
+            },
+            {
+              "label": "safety",
+              "spans": [
+                {
+                  "quote": "health, safety or environmental measures",
+                  "article": "19",
+                  "char_start": 126,
+                  "char_end": 166
+                }
+              ],
+              "rationale": "The phrase 'health, safety or environmental measures' explicitly includes safety as a protected policy domain."
+            },
+            {
+              "label": "environmental",
+              "spans": [
+                {
+                  "quote": "health, safety or environmental measures",
+                  "article": "19",
+                  "char_start": 126,
+                  "char_end": 166
+                }
+              ],
+              "rationale": "The phrase 'health, safety or environmental measures' explicitly includes environmental measures as a protected policy domain."
+            },
+            {
+              "label": "labour",
+              "spans": [
+                {
+                  "quote": "labour standards",
+                  "article": "19",
+                  "char_start": 187,
+                  "char_end": 203
+                }
+              ],
+              "rationale": "The term 'labour standards' directly refers to labour as a protected policy domain."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "hortatory",
+              "spans": [
+                {
+                  "quote": "should not waive or otherwise derogate from such measures or standards as an encouragement for the establishment, acquisition or expansion in its Territory of investments by investors of the other Contracting Party.",
+                  "article": "19",
+                  "char_start": 244,
+                  "char_end": 459
+                }
+              ],
+              "rationale": "The use of 'should not' indicates a non-binding expectation rather than a legal obligation, aligning with the hortatory class."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "document_name": "Austria - Kosovo BIT (2010)",
+      "article_num": "5",
+      "article_link": "https://edit.wti.org/document/show/56d32f3b-139e-4e0d-85d9-89aaf67e9402?textBlockId=79caed7d-1d15-4b1e-b10a-33af38285b10&page=1",
+      "scope": [
+        "labour"
+      ],
+      "bindingness": "aspirational",
+      "evidence": {
+        "scope": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "labour",
+              "spans": [
+                {
+                  "quote": "labour laws",
+                  "article": "5",
+                  "char_start": 112,
+                  "char_end": 123
+                }
+              ],
+              "rationale": "The term 'labour laws' is explicitly defined in the clause, directly supporting the labour scope."
+            }
+          ]
+        },
+        "bindingness": {
+          "parse_error": false,
+          "items": [
+            {
+              "label": "aspirational",
+              "spans": [
+                {
+                  "quote": "recognise that it is inappropriate",
+                  "article": "5",
+                  "char_start": 28,
+                  "char_end": 62
+                }
+              ],
+              "rationale": "The phrase 'recognise that it is inappropriate' expresses a mere acknowledgment of normative disapproval without imposing any legal obligation or enforceable standard."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

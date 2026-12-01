@@ -1,0 +1,8 @@
+clause type,contrast groups,valid,allowed absence,invalid,quotes,verbatim,verbatim %,non-degenerate,non-degenerate %,all checks,all checks %
+Expropriation,648,515,101,32,1187,1159,97.6,1181,99.5,1153,97.1
+Transfers,1085,771,239,75,1916,1864,97.3,1878,98.0,1829,95.5
+National Treatment,293,230,26,37,557,542,97.3,526,94.4,512,91.9
+Most-Favoured-Nation Treatment,385,260,66,59,694,670,96.5,638,91.9,614,88.5
+General Exception Clause,1104,823,166,115,2034,1975,97.1,1931,94.9,1880,92.4
+Non-lowering of Standards (NLS),695,577,65,53,1318,1289,97.8,1281,97.2,1253,95.1
+all,4210,3176,663,371,7706,7499,97.3,7435,96.5,7241,94.0

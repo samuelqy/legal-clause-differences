@@ -1,0 +1,22 @@
+# Ch 6 embedding-similarity evidence localization — run configuration (2026-08-16).
+# Read by src/evidence/embed_evidence.py via --config. Method 3 of Chapter 6.
+# Unlike method 1 there is no server: the model is
+# loaded in-process by sentence-transformers.
+
+model: Qwen/Qwen3-Embedding-8B   # 4096-dim; 0.6B (1024-dim) and 4B (2560-dim) are the
+                                 # size-comparison points, mirroring Ch 5's Table 4.
+
+# Mechanical chunking. Windows are in words; punctuation
+# splits are always included on top of these.
+chunking:
+  window_min: 3
+  window_max: 10
+
+max_seq_length: 128   # chunks are <= window_max words, definitions one sentence
+batch_size: 256
+top_k: 10             # ranked candidates kept per (clause, label); the top-1 vs
+                      # threshold variants are both cut from this offline
+
+# Relative to THESIS_MNT/evidence/.
+output: evidence_embed_qwen3_8b.json
+embeddings_output: evidence_embed_qwen3_8b_vectors.npz

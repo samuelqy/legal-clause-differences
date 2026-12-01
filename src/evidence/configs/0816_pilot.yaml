@@ -1,0 +1,28 @@
+# Ch 6 zero-shot evidence extraction — run configuration (2026-08-16).
+# Single source of truth for both the vLLM server (read by
+# src/evidence/scripts/run_evidence_zeroshot.sh) and the extraction client
+# (read by src/evidence/extract_evidence.py via --config).
+# For a new run day or a pilot, copy this file to a new dated name and pass
+# it as the first argument to the bash script.
+
+model: Qwen/Qwen3-30B-A3B-Instruct-2507
+port: 8000            # api_base is derived: http://localhost:<port>/v1
+temperature: 0
+max_tokens: 1000
+
+# Prompt template per dimension, relative to src/evidence/prompts/.
+prompts:
+  scope: scope_evidence.txt
+  bindingness: bindingness_evidence.txt
+
+server:
+  cuda_visible_devices: "0"
+  max_model_len: 65536
+  tensor_parallel_size: 1
+  gpu_memory_utilization: 0.9
+
+# Relative paths resolve under THESIS_MNT (default: <repo>/mnt).
+output: evidence/evidence_zeroshot_pilot.json
+# Set to a small integer (e.g. 10) for a pilot run over the first N clauses;
+# null runs all 132.
+limit: 10

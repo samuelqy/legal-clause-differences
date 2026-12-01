@@ -1,0 +1,3703 @@
+{
+ "meta": {
+  "task": "ch7_dataset_a_selection",
+  "dataset": "A",
+  "written": "2026-09-17T19:06:45.173281+00:00",
+  "config": "src/tool/runs/0917_final/0917_a_30b.yaml",
+  "seed": 20260917,
+  "article_pairs_per_type": 100,
+  "nls_article_pairs": 100,
+  "method": "eligible pairs of each type sorted by (clause type, article id A, article id B); random.Random(seed).sample(n) without replacement, one RNG walked through the types in config order (generic types, then NLS); a type with fewer than n eligible pairs keeps them all",
+  "population": {
+   "country_code": "CAN",
+   "min_chars": 300,
+   "max_chars": 6000,
+   "clause_types": [
+    "Expropriation",
+    "Transfers",
+    "National Treatment",
+    "Most-Favoured-Nation Treatment",
+    "General Exception Clause"
+   ],
+   "nls_enabled": true
+  },
+  "implementation": "src/tool/pipeline/select_pairs.py",
+  "implementation_sha256": "d97ae00374a5c845eefd5610baba01fb7fe1d3f518d06e536603cd94b1b61f8d",
+  "n_pairs": 600
+ },
+ "stats": {
+  "Expropriation": {
+   "eligible_pairs": 1081,
+   "requested_pairs": 100,
+   "selected_pairs": 100,
+   "shortfall": 0,
+   "eligible_treaties": 47,
+   "eligible_articles": 47,
+   "treaties_with_multiple_articles": 0
+  },
+  "Transfers": {
+   "eligible_pairs": 990,
+   "requested_pairs": 100,
+   "selected_pairs": 100,
+   "shortfall": 0,
+   "eligible_treaties": 45,
+   "eligible_articles": 45,
+   "treaties_with_multiple_articles": 0
+  },
+  "National Treatment": {
+   "eligible_pairs": 1111,
+   "requested_pairs": 100,
+   "selected_pairs": 100,
+   "shortfall": 0,
+   "eligible_treaties": 31,
+   "eligible_articles": 48,
+   "treaties_with_multiple_articles": 17
+  },
+  "Most-Favoured-Nation Treatment": {
+   "eligible_pairs": 1309,
+   "requested_pairs": 100,
+   "selected_pairs": 100,
+   "shortfall": 0,
+   "eligible_treaties": 35,
+   "eligible_articles": 52,
+   "treaties_with_multiple_articles": 17
+  },
+  "General Exception Clause": {
+   "eligible_pairs": 1030,
+   "requested_pairs": 100,
+   "selected_pairs": 100,
+   "shortfall": 0,
+   "eligible_treaties": 41,
+   "eligible_articles": 46,
+   "treaties_with_multiple_articles": 5
+  },
+  "Non-lowering of Standards (NLS)": {
+   "eligible_pairs": 8225,
+   "requested_pairs": 100,
+   "selected_pairs": 100,
+   "shortfall": 0,
+   "eligible_treaties": 98,
+   "eligible_articles": 129,
+   "treaties_with_multiple_articles": 31,
+   "unresolved_clauses": [
+    {
+     "clause_index": 37,
+     "document_name": "China - EU Comprehensive Agreement on Investment (2021)",
+     "article_num": "2"
+    },
+    {
+     "clause_index": 106,
+     "document_name": "China - EU Comprehensive Agreement on Investment (2021)",
+     "article_num": "2"
+    },
+    {
+     "clause_index": 107,
+     "document_name": "China - Hong Kong CEPA Investment Agreement (2017)",
+     "article_num": "25"
+    }
+   ]
+  }
+ },
+ "pairs": [
+  {
+   "pair_id": "expropriation_00000",
+   "clause_type": "Expropriation",
+   "a": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VIII",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VII"
+  },
+  {
+   "pair_id": "expropriation_00001",
+   "clause_type": "Expropriation",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:10",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VII"
+  },
+  {
+   "pair_id": "expropriation_00002",
+   "clause_type": "Expropriation",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:10",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VIII"
+  },
+  {
+   "pair_id": "expropriation_00003",
+   "clause_type": "Expropriation",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:10",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:10 "
+  },
+  {
+   "pair_id": "expropriation_00004",
+   "clause_type": "Expropriation",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:10",
+   "b": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VI"
+  },
+  {
+   "pair_id": "expropriation_00005",
+   "clause_type": "Expropriation",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:10",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:10"
+  },
+  {
+   "pair_id": "expropriation_00006",
+   "clause_type": "Expropriation",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:10",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:10"
+  },
+  {
+   "pair_id": "expropriation_00007",
+   "clause_type": "Expropriation",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:10",
+   "b": "d2554820-6f2a-439a-982f-87ef12f12348:10"
+  },
+  {
+   "pair_id": "expropriation_00008",
+   "clause_type": "Expropriation",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VIII",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VII"
+  },
+  {
+   "pair_id": "expropriation_00009",
+   "clause_type": "Expropriation",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VIII",
+   "b": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VI"
+  },
+  {
+   "pair_id": "expropriation_00010",
+   "clause_type": "Expropriation",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VIII",
+   "b": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:VIII"
+  },
+  {
+   "pair_id": "expropriation_00011",
+   "clause_type": "Expropriation",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VIII",
+   "b": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:10"
+  },
+  {
+   "pair_id": "expropriation_00012",
+   "clause_type": "Expropriation",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:VIII",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VIII"
+  },
+  {
+   "pair_id": "expropriation_00013",
+   "clause_type": "Expropriation",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:VIII",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:10"
+  },
+  {
+   "pair_id": "expropriation_00014",
+   "clause_type": "Expropriation",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:VIII",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:VIII"
+  },
+  {
+   "pair_id": "expropriation_00015",
+   "clause_type": "Expropriation",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:VIII",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:10"
+  },
+  {
+   "pair_id": "expropriation_00016",
+   "clause_type": "Expropriation",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:13",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VIII"
+  },
+  {
+   "pair_id": "expropriation_00017",
+   "clause_type": "Expropriation",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:13",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:VIII"
+  },
+  {
+   "pair_id": "expropriation_00018",
+   "clause_type": "Expropriation",
+   "a": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:VIII",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:VIII"
+  },
+  {
+   "pair_id": "expropriation_00019",
+   "clause_type": "Expropriation",
+   "a": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:VIII",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:10"
+  },
+  {
+   "pair_id": "expropriation_00020",
+   "clause_type": "Expropriation",
+   "a": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:VIII",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:VIII"
+  },
+  {
+   "pair_id": "expropriation_00021",
+   "clause_type": "Expropriation",
+   "a": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:VIII",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00022",
+   "clause_type": "Expropriation",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VIII",
+   "b": "232dc724-8cdf-453e-8835-35407df8cd6b:VIII"
+  },
+  {
+   "pair_id": "expropriation_00023",
+   "clause_type": "Expropriation",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VIII",
+   "b": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:VIII"
+  },
+  {
+   "pair_id": "expropriation_00024",
+   "clause_type": "Expropriation",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VIII",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00025",
+   "clause_type": "Expropriation",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VIII",
+   "b": "df095419-503c-4721-81aa-a244792816c5:9"
+  },
+  {
+   "pair_id": "expropriation_00026",
+   "clause_type": "Expropriation",
+   "a": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VIII",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00027",
+   "clause_type": "Expropriation",
+   "a": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VIII",
+   "b": "df095419-503c-4721-81aa-a244792816c5:9"
+  },
+  {
+   "pair_id": "expropriation_00028",
+   "clause_type": "Expropriation",
+   "a": "4b772564-649b-4c55-b681-bdd642a675be:10",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00029",
+   "clause_type": "Expropriation",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VIII",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VI"
+  },
+  {
+   "pair_id": "expropriation_00030",
+   "clause_type": "Expropriation",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VIII",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00031",
+   "clause_type": "Expropriation",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VIII",
+   "b": "df095419-503c-4721-81aa-a244792816c5:9"
+  },
+  {
+   "pair_id": "expropriation_00032",
+   "clause_type": "Expropriation",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VIII",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VII"
+  },
+  {
+   "pair_id": "expropriation_00033",
+   "clause_type": "Expropriation",
+   "a": "57da6a56-5d41-4909-ae5d-117c6f8afe0b:11",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VIII"
+  },
+  {
+   "pair_id": "expropriation_00034",
+   "clause_type": "Expropriation",
+   "a": "57da6a56-5d41-4909-ae5d-117c6f8afe0b:11",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VIII"
+  },
+  {
+   "pair_id": "expropriation_00035",
+   "clause_type": "Expropriation",
+   "a": "57da6a56-5d41-4909-ae5d-117c6f8afe0b:11",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00036",
+   "clause_type": "Expropriation",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:10",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:10"
+  },
+  {
+   "pair_id": "expropriation_00037",
+   "clause_type": "Expropriation",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:10",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:VI"
+  },
+  {
+   "pair_id": "expropriation_00038",
+   "clause_type": "Expropriation",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:10",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VIII"
+  },
+  {
+   "pair_id": "expropriation_00039",
+   "clause_type": "Expropriation",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:10",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:10"
+  },
+  {
+   "pair_id": "expropriation_00040",
+   "clause_type": "Expropriation",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:10",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:VIII"
+  },
+  {
+   "pair_id": "expropriation_00041",
+   "clause_type": "Expropriation",
+   "a": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:VI",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:VII"
+  },
+  {
+   "pair_id": "expropriation_00042",
+   "clause_type": "Expropriation",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VI",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:10 "
+  },
+  {
+   "pair_id": "expropriation_00043",
+   "clause_type": "Expropriation",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VI",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:VII"
+  },
+  {
+   "pair_id": "expropriation_00044",
+   "clause_type": "Expropriation",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VI",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VII"
+  },
+  {
+   "pair_id": "expropriation_00045",
+   "clause_type": "Expropriation",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VI",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:10"
+  },
+  {
+   "pair_id": "expropriation_00046",
+   "clause_type": "Expropriation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VI",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VI"
+  },
+  {
+   "pair_id": "expropriation_00047",
+   "clause_type": "Expropriation",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VI",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00048",
+   "clause_type": "Expropriation",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:VIII",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VIII"
+  },
+  {
+   "pair_id": "expropriation_00049",
+   "clause_type": "Expropriation",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:VIII",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:13"
+  },
+  {
+   "pair_id": "expropriation_00050",
+   "clause_type": "Expropriation",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:VIII",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VII"
+  },
+  {
+   "pair_id": "expropriation_00051",
+   "clause_type": "Expropriation",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VI",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VIII"
+  },
+  {
+   "pair_id": "expropriation_00052",
+   "clause_type": "Expropriation",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VI",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VIII"
+  },
+  {
+   "pair_id": "expropriation_00053",
+   "clause_type": "Expropriation",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VI",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:10"
+  },
+  {
+   "pair_id": "expropriation_00054",
+   "clause_type": "Expropriation",
+   "a": "8768919b-2487-4610-af79-70a3f047d012:VIII",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VIII"
+  },
+  {
+   "pair_id": "expropriation_00055",
+   "clause_type": "Expropriation",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:13",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VIII"
+  },
+  {
+   "pair_id": "expropriation_00056",
+   "clause_type": "Expropriation",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:13",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:10"
+  },
+  {
+   "pair_id": "expropriation_00057",
+   "clause_type": "Expropriation",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:13",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VIII"
+  },
+  {
+   "pair_id": "expropriation_00058",
+   "clause_type": "Expropriation",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:10",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VIII"
+  },
+  {
+   "pair_id": "expropriation_00059",
+   "clause_type": "Expropriation",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:10",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VI"
+  },
+  {
+   "pair_id": "expropriation_00060",
+   "clause_type": "Expropriation",
+   "a": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VI",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:10"
+  },
+  {
+   "pair_id": "expropriation_00061",
+   "clause_type": "Expropriation",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:10",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VIII"
+  },
+  {
+   "pair_id": "expropriation_00062",
+   "clause_type": "Expropriation",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:10",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:10"
+  },
+  {
+   "pair_id": "expropriation_00063",
+   "clause_type": "Expropriation",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:10",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:VI"
+  },
+  {
+   "pair_id": "expropriation_00064",
+   "clause_type": "Expropriation",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:10",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:10"
+  },
+  {
+   "pair_id": "expropriation_00065",
+   "clause_type": "Expropriation",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:10",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00066",
+   "clause_type": "Expropriation",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:10",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:10"
+  },
+  {
+   "pair_id": "expropriation_00067",
+   "clause_type": "Expropriation",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:10",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:13"
+  },
+  {
+   "pair_id": "expropriation_00068",
+   "clause_type": "Expropriation",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:10",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:10"
+  },
+  {
+   "pair_id": "expropriation_00069",
+   "clause_type": "Expropriation",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VIII",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VIII"
+  },
+  {
+   "pair_id": "expropriation_00070",
+   "clause_type": "Expropriation",
+   "a": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VIII",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:VIII"
+  },
+  {
+   "pair_id": "expropriation_00071",
+   "clause_type": "Expropriation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VII",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VIII"
+  },
+  {
+   "pair_id": "expropriation_00072",
+   "clause_type": "Expropriation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VII",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:VI"
+  },
+  {
+   "pair_id": "expropriation_00073",
+   "clause_type": "Expropriation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VII",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VI"
+  },
+  {
+   "pair_id": "expropriation_00074",
+   "clause_type": "Expropriation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VII",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:10"
+  },
+  {
+   "pair_id": "expropriation_00075",
+   "clause_type": "Expropriation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VII",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:10"
+  },
+  {
+   "pair_id": "expropriation_00076",
+   "clause_type": "Expropriation",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VII",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:13"
+  },
+  {
+   "pair_id": "expropriation_00077",
+   "clause_type": "Expropriation",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:10",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:10"
+  },
+  {
+   "pair_id": "expropriation_00078",
+   "clause_type": "Expropriation",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:10",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:VIII"
+  },
+  {
+   "pair_id": "expropriation_00079",
+   "clause_type": "Expropriation",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:10",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:VI"
+  },
+  {
+   "pair_id": "expropriation_00080",
+   "clause_type": "Expropriation",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:10",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:10 "
+  },
+  {
+   "pair_id": "expropriation_00081",
+   "clause_type": "Expropriation",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:10",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VII"
+  },
+  {
+   "pair_id": "expropriation_00082",
+   "clause_type": "Expropriation",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:10",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:10 "
+  },
+  {
+   "pair_id": "expropriation_00083",
+   "clause_type": "Expropriation",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:10",
+   "b": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:VIII"
+  },
+  {
+   "pair_id": "expropriation_00084",
+   "clause_type": "Expropriation",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:10",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:10"
+  },
+  {
+   "pair_id": "expropriation_00085",
+   "clause_type": "Expropriation",
+   "a": "eb8a64a3-a6f6-4936-b637-97eca7171293:VI",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:10 "
+  },
+  {
+   "pair_id": "expropriation_00086",
+   "clause_type": "Expropriation",
+   "a": "eb8a64a3-a6f6-4936-b637-97eca7171293:VI",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VII"
+  },
+  {
+   "pair_id": "expropriation_00087",
+   "clause_type": "Expropriation",
+   "a": "eb8a64a3-a6f6-4936-b637-97eca7171293:VI",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VIII"
+  },
+  {
+   "pair_id": "expropriation_00088",
+   "clause_type": "Expropriation",
+   "a": "eb8a64a3-a6f6-4936-b637-97eca7171293:VI",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:10"
+  },
+  {
+   "pair_id": "expropriation_00089",
+   "clause_type": "Expropriation",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:VIII",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:13"
+  },
+  {
+   "pair_id": "expropriation_00090",
+   "clause_type": "Expropriation",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:VIII",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VII"
+  },
+  {
+   "pair_id": "expropriation_00091",
+   "clause_type": "Expropriation",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VII",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:VIII"
+  },
+  {
+   "pair_id": "expropriation_00092",
+   "clause_type": "Expropriation",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VIII",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VIII"
+  },
+  {
+   "pair_id": "expropriation_00093",
+   "clause_type": "Expropriation",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VIII",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:10 "
+  },
+  {
+   "pair_id": "expropriation_00094",
+   "clause_type": "Expropriation",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VIII",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:10"
+  },
+  {
+   "pair_id": "expropriation_00095",
+   "clause_type": "Expropriation",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VIII",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VIII"
+  },
+  {
+   "pair_id": "expropriation_00096",
+   "clause_type": "Expropriation",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VIII",
+   "b": "99aa1d21-e392-4129-ad10-80daf3a33552:10"
+  },
+  {
+   "pair_id": "expropriation_00097",
+   "clause_type": "Expropriation",
+   "a": "fd37f486-ce34-4908-b1f6-0a34db76e803:VIII",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:VII"
+  },
+  {
+   "pair_id": "expropriation_00098",
+   "clause_type": "Expropriation",
+   "a": "fd37f486-ce34-4908-b1f6-0a34db76e803:VIII",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VIII"
+  },
+  {
+   "pair_id": "expropriation_00099",
+   "clause_type": "Expropriation",
+   "a": "fd37f486-ce34-4908-b1f6-0a34db76e803:VIII",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VII"
+  },
+  {
+   "pair_id": "transfers_00000",
+   "clause_type": "Transfers",
+   "a": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IX",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:IX"
+  },
+  {
+   "pair_id": "transfers_00001",
+   "clause_type": "Transfers",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:11",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VIII"
+  },
+  {
+   "pair_id": "transfers_00002",
+   "clause_type": "Transfers",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:11",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:IX"
+  },
+  {
+   "pair_id": "transfers_00003",
+   "clause_type": "Transfers",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:11",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:IX"
+  },
+  {
+   "pair_id": "transfers_00004",
+   "clause_type": "Transfers",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:11",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:IX"
+  },
+  {
+   "pair_id": "transfers_00005",
+   "clause_type": "Transfers",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:11",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:11"
+  },
+  {
+   "pair_id": "transfers_00006",
+   "clause_type": "Transfers",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:11",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:IX"
+  },
+  {
+   "pair_id": "transfers_00007",
+   "clause_type": "Transfers",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:11",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:14"
+  },
+  {
+   "pair_id": "transfers_00008",
+   "clause_type": "Transfers",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:11",
+   "b": "df095419-503c-4721-81aa-a244792816c5:10"
+  },
+  {
+   "pair_id": "transfers_00009",
+   "clause_type": "Transfers",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IX",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VIII"
+  },
+  {
+   "pair_id": "transfers_00010",
+   "clause_type": "Transfers",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IX",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IX"
+  },
+  {
+   "pair_id": "transfers_00011",
+   "clause_type": "Transfers",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IX",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IX"
+  },
+  {
+   "pair_id": "transfers_00012",
+   "clause_type": "Transfers",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:IX",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:11"
+  },
+  {
+   "pair_id": "transfers_00013",
+   "clause_type": "Transfers",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:IX",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VIII"
+  },
+  {
+   "pair_id": "transfers_00014",
+   "clause_type": "Transfers",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:IX",
+   "b": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VII"
+  },
+  {
+   "pair_id": "transfers_00015",
+   "clause_type": "Transfers",
+   "a": "232dc724-8cdf-453e-8835-35407df8cd6b:IX",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:11"
+  },
+  {
+   "pair_id": "transfers_00016",
+   "clause_type": "Transfers",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:14",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IX"
+  },
+  {
+   "pair_id": "transfers_00017",
+   "clause_type": "Transfers",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:14",
+   "b": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:IX"
+  },
+  {
+   "pair_id": "transfers_00018",
+   "clause_type": "Transfers",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:14",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:11"
+  },
+  {
+   "pair_id": "transfers_00019",
+   "clause_type": "Transfers",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:14",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX"
+  },
+  {
+   "pair_id": "transfers_00020",
+   "clause_type": "Transfers",
+   "a": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:IX",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:11"
+  },
+  {
+   "pair_id": "transfers_00021",
+   "clause_type": "Transfers",
+   "a": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:IX",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:11"
+  },
+  {
+   "pair_id": "transfers_00022",
+   "clause_type": "Transfers",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IX",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:11"
+  },
+  {
+   "pair_id": "transfers_00023",
+   "clause_type": "Transfers",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IX",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX"
+  },
+  {
+   "pair_id": "transfers_00024",
+   "clause_type": "Transfers",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IX",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:11"
+  },
+  {
+   "pair_id": "transfers_00025",
+   "clause_type": "Transfers",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IX",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:11"
+  },
+  {
+   "pair_id": "transfers_00026",
+   "clause_type": "Transfers",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IX",
+   "b": "df095419-503c-4721-81aa-a244792816c5:10"
+  },
+  {
+   "pair_id": "transfers_00027",
+   "clause_type": "Transfers",
+   "a": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IX",
+   "b": "df095419-503c-4721-81aa-a244792816c5:10"
+  },
+  {
+   "pair_id": "transfers_00028",
+   "clause_type": "Transfers",
+   "a": "4b772564-649b-4c55-b681-bdd642a675be:11",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:14"
+  },
+  {
+   "pair_id": "transfers_00029",
+   "clause_type": "Transfers",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:11",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IX"
+  },
+  {
+   "pair_id": "transfers_00030",
+   "clause_type": "Transfers",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:11",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:14"
+  },
+  {
+   "pair_id": "transfers_00031",
+   "clause_type": "Transfers",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:11",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:11"
+  },
+  {
+   "pair_id": "transfers_00032",
+   "clause_type": "Transfers",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:11",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IX"
+  },
+  {
+   "pair_id": "transfers_00033",
+   "clause_type": "Transfers",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:11",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:14"
+  },
+  {
+   "pair_id": "transfers_00034",
+   "clause_type": "Transfers",
+   "a": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:IX",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VII"
+  },
+  {
+   "pair_id": "transfers_00035",
+   "clause_type": "Transfers",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:11",
+   "b": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IX"
+  },
+  {
+   "pair_id": "transfers_00036",
+   "clause_type": "Transfers",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:11",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IX"
+  },
+  {
+   "pair_id": "transfers_00037",
+   "clause_type": "Transfers",
+   "a": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:VII",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:IX"
+  },
+  {
+   "pair_id": "transfers_00038",
+   "clause_type": "Transfers",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VII",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:VII"
+  },
+  {
+   "pair_id": "transfers_00039",
+   "clause_type": "Transfers",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VII",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX"
+  },
+  {
+   "pair_id": "transfers_00040",
+   "clause_type": "Transfers",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VII",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IX"
+  },
+  {
+   "pair_id": "transfers_00041",
+   "clause_type": "Transfers",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VII",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:11"
+  },
+  {
+   "pair_id": "transfers_00042",
+   "clause_type": "Transfers",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VII",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:IX"
+  },
+  {
+   "pair_id": "transfers_00043",
+   "clause_type": "Transfers",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:VII",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:14"
+  },
+  {
+   "pair_id": "transfers_00044",
+   "clause_type": "Transfers",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:IX",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:VII"
+  },
+  {
+   "pair_id": "transfers_00045",
+   "clause_type": "Transfers",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:IX",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:IX"
+  },
+  {
+   "pair_id": "transfers_00046",
+   "clause_type": "Transfers",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:IX",
+   "b": "df095419-503c-4721-81aa-a244792816c5:10"
+  },
+  {
+   "pair_id": "transfers_00047",
+   "clause_type": "Transfers",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VII",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:14"
+  },
+  {
+   "pair_id": "transfers_00048",
+   "clause_type": "Transfers",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VII",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:VIII"
+  },
+  {
+   "pair_id": "transfers_00049",
+   "clause_type": "Transfers",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VII",
+   "b": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:VII"
+  },
+  {
+   "pair_id": "transfers_00050",
+   "clause_type": "Transfers",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:14",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IX"
+  },
+  {
+   "pair_id": "transfers_00051",
+   "clause_type": "Transfers",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:14",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VIII"
+  },
+  {
+   "pair_id": "transfers_00052",
+   "clause_type": "Transfers",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:14",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IX"
+  },
+  {
+   "pair_id": "transfers_00053",
+   "clause_type": "Transfers",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:11",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:VII"
+  },
+  {
+   "pair_id": "transfers_00054",
+   "clause_type": "Transfers",
+   "a": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VII",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IX"
+  },
+  {
+   "pair_id": "transfers_00055",
+   "clause_type": "Transfers",
+   "a": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VII",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:IX"
+  },
+  {
+   "pair_id": "transfers_00056",
+   "clause_type": "Transfers",
+   "a": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VII",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IX"
+  },
+  {
+   "pair_id": "transfers_00057",
+   "clause_type": "Transfers",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:11",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:14"
+  },
+  {
+   "pair_id": "transfers_00058",
+   "clause_type": "Transfers",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:11",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VIII"
+  },
+  {
+   "pair_id": "transfers_00059",
+   "clause_type": "Transfers",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:11",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:11"
+  },
+  {
+   "pair_id": "transfers_00060",
+   "clause_type": "Transfers",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:11",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:11"
+  },
+  {
+   "pair_id": "transfers_00061",
+   "clause_type": "Transfers",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:11",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IX"
+  },
+  {
+   "pair_id": "transfers_00062",
+   "clause_type": "Transfers",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:11",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:VIII"
+  },
+  {
+   "pair_id": "transfers_00063",
+   "clause_type": "Transfers",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:11",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IX"
+  },
+  {
+   "pair_id": "transfers_00064",
+   "clause_type": "Transfers",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:11",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX"
+  },
+  {
+   "pair_id": "transfers_00065",
+   "clause_type": "Transfers",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:11"
+  },
+  {
+   "pair_id": "transfers_00066",
+   "clause_type": "Transfers",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX",
+   "b": "cf61f18e-a7fc-420e-9ef2-fa219813dc53:IX"
+  },
+  {
+   "pair_id": "transfers_00067",
+   "clause_type": "Transfers",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX",
+   "b": "df095419-503c-4721-81aa-a244792816c5:10"
+  },
+  {
+   "pair_id": "transfers_00068",
+   "clause_type": "Transfers",
+   "a": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IX",
+   "b": "fd37f486-ce34-4908-b1f6-0a34db76e803:IX"
+  },
+  {
+   "pair_id": "transfers_00069",
+   "clause_type": "Transfers",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VIII",
+   "b": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:11"
+  },
+  {
+   "pair_id": "transfers_00070",
+   "clause_type": "Transfers",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VIII",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:11"
+  },
+  {
+   "pair_id": "transfers_00071",
+   "clause_type": "Transfers",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VIII",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:11"
+  },
+  {
+   "pair_id": "transfers_00072",
+   "clause_type": "Transfers",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VIII",
+   "b": "d2554820-6f2a-439a-982f-87ef12f12348:12"
+  },
+  {
+   "pair_id": "transfers_00073",
+   "clause_type": "Transfers",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VIII",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IX"
+  },
+  {
+   "pair_id": "transfers_00074",
+   "clause_type": "Transfers",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:VIII",
+   "b": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IX"
+  },
+  {
+   "pair_id": "transfers_00075",
+   "clause_type": "Transfers",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:11",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IX"
+  },
+  {
+   "pair_id": "transfers_00076",
+   "clause_type": "Transfers",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:11",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:IX"
+  },
+  {
+   "pair_id": "transfers_00077",
+   "clause_type": "Transfers",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:11",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IX"
+  },
+  {
+   "pair_id": "transfers_00078",
+   "clause_type": "Transfers",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:11",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:11"
+  },
+  {
+   "pair_id": "transfers_00079",
+   "clause_type": "Transfers",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:11",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:11"
+  },
+  {
+   "pair_id": "transfers_00080",
+   "clause_type": "Transfers",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:11",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:11"
+  },
+  {
+   "pair_id": "transfers_00081",
+   "clause_type": "Transfers",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:11",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IX"
+  },
+  {
+   "pair_id": "transfers_00082",
+   "clause_type": "Transfers",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:11",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VII"
+  },
+  {
+   "pair_id": "transfers_00083",
+   "clause_type": "Transfers",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:11",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:IX"
+  },
+  {
+   "pair_id": "transfers_00084",
+   "clause_type": "Transfers",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:11",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IX"
+  },
+  {
+   "pair_id": "transfers_00085",
+   "clause_type": "Transfers",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:11",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:VII"
+  },
+  {
+   "pair_id": "transfers_00086",
+   "clause_type": "Transfers",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:12",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:11"
+  },
+  {
+   "pair_id": "transfers_00087",
+   "clause_type": "Transfers",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:12",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:VIII"
+  },
+  {
+   "pair_id": "transfers_00088",
+   "clause_type": "Transfers",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:12",
+   "b": "34ff3b6a-6b0b-4ad2-bec7-a4a8a027767e:IX"
+  },
+  {
+   "pair_id": "transfers_00089",
+   "clause_type": "Transfers",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:12",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IX"
+  },
+  {
+   "pair_id": "transfers_00090",
+   "clause_type": "Transfers",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:12",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:VII"
+  },
+  {
+   "pair_id": "transfers_00091",
+   "clause_type": "Transfers",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:12",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IX"
+  },
+  {
+   "pair_id": "transfers_00092",
+   "clause_type": "Transfers",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:11",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:14"
+  },
+  {
+   "pair_id": "transfers_00093",
+   "clause_type": "Transfers",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IX",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:11"
+  },
+  {
+   "pair_id": "transfers_00094",
+   "clause_type": "Transfers",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IX",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IX"
+  },
+  {
+   "pair_id": "transfers_00095",
+   "clause_type": "Transfers",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IX",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IX"
+  },
+  {
+   "pair_id": "transfers_00096",
+   "clause_type": "Transfers",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IX",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:11"
+  },
+  {
+   "pair_id": "transfers_00097",
+   "clause_type": "Transfers",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IX",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IX"
+  },
+  {
+   "pair_id": "transfers_00098",
+   "clause_type": "Transfers",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IX",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:11"
+  },
+  {
+   "pair_id": "transfers_00099",
+   "clause_type": "Transfers",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IX",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IX"
+  },
+  {
+   "pair_id": "national_treatment_00000",
+   "clause_type": "National Treatment",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:5",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3"
+  },
+  {
+   "pair_id": "national_treatment_00001",
+   "clause_type": "National Treatment",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "national_treatment_00002",
+   "clause_type": "National Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "national_treatment_00003",
+   "clause_type": "National Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:IV"
+  },
+  {
+   "pair_id": "national_treatment_00004",
+   "clause_type": "National Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5"
+  },
+  {
+   "pair_id": "national_treatment_00005",
+   "clause_type": "National Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4"
+  },
+  {
+   "pair_id": "national_treatment_00006",
+   "clause_type": "National Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:4"
+  },
+  {
+   "pair_id": "national_treatment_00007",
+   "clause_type": "National Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:4"
+  },
+  {
+   "pair_id": "national_treatment_00008",
+   "clause_type": "National Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:5",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:4"
+  },
+  {
+   "pair_id": "national_treatment_00009",
+   "clause_type": "National Treatment",
+   "a": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3"
+  },
+  {
+   "pair_id": "national_treatment_00010",
+   "clause_type": "National Treatment",
+   "a": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "national_treatment_00011",
+   "clause_type": "National Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "national_treatment_00012",
+   "clause_type": "National Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3"
+  },
+  {
+   "pair_id": "national_treatment_00013",
+   "clause_type": "National Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:4"
+  },
+  {
+   "pair_id": "national_treatment_00014",
+   "clause_type": "National Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV",
+   "b": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:5"
+  },
+  {
+   "pair_id": "national_treatment_00015",
+   "clause_type": "National Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:5"
+  },
+  {
+   "pair_id": "national_treatment_00016",
+   "clause_type": "National Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IV"
+  },
+  {
+   "pair_id": "national_treatment_00017",
+   "clause_type": "National Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IV"
+  },
+  {
+   "pair_id": "national_treatment_00018",
+   "clause_type": "National Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:5"
+  },
+  {
+   "pair_id": "national_treatment_00019",
+   "clause_type": "National Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:4"
+  },
+  {
+   "pair_id": "national_treatment_00020",
+   "clause_type": "National Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "national_treatment_00021",
+   "clause_type": "National Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:4",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:5"
+  },
+  {
+   "pair_id": "national_treatment_00022",
+   "clause_type": "National Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IV",
+   "b": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4"
+  },
+  {
+   "pair_id": "national_treatment_00023",
+   "clause_type": "National Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IV",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:IV"
+  },
+  {
+   "pair_id": "national_treatment_00024",
+   "clause_type": "National Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IV",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3"
+  },
+  {
+   "pair_id": "national_treatment_00025",
+   "clause_type": "National Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:IV",
+   "b": "d2554820-6f2a-439a-982f-87ef12f12348:6"
+  },
+  {
+   "pair_id": "national_treatment_00026",
+   "clause_type": "National Treatment",
+   "a": "4b772564-649b-4c55-b681-bdd642a675be:5",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IV"
+  },
+  {
+   "pair_id": "national_treatment_00027",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:5"
+  },
+  {
+   "pair_id": "national_treatment_00028",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IV"
+  },
+  {
+   "pair_id": "national_treatment_00029",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:4"
+  },
+  {
+   "pair_id": "national_treatment_00030",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:5"
+  },
+  {
+   "pair_id": "national_treatment_00031",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IV"
+  },
+  {
+   "pair_id": "national_treatment_00032",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:IV"
+  },
+  {
+   "pair_id": "national_treatment_00033",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "national_treatment_00034",
+   "clause_type": "National Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "national_treatment_00035",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IV"
+  },
+  {
+   "pair_id": "national_treatment_00036",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV"
+  },
+  {
+   "pair_id": "national_treatment_00037",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5"
+  },
+  {
+   "pair_id": "national_treatment_00038",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "national_treatment_00039",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV"
+  },
+  {
+   "pair_id": "national_treatment_00040",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5"
+  },
+  {
+   "pair_id": "national_treatment_00041",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:4"
+  },
+  {
+   "pair_id": "national_treatment_00042",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5"
+  },
+  {
+   "pair_id": "national_treatment_00043",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "d2554820-6f2a-439a-982f-87ef12f12348:5"
+  },
+  {
+   "pair_id": "national_treatment_00044",
+   "clause_type": "National Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "national_treatment_00045",
+   "clause_type": "National Treatment",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:IV",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:IV"
+  },
+  {
+   "pair_id": "national_treatment_00046",
+   "clause_type": "National Treatment",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "national_treatment_00047",
+   "clause_type": "National Treatment",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:4",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IV"
+  },
+  {
+   "pair_id": "national_treatment_00048",
+   "clause_type": "National Treatment",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:4",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IV"
+  },
+  {
+   "pair_id": "national_treatment_00049",
+   "clause_type": "National Treatment",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:5"
+  },
+  {
+   "pair_id": "national_treatment_00050",
+   "clause_type": "National Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "national_treatment_00051",
+   "clause_type": "National Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:4"
+  },
+  {
+   "pair_id": "national_treatment_00052",
+   "clause_type": "National Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IV"
+  },
+  {
+   "pair_id": "national_treatment_00053",
+   "clause_type": "National Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:5",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4"
+  },
+  {
+   "pair_id": "national_treatment_00054",
+   "clause_type": "National Treatment",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:IV",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "national_treatment_00055",
+   "clause_type": "National Treatment",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:5",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IV"
+  },
+  {
+   "pair_id": "national_treatment_00056",
+   "clause_type": "National Treatment",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:5",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:IV"
+  },
+  {
+   "pair_id": "national_treatment_00057",
+   "clause_type": "National Treatment",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:5",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3"
+  },
+  {
+   "pair_id": "national_treatment_00058",
+   "clause_type": "National Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:4",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4"
+  },
+  {
+   "pair_id": "national_treatment_00059",
+   "clause_type": "National Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:4",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5"
+  },
+  {
+   "pair_id": "national_treatment_00060",
+   "clause_type": "National Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:4",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:4"
+  },
+  {
+   "pair_id": "national_treatment_00061",
+   "clause_type": "National Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:4"
+  },
+  {
+   "pair_id": "national_treatment_00062",
+   "clause_type": "National Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4"
+  },
+  {
+   "pair_id": "national_treatment_00063",
+   "clause_type": "National Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:4"
+  },
+  {
+   "pair_id": "national_treatment_00064",
+   "clause_type": "National Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "national_treatment_00065",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IV"
+  },
+  {
+   "pair_id": "national_treatment_00066",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:4"
+  },
+  {
+   "pair_id": "national_treatment_00067",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:4"
+  },
+  {
+   "pair_id": "national_treatment_00068",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IV"
+  },
+  {
+   "pair_id": "national_treatment_00069",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:5",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4"
+  },
+  {
+   "pair_id": "national_treatment_00070",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:5",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:IV"
+  },
+  {
+   "pair_id": "national_treatment_00071",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:5",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:4"
+  },
+  {
+   "pair_id": "national_treatment_00072",
+   "clause_type": "National Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:5",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5"
+  },
+  {
+   "pair_id": "national_treatment_00073",
+   "clause_type": "National Treatment",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:4",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3"
+  },
+  {
+   "pair_id": "national_treatment_00074",
+   "clause_type": "National Treatment",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:4",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:5"
+  },
+  {
+   "pair_id": "national_treatment_00075",
+   "clause_type": "National Treatment",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:5",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4"
+  },
+  {
+   "pair_id": "national_treatment_00076",
+   "clause_type": "National Treatment",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:5",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:4"
+  },
+  {
+   "pair_id": "national_treatment_00077",
+   "clause_type": "National Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:5",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4"
+  },
+  {
+   "pair_id": "national_treatment_00078",
+   "clause_type": "National Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:5",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:5"
+  },
+  {
+   "pair_id": "national_treatment_00079",
+   "clause_type": "National Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:5",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5"
+  },
+  {
+   "pair_id": "national_treatment_00080",
+   "clause_type": "National Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:5",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3"
+  },
+  {
+   "pair_id": "national_treatment_00081",
+   "clause_type": "National Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:6",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:5"
+  },
+  {
+   "pair_id": "national_treatment_00082",
+   "clause_type": "National Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:6",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:IV"
+  },
+  {
+   "pair_id": "national_treatment_00083",
+   "clause_type": "National Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:6",
+   "b": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:IV"
+  },
+  {
+   "pair_id": "national_treatment_00084",
+   "clause_type": "National Treatment",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:4",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:IV"
+  },
+  {
+   "pair_id": "national_treatment_00085",
+   "clause_type": "National Treatment",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:4",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "national_treatment_00086",
+   "clause_type": "National Treatment",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "national_treatment_00087",
+   "clause_type": "National Treatment",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IV",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV"
+  },
+  {
+   "pair_id": "national_treatment_00088",
+   "clause_type": "National Treatment",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IV",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:4"
+  },
+  {
+   "pair_id": "national_treatment_00089",
+   "clause_type": "National Treatment",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:IV",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:IV"
+  },
+  {
+   "pair_id": "national_treatment_00090",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:5"
+  },
+  {
+   "pair_id": "national_treatment_00091",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4"
+  },
+  {
+   "pair_id": "national_treatment_00092",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4"
+  },
+  {
+   "pair_id": "national_treatment_00093",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:IV"
+  },
+  {
+   "pair_id": "national_treatment_00094",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:IV"
+  },
+  {
+   "pair_id": "national_treatment_00095",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "6145ab88-db09-438c-b022-17e4b6f1a528:4"
+  },
+  {
+   "pair_id": "national_treatment_00096",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:4"
+  },
+  {
+   "pair_id": "national_treatment_00097",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:5"
+  },
+  {
+   "pair_id": "national_treatment_00098",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5"
+  },
+  {
+   "pair_id": "national_treatment_00099",
+   "clause_type": "National Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:IV",
+   "b": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:IV"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00000",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:III",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00001",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:5",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00002",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00003",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00004",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:4",
+   "b": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00005",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:5",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00006",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:5",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00007",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00008",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00009",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:III",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00010",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:III",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00011",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:III",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00012",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:III",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00013",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00014",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00015",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00016",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00017",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00018",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:3",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00019",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:4",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00020",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:4",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00021",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:III",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00022",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:III",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00023",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:III",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00024",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:III",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00025",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:III",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00026",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "3dee73f2-68b3-495b-90a2-91230ffa18fc:III",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00027",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:III",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00028",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:III",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00029",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:III",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00030",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00031",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00032",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00033",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00034",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00035",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00036",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00037",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00038",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00039",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00040",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:4",
+   "b": "be2b4d69-a19f-4bd7-9af0-019341af9134:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00041",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00042",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:5",
+   "b": "d2554820-6f2a-439a-982f-87ef12f12348:6"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00043",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:III",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00044",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:III",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00045",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "8768919b-2487-4610-af79-70a3f047d012:III",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00046",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00047",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:4",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00048",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:4",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00049",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00050",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00051",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00052",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00053",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00054",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00055",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:5",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00056",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:5",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00057",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:III",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00058",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:III",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00059",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:III",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00060",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:III",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00061",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00062",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00063",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00064",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:III",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:3"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00065",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:III",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00066",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:III",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00067",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "b3ef8d55-67e7-4839-977d-b51a32d822aa:5",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00068",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:4",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00069",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:4",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00070",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00071",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00072",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00073",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00074",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00075",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00076",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00077",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:4",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00078",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:5",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00079",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:5",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00080",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:5",
+   "b": "3dee73f2-68b3-495b-90a2-91230ffa18fc:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00081",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:3",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00082",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:6",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00083",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:6",
+   "b": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00084",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:6",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00085",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00086",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5",
+   "b": "df095419-503c-4721-81aa-a244792816c5:6"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00087",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:5",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00088",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:III",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00089",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:III",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00090",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00091",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00092",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00093",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:III",
+   "b": "df095419-503c-4721-81aa-a244792816c5:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00094",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:III",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00095",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:III",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:3"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00096",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:III",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:5"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00097",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:III",
+   "b": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:4"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00098",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:III",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:III"
+  },
+  {
+   "pair_id": "most_favoured_nation_treatment_00099",
+   "clause_type": "Most-Favoured-Nation Treatment",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:III",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:5"
+  },
+  {
+   "pair_id": "general_exception_clause_00000",
+   "clause_type": "General Exception Clause",
+   "a": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VI",
+   "b": "df095419-503c-4721-81aa-a244792816c5:22"
+  },
+  {
+   "pair_id": "general_exception_clause_00001",
+   "clause_type": "General Exception Clause",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:17",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00002",
+   "clause_type": "General Exception Clause",
+   "a": "045f5d40-9369-42d3-8189-74f87525dc1a:17",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00003",
+   "clause_type": "General Exception Clause",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00004",
+   "clause_type": "General Exception Clause",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:10"
+  },
+  {
+   "pair_id": "general_exception_clause_00005",
+   "clause_type": "General Exception Clause",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00006",
+   "clause_type": "General Exception Clause",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00007",
+   "clause_type": "General Exception Clause",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00008",
+   "clause_type": "General Exception Clause",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00009",
+   "clause_type": "General Exception Clause",
+   "a": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00010",
+   "clause_type": "General Exception Clause",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VI",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00011",
+   "clause_type": "General Exception Clause",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00012",
+   "clause_type": "General Exception Clause",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00013",
+   "clause_type": "General Exception Clause",
+   "a": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VI",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00014",
+   "clause_type": "General Exception Clause",
+   "a": "331a62c2-80cd-4219-909d-1d11025a20b3:10",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00015",
+   "clause_type": "General Exception Clause",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VI",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00016",
+   "clause_type": "General Exception Clause",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VI",
+   "b": "7c3dc606-4f94-4d17-b1c2-e399592906f1:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00017",
+   "clause_type": "General Exception Clause",
+   "a": "36b7e9b1-ed28-4eb4-b5f8-1b348d9f1ace:VI",
+   "b": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00018",
+   "clause_type": "General Exception Clause",
+   "a": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VI",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00019",
+   "clause_type": "General Exception Clause",
+   "a": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VI",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00020",
+   "clause_type": "General Exception Clause",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:18",
+   "b": "045f5d40-9369-42d3-8189-74f87525dc1a:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00021",
+   "clause_type": "General Exception Clause",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:18",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00022",
+   "clause_type": "General Exception Clause",
+   "a": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:18",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00023",
+   "clause_type": "General Exception Clause",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:18",
+   "b": "08b85de0-ffd7-4dda-a956-cdcd2bdcdd93:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00024",
+   "clause_type": "General Exception Clause",
+   "a": "6145ab88-db09-438c-b022-17e4b6f1a528:18",
+   "b": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00025",
+   "clause_type": "General Exception Clause",
+   "a": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00026",
+   "clause_type": "General Exception Clause",
+   "a": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00027",
+   "clause_type": "General Exception Clause",
+   "a": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00028",
+   "clause_type": "General Exception Clause",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:IV",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00029",
+   "clause_type": "General Exception Clause",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:IV",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:V"
+  },
+  {
+   "pair_id": "general_exception_clause_00030",
+   "clause_type": "General Exception Clause",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:IV",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00031",
+   "clause_type": "General Exception Clause",
+   "a": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:IV",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00032",
+   "clause_type": "General Exception Clause",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:IV",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:V"
+  },
+  {
+   "pair_id": "general_exception_clause_00033",
+   "clause_type": "General Exception Clause",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:IV",
+   "b": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00034",
+   "clause_type": "General Exception Clause",
+   "a": "7c3dc606-4f94-4d17-b1c2-e399592906f1:IV",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00035",
+   "clause_type": "General Exception Clause",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:VI",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00036",
+   "clause_type": "General Exception Clause",
+   "a": "7cb38494-be8a-4159-98a5-ef2d79b1f3cc:VI",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:10"
+  },
+  {
+   "pair_id": "general_exception_clause_00037",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IV",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00038",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IV",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00039",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IV",
+   "b": "6d9580e3-81b7-49d9-bbde-9a3f8d8028fd:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00040",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IV",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00041",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IV",
+   "b": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00042",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00043",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00044",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00045",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00046",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00047",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00048",
+   "clause_type": "General Exception Clause",
+   "a": "8040545e-ff6d-4e90-8e3e-e2b3348cf90a:IX",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00049",
+   "clause_type": "General Exception Clause",
+   "a": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:17",
+   "b": "56fa4f01-5751-4adc-967c-cb4b3b81787e:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00050",
+   "clause_type": "General Exception Clause",
+   "a": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:IV",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00051",
+   "clause_type": "General Exception Clause",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:17",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00052",
+   "clause_type": "General Exception Clause",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:17",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00053",
+   "clause_type": "General Exception Clause",
+   "a": "99aa1d21-e392-4129-ad10-80daf3a33552:17",
+   "b": "df095419-503c-4721-81aa-a244792816c5:22"
+  },
+  {
+   "pair_id": "general_exception_clause_00054",
+   "clause_type": "General Exception Clause",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:18",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00055",
+   "clause_type": "General Exception Clause",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:18",
+   "b": "959a35bd-7c6a-4cb2-84f3-f8ba4b24f5b1:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00056",
+   "clause_type": "General Exception Clause",
+   "a": "9be792f6-b305-46ed-94b0-e8002cb3f7d8:18",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00057",
+   "clause_type": "General Exception Clause",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:VI",
+   "b": "041ce2c3-27e7-4b7b-9646-ba97c6430b07:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00058",
+   "clause_type": "General Exception Clause",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:VI",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00059",
+   "clause_type": "General Exception Clause",
+   "a": "a6bc2967-8353-45f8-aa03-3962a3c60283:VI",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:10"
+  },
+  {
+   "pair_id": "general_exception_clause_00060",
+   "clause_type": "General Exception Clause",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VI",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00061",
+   "clause_type": "General Exception Clause",
+   "a": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00062",
+   "clause_type": "General Exception Clause",
+   "a": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00063",
+   "clause_type": "General Exception Clause",
+   "a": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00064",
+   "clause_type": "General Exception Clause",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:V",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00065",
+   "clause_type": "General Exception Clause",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:V",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00066",
+   "clause_type": "General Exception Clause",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:V",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:10"
+  },
+  {
+   "pair_id": "general_exception_clause_00067",
+   "clause_type": "General Exception Clause",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:V",
+   "b": "a6bc2967-8353-45f8-aa03-3962a3c60283:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00068",
+   "clause_type": "General Exception Clause",
+   "a": "b2771579-ebf6-420a-8293-9cb581590fc1:V",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00069",
+   "clause_type": "General Exception Clause",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:17",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00070",
+   "clause_type": "General Exception Clause",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:17",
+   "b": "8f971ad2-9ac7-45b7-b6dc-46c1e3164eb4:10"
+  },
+  {
+   "pair_id": "general_exception_clause_00071",
+   "clause_type": "General Exception Clause",
+   "a": "bc047735-dd93-49d5-9ff7-f041b05ec2b9:17",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00072",
+   "clause_type": "General Exception Clause",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:17",
+   "b": "8768919b-2487-4610-af79-70a3f047d012:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00073",
+   "clause_type": "General Exception Clause",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:17",
+   "b": "93820333-7a7d-44dd-ac6f-0dbeac385f5d:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00074",
+   "clause_type": "General Exception Clause",
+   "a": "be2b4d69-a19f-4bd7-9af0-019341af9134:17",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00075",
+   "clause_type": "General Exception Clause",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:17",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00076",
+   "clause_type": "General Exception Clause",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:17",
+   "b": "33f88c97-dd30-4a9e-947a-e95a9c45e5fe:V"
+  },
+  {
+   "pair_id": "general_exception_clause_00077",
+   "clause_type": "General Exception Clause",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:17",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00078",
+   "clause_type": "General Exception Clause",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:17",
+   "b": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00079",
+   "clause_type": "General Exception Clause",
+   "a": "cc60d80f-237f-4aad-ac69-bce10d78825b:17",
+   "b": "eb8a64a3-a6f6-4936-b637-97eca7171293:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00080",
+   "clause_type": "General Exception Clause",
+   "a": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:10",
+   "b": "df095419-503c-4721-81aa-a244792816c5:22"
+  },
+  {
+   "pair_id": "general_exception_clause_00081",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:33",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00082",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:33",
+   "b": "5e4d163b-69ca-4873-bd9d-64f89aeb8d25:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00083",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:33",
+   "b": "6bf4fbdc-4410-4456-8ea1-8a1f42ad6931:IX"
+  },
+  {
+   "pair_id": "general_exception_clause_00084",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:33",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00085",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:33",
+   "b": "b3ef8d55-67e7-4839-977d-b51a32d822aa:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00086",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:8",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00087",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:8",
+   "b": "a73af104-2ef6-4064-8456-46c2dc0c5ca1:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00088",
+   "clause_type": "General Exception Clause",
+   "a": "d2554820-6f2a-439a-982f-87ef12f12348:8",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00089",
+   "clause_type": "General Exception Clause",
+   "a": "dbba2fef-ff7c-4b8a-afad-bee82a540a43:18",
+   "b": "4b772564-649b-4c55-b681-bdd642a675be:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00090",
+   "clause_type": "General Exception Clause",
+   "a": "eb8a64a3-a6f6-4936-b637-97eca7171293:IV",
+   "b": "187c8249-3ed3-4ab3-a01d-b38bc3b70c8a:17"
+  },
+  {
+   "pair_id": "general_exception_clause_00091",
+   "clause_type": "General Exception Clause",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:VI",
+   "b": "218d1fae-b61c-4911-ab0a-0ebebbba1b04:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00092",
+   "clause_type": "General Exception Clause",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:VI",
+   "b": "331a62c2-80cd-4219-909d-1d11025a20b3:10"
+  },
+  {
+   "pair_id": "general_exception_clause_00093",
+   "clause_type": "General Exception Clause",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:VI",
+   "b": "41f78ab9-b662-4a2c-b694-0ee88bac8f23:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00094",
+   "clause_type": "General Exception Clause",
+   "a": "ef3dc9d4-bf88-4073-8fb3-60fef085b834:VI",
+   "b": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VI"
+  },
+  {
+   "pair_id": "general_exception_clause_00095",
+   "clause_type": "General Exception Clause",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VI",
+   "b": "d15e4f5d-0310-4db4-a1ed-85e5d19f8ee1:10"
+  },
+  {
+   "pair_id": "general_exception_clause_00096",
+   "clause_type": "General Exception Clause",
+   "a": "f79dacd8-aeba-4b44-8b11-bdad9ce339f5:VI",
+   "b": "df095419-503c-4721-81aa-a244792816c5:22"
+  },
+  {
+   "pair_id": "general_exception_clause_00097",
+   "clause_type": "General Exception Clause",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VI",
+   "b": "5a7f57d5-2a43-453c-a6b3-1dbef42098d5:18"
+  },
+  {
+   "pair_id": "general_exception_clause_00098",
+   "clause_type": "General Exception Clause",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VI",
+   "b": "b05d7dd4-75ef-4ee2-80c7-54a507209748:IV"
+  },
+  {
+   "pair_id": "general_exception_clause_00099",
+   "clause_type": "General Exception Clause",
+   "a": "fb290e4d-551b-4946-98d6-dc4f06b2dd3d:VI",
+   "b": "cc60d80f-237f-4aad-ac69-bce10d78825b:17"
+  },
+  {
+   "pair_id": "nls_00000",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:0",
+   "b": "nls:12"
+  },
+  {
+   "pair_id": "nls_00001",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:0",
+   "b": "nls:129"
+  },
+  {
+   "pair_id": "nls_00002",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:0",
+   "b": "nls:4"
+  },
+  {
+   "pair_id": "nls_00003",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:101",
+   "b": "nls:38"
+  },
+  {
+   "pair_id": "nls_00004",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:105",
+   "b": "nls:113"
+  },
+  {
+   "pair_id": "nls_00005",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:11",
+   "b": "nls:18"
+  },
+  {
+   "pair_id": "nls_00006",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:11",
+   "b": "nls:85"
+  },
+  {
+   "pair_id": "nls_00007",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:111",
+   "b": "nls:117"
+  },
+  {
+   "pair_id": "nls_00008",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:111",
+   "b": "nls:122"
+  },
+  {
+   "pair_id": "nls_00009",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:113",
+   "b": "nls:130"
+  },
+  {
+   "pair_id": "nls_00010",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:114",
+   "b": "nls:120"
+  },
+  {
+   "pair_id": "nls_00011",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:114",
+   "b": "nls:49"
+  },
+  {
+   "pair_id": "nls_00012",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:119",
+   "b": "nls:129"
+  },
+  {
+   "pair_id": "nls_00013",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:122",
+   "b": "nls:51"
+  },
+  {
+   "pair_id": "nls_00014",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:124",
+   "b": "nls:47"
+  },
+  {
+   "pair_id": "nls_00015",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:15",
+   "b": "nls:109"
+  },
+  {
+   "pair_id": "nls_00016",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:15",
+   "b": "nls:19"
+  },
+  {
+   "pair_id": "nls_00017",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:2",
+   "b": "nls:36"
+  },
+  {
+   "pair_id": "nls_00018",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:2",
+   "b": "nls:98"
+  },
+  {
+   "pair_id": "nls_00019",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:20",
+   "b": "nls:108"
+  },
+  {
+   "pair_id": "nls_00020",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:20",
+   "b": "nls:25"
+  },
+  {
+   "pair_id": "nls_00021",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:20",
+   "b": "nls:62"
+  },
+  {
+   "pair_id": "nls_00022",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:21",
+   "b": "nls:124"
+  },
+  {
+   "pair_id": "nls_00023",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:21",
+   "b": "nls:13"
+  },
+  {
+   "pair_id": "nls_00024",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:22",
+   "b": "nls:39"
+  },
+  {
+   "pair_id": "nls_00025",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:22",
+   "b": "nls:94"
+  },
+  {
+   "pair_id": "nls_00026",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:23",
+   "b": "nls:35"
+  },
+  {
+   "pair_id": "nls_00027",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:24",
+   "b": "nls:29"
+  },
+  {
+   "pair_id": "nls_00028",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:26",
+   "b": "nls:115"
+  },
+  {
+   "pair_id": "nls_00029",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:26",
+   "b": "nls:123"
+  },
+  {
+   "pair_id": "nls_00030",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:26",
+   "b": "nls:47"
+  },
+  {
+   "pair_id": "nls_00031",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:29",
+   "b": "nls:87"
+  },
+  {
+   "pair_id": "nls_00032",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:3",
+   "b": "nls:18"
+  },
+  {
+   "pair_id": "nls_00033",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:3",
+   "b": "nls:38"
+  },
+  {
+   "pair_id": "nls_00034",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:30",
+   "b": "nls:17"
+  },
+  {
+   "pair_id": "nls_00035",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:32",
+   "b": "nls:127"
+  },
+  {
+   "pair_id": "nls_00036",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:33",
+   "b": "nls:100"
+  },
+  {
+   "pair_id": "nls_00037",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:34",
+   "b": "nls:14"
+  },
+  {
+   "pair_id": "nls_00038",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:34",
+   "b": "nls:51"
+  },
+  {
+   "pair_id": "nls_00039",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:41",
+   "b": "nls:127"
+  },
+  {
+   "pair_id": "nls_00040",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:47",
+   "b": "nls:131"
+  },
+  {
+   "pair_id": "nls_00041",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:5",
+   "b": "nls:113"
+  },
+  {
+   "pair_id": "nls_00042",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:52",
+   "b": "nls:1"
+  },
+  {
+   "pair_id": "nls_00043",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:52",
+   "b": "nls:112"
+  },
+  {
+   "pair_id": "nls_00044",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:52",
+   "b": "nls:44"
+  },
+  {
+   "pair_id": "nls_00045",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:53",
+   "b": "nls:34"
+  },
+  {
+   "pair_id": "nls_00046",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:53",
+   "b": "nls:45"
+  },
+  {
+   "pair_id": "nls_00047",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:54",
+   "b": "nls:72"
+  },
+  {
+   "pair_id": "nls_00048",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:54",
+   "b": "nls:94"
+  },
+  {
+   "pair_id": "nls_00049",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:57",
+   "b": "nls:125"
+  },
+  {
+   "pair_id": "nls_00050",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:57",
+   "b": "nls:13"
+  },
+  {
+   "pair_id": "nls_00051",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:57",
+   "b": "nls:30"
+  },
+  {
+   "pair_id": "nls_00052",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:57",
+   "b": "nls:50"
+  },
+  {
+   "pair_id": "nls_00053",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:57",
+   "b": "nls:91"
+  },
+  {
+   "pair_id": "nls_00054",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:58",
+   "b": "nls:112"
+  },
+  {
+   "pair_id": "nls_00055",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:59",
+   "b": "nls:102"
+  },
+  {
+   "pair_id": "nls_00056",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:59",
+   "b": "nls:3"
+  },
+  {
+   "pair_id": "nls_00057",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:6",
+   "b": "nls:125"
+  },
+  {
+   "pair_id": "nls_00058",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:6",
+   "b": "nls:4"
+  },
+  {
+   "pair_id": "nls_00059",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:60",
+   "b": "nls:130"
+  },
+  {
+   "pair_id": "nls_00060",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:60",
+   "b": "nls:89"
+  },
+  {
+   "pair_id": "nls_00061",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:61",
+   "b": "nls:11"
+  },
+  {
+   "pair_id": "nls_00062",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:61",
+   "b": "nls:16"
+  },
+  {
+   "pair_id": "nls_00063",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:63",
+   "b": "nls:108"
+  },
+  {
+   "pair_id": "nls_00064",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:63",
+   "b": "nls:127"
+  },
+  {
+   "pair_id": "nls_00065",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:63",
+   "b": "nls:6"
+  },
+  {
+   "pair_id": "nls_00066",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:64",
+   "b": "nls:94"
+  },
+  {
+   "pair_id": "nls_00067",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:65",
+   "b": "nls:71"
+  },
+  {
+   "pair_id": "nls_00068",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:66",
+   "b": "nls:88"
+  },
+  {
+   "pair_id": "nls_00069",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:67",
+   "b": "nls:44"
+  },
+  {
+   "pair_id": "nls_00070",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:67",
+   "b": "nls:46"
+  },
+  {
+   "pair_id": "nls_00071",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:67",
+   "b": "nls:91"
+  },
+  {
+   "pair_id": "nls_00072",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:68",
+   "b": "nls:27"
+  },
+  {
+   "pair_id": "nls_00073",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:69",
+   "b": "nls:31"
+  },
+  {
+   "pair_id": "nls_00074",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:69",
+   "b": "nls:87"
+  },
+  {
+   "pair_id": "nls_00075",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:70",
+   "b": "nls:100"
+  },
+  {
+   "pair_id": "nls_00076",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:70",
+   "b": "nls:31"
+  },
+  {
+   "pair_id": "nls_00077",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:70",
+   "b": "nls:33"
+  },
+  {
+   "pair_id": "nls_00078",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:71",
+   "b": "nls:42"
+  },
+  {
+   "pair_id": "nls_00079",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:74",
+   "b": "nls:87"
+  },
+  {
+   "pair_id": "nls_00080",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:75",
+   "b": "nls:18"
+  },
+  {
+   "pair_id": "nls_00081",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:76",
+   "b": "nls:130"
+  },
+  {
+   "pair_id": "nls_00082",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:76",
+   "b": "nls:45"
+  },
+  {
+   "pair_id": "nls_00083",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:77",
+   "b": "nls:100"
+  },
+  {
+   "pair_id": "nls_00084",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:77",
+   "b": "nls:42"
+  },
+  {
+   "pair_id": "nls_00085",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:77",
+   "b": "nls:51"
+  },
+  {
+   "pair_id": "nls_00086",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:8",
+   "b": "nls:122"
+  },
+  {
+   "pair_id": "nls_00087",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:80",
+   "b": "nls:92"
+  },
+  {
+   "pair_id": "nls_00088",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:81",
+   "b": "nls:111"
+  },
+  {
+   "pair_id": "nls_00089",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:82",
+   "b": "nls:114"
+  },
+  {
+   "pair_id": "nls_00090",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:82",
+   "b": "nls:42"
+  },
+  {
+   "pair_id": "nls_00091",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:83",
+   "b": "nls:41"
+  },
+  {
+   "pair_id": "nls_00092",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:88",
+   "b": "nls:104"
+  },
+  {
+   "pair_id": "nls_00093",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:88",
+   "b": "nls:113"
+  },
+  {
+   "pair_id": "nls_00094",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:88",
+   "b": "nls:95"
+  },
+  {
+   "pair_id": "nls_00095",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:9",
+   "b": "nls:126"
+  },
+  {
+   "pair_id": "nls_00096",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:9",
+   "b": "nls:22"
+  },
+  {
+   "pair_id": "nls_00097",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:91",
+   "b": "nls:105"
+  },
+  {
+   "pair_id": "nls_00098",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:93",
+   "b": "nls:108"
+  },
+  {
+   "pair_id": "nls_00099",
+   "clause_type": "Non-lowering of Standards (NLS)",
+   "a": "nls:95",
+   "b": "nls:99"
+  }
+ ]
+}

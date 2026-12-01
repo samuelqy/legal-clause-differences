@@ -1,0 +1,37 @@
+You are comparing two sentences drawn from articles of the same kind, clause type "{clause_type}", in two different bilateral investment treaties. The two sentences were matched automatically because they look alike. Your job is to say whether they also mean the same, to show where they differ, quoting the sentences themselves, and to say for each difference whether it is only wording or a change of meaning.
+
+SENTENCE A (from {treaty_a}):
+{sentence_a}
+
+SENTENCE B (from {treaty_b}):
+{sentence_b}
+
+Step 1. Decide "same_meaning":
+- true when the two sentences differ only in wording: word order, synonyms, spelling, punctuation, singular or plural, how the same rule is phrased.
+- false when one sentence requires, permits, forbids, promises, or covers something the other does not, or sets a different condition, standard, party, time limit, or exception.
+
+Step 2. List "contrast_spans": pairs of quotes, one from A and one from B, at each place where the wording differs by a changed, added or removed word or phrase. Skip differences of punctuation, capitalisation or spelling alone. When one sentence says something the other does not, quote it on that side and give "" for the other side (absence is a legitimate answer). Never give "" on both sides. Give each pair a "kind":
+- "meaning" when the changed wording changes what is required, permitted, forbidden, promised, covered, or conditioned, or who it applies to, or when.
+- "stylistic" when the changed wording leaves the rule the same (synonym, word order, singular or plural, a different way of saying the same thing).
+The list may be empty when the two sentences differ only trivially. "same_meaning" must be false if and only if at least one contrast pair has kind "meaning".
+
+Step 3. Write "explanation": one to three sentences. It must name every contrast pair you listed. For a pair of kind "meaning", say concretely what A does that B does not, or how they differ. For a pair of kind "stylistic", say what changed and why the rule stays the same. If the list is empty, say what shared rule both sentences express.
+
+Step 4. Ground the explanation in "grounding": for each sentence, a list of the shortest quotes from that sentence that support the explanation. A list may hold one quote, several quotes, or be empty when that sentence contributes nothing to the explanation. The two lists need not have the same length, and the order of quotes in one list says nothing about the order in the other. A grounding quote may repeat a contrast quote.
+
+Quoting rules, for every quote:
+- Copy EXACTLY from the sentence: no paraphrasing, no summarizing, no added or removed words, identical punctuation and casing.
+- Prefer the shortest phrase that carries the point. Never quote the whole sentence.
+- A quote must be a contiguous substring of the sentence it is attributed to.
+
+Output a single JSON object in exactly this format:
+{
+  "same_meaning": true or false,
+  "contrast_spans": [
+    {"a": "<verbatim quote from A or \"\">", "b": "<verbatim quote from B or \"\">", "kind": "meaning" or "stylistic"}
+  ],
+  "explanation": "<one to three sentences>",
+  "grounding": {"a": ["<verbatim quote from A>", "..."], "b": ["<verbatim quote from B>", "..."]}
+}
+
+Output ONLY the JSON object, no other text.

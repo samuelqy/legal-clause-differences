@@ -1,0 +1,5834 @@
+{
+  "poverty reduction": [
+    [
+      "Preamble",
+      "Preamble",
+      "Development",
+      "Poverty reduction"
+    ]
+  ],
+  "sustainable development": [
+    [
+      "Preamble",
+      "Preamble",
+      "Development",
+      "Sustainable development"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Sustainable Development",
+      ""
+    ]
+  ],
+  "economic development": [
+    [
+      "Preamble",
+      "Preamble",
+      "Development",
+      "Economic Development"
+    ]
+  ],
+  "corruption": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Corruption"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Investor obligations",
+      "Corruption"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Measures against Corruption",
+      "Prevent and Combat Corruption"
+    ]
+  ],
+  "culture": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Culture"
+    ]
+  ],
+  "health": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Health"
+    ],
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "GATT XX / GATS XIV",
+      "Health Exception"
+    ]
+  ],
+  "human rights": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Human rights"
+    ]
+  ],
+  "labor": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Labor"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Labor rights",
+      "Labor"
+    ]
+  ],
+  "labour": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Labor"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Labor rights",
+      "Labor"
+    ]
+  ],
+  "right to regulate": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Right to regulate"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Right to Regulate",
+      ""
+    ]
+  ],
+  "consumer": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Consumer"
+    ]
+  ],
+  "CSR": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Corporate Social Responsibility (CSR)"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Investor obligations",
+      "Corporate Social Responsibility (CSR)"
+    ]
+  ],
+  "corporate social responsibility": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Corporate Social Responsibility (CSR)"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Investor obligations",
+      "Corporate Social Responsibility (CSR)"
+    ]
+  ],
+  "Guidelines for Multinational Enterprises": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Corporate Social Responsibility (CSR)"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Investor obligations",
+      "Corporate Social Responsibility (CSR)"
+    ]
+  ],
+  "Responsibilities of Transnational Corporations": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Corporate Social Responsibility (CSR)"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Investor obligations",
+      "Corporate Social Responsibility (CSR)"
+    ]
+  ],
+  "responsible business conduct": [
+    [
+      "Preamble",
+      "Preamble",
+      "Governance",
+      "Corporate Social Responsibility (CSR)"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Investor obligations",
+      "Corporate Social Responsibility (CSR)"
+    ]
+  ],
+  "biodiversity": [
+    [
+      "Preamble",
+      "Preamble",
+      "Nature",
+      "Biodiversity"
+    ]
+  ],
+  "climate change": [
+    [
+      "Preamble",
+      "Preamble",
+      "Nature",
+      "Climate change"
+    ]
+  ],
+  "environmental": [
+    [
+      "Preamble",
+      "Preamble",
+      "Nature",
+      "Environment"
+    ],
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Environment",
+      "Environmental Protection"
+    ]
+  ],
+  "friendly relations": [
+    [
+      "Preamble",
+      "Preamble",
+      "International Relations",
+      "Friendly relations"
+    ]
+  ],
+  "peace": [
+    [
+      "Preamble",
+      "Preamble",
+      "International Relations",
+      "Peace"
+    ]
+  ],
+  "extension, alteration, or change of an investment ": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Alterations",
+      "New investment"
+    ]
+  ],
+  "alteration shall not not affect": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Alterations",
+      "Same investment"
+    ]
+  ],
+  "change in the form does not affect ": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Alterations",
+      "Same investment"
+    ]
+  ],
+  "change shall not affect ": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Alterations",
+      "Same investment"
+    ]
+  ],
+  "assumption of risk": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Characteristics",
+      "Assumption of risk"
+    ]
+  ],
+  "commitment of capital": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Characteristics",
+      "Commitment of capital"
+    ]
+  ],
+  "expectation of gain": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Characteristics",
+      "Expectation of gain"
+    ]
+  ],
+  "expectation of gain or profit": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Characteristics",
+      "Expectation of gain"
+    ]
+  ],
+  "expectation of profit": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Characteristics",
+      "Expectation of gain"
+    ]
+  ],
+  "asset lacks characteristics of an investment": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Characteristics",
+      "Investment Characteristics"
+    ]
+  ],
+  "special characteristics": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Characteristics",
+      "Investment Characteristics"
+    ]
+  ],
+  "in accordance with the laws and regulations ": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Conditions",
+      "In accordance with national laws"
+    ]
+  ],
+  "in conformity with the laws and regulations ": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Conditions",
+      "In accordance with national laws"
+    ]
+  ],
+  "under relevant legal provisions of the contracting party": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Conditions",
+      "In accordance with national laws"
+    ]
+  ],
+  "any asset": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Asset based"
+    ]
+  ],
+  "all categories of assets": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Asset based"
+    ]
+  ],
+  "an enterprise": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Enterprise based"
+    ]
+  ],
+  "investment means": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Closed list"
+    ]
+  ],
+  "concession": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Concession"
+    ]
+  ],
+  "contract": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Contract"
+    ]
+  ],
+  "goodwill": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Goodwill"
+    ]
+  ],
+  "know how": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Know how"
+    ]
+  ],
+  "forms that an investment may take": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ]
+  ],
+  "any direct or indirect contribution": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ]
+  ],
+  "in particular although not exclusively": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ]
+  ],
+  "in particular though not exclusively": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ],
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Open list transfers"
+    ]
+  ],
+  "includes": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ]
+  ],
+  "including but not exclusively": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ]
+  ],
+  "include but are not limited to": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ]
+  ],
+  "particularly but not exclusively ": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Open list"
+    ]
+  ],
+  "share": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Definition",
+      "Shares"
+    ]
+  ],
+  "permissible fields": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Exclusion",
+      "Excluded sectors"
+    ]
+  ],
+  "investment does not include": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Exclusion",
+      "Exclusions from asset list"
+    ]
+  ],
+  "investment does not mean": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Exclusion",
+      "Investment Exclusion"
+    ]
+  ],
+  "only direct investment": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Exclusion",
+      "Portfolio investments"
+    ]
+  ],
+  "shall not apply to matters of taxation": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Exclusion",
+      "Tax matters"
+    ]
+  ],
+  "taxation": [
+    [
+      "Scope",
+      "Definition",
+      "Investment Exclusion",
+      "Tax matters"
+    ],
+    [
+      "Standards of Treatment",
+      "Taxation",
+      "Taxation",
+      "Taxation"
+    ]
+  ],
+  "company": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Legal entity"
+    ]
+  ],
+  "judicial person": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Legal entity"
+    ]
+  ],
+  "legal entity": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Legal entity"
+    ]
+  ],
+  "business activity": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "economic activities": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "economic activity": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "investing in the territory": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "principle place of business": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "having its central administration": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "having its registered office ": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "having its seat": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "having their headquarters": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ],
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of incorporation"
+    ]
+  ],
+  "main business activity": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of effective business activities"
+    ]
+  ],
+  "constituted ": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of incorporation"
+    ]
+  ],
+  "domiciled ": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of incorporation"
+    ]
+  ],
+  "duly organised": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of incorporation"
+    ]
+  ],
+  "established in the territory": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of incorporation"
+    ]
+  ],
+  "incorporated": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of incorporation"
+    ]
+  ],
+  "registered": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Place of incorporation"
+    ]
+  ],
+  "exert control": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Control"
+    ]
+  ],
+  "control of an enterprise": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Control"
+    ]
+  ],
+  "control the enterprise": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Control"
+    ]
+  ],
+  "control the company": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Control"
+    ]
+  ],
+  "exercise control": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Control"
+    ]
+  ],
+  "controlled": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "Control"
+    ]
+  ],
+  "an enterprise of a Party": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "State as Investor"
+    ]
+  ],
+  "state-owned enterprise": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "State as Investor"
+    ]
+  ],
+  "enterprise of a Contracting Party": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "State as Investor"
+    ]
+  ],
+  "government owned": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "State as Investor"
+    ]
+  ],
+  "enterprise of that Contracting Party": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "State as Investor"
+    ]
+  ],
+  "state enterprise": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Legal Person",
+      "State as Investor"
+    ]
+  ],
+  "citizen": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Natural Person",
+      "Nationality"
+    ]
+  ],
+  "national": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Natural Person",
+      "Nationality"
+    ]
+  ],
+  "nationality": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Natural Person",
+      "Nationality"
+    ]
+  ],
+  "permanent resident": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Natural Person",
+      "permanent resident"
+    ]
+  ],
+  "dual national": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Natural Person",
+      "Dual nationality"
+    ]
+  ],
+  "attempts to make": [
+    [
+      "Scope",
+      "Definition",
+      "Investor Scope",
+      "Pre-establishment Investors"
+    ]
+  ],
+  "continental": [
+    [
+      "Scope",
+      "Definition",
+      "Territory",
+      "Continental shelf"
+    ]
+  ],
+  "exclusive economic zone": [
+    [
+      "Scope",
+      "Definition",
+      "Territory",
+      "Exclusive economic zones"
+    ]
+  ],
+  "existing investments": [
+    [
+      "Scope",
+      "Existing investment",
+      "Existing investment",
+      "Existing investment"
+    ]
+  ],
+  "investments made prior": [
+    [
+      "Scope",
+      "Existing investment",
+      "Existing investment",
+      "Existing investment"
+    ]
+  ],
+  "prior to the entry into force": [
+    [
+      "Scope",
+      "Existing investment",
+      "Existing investment",
+      "Existing investment"
+    ]
+  ],
+  "state enterprises": [
+    [
+      "Scope",
+      "Political Subdivisions",
+      "State enterprise",
+      "State enterprise's compliance"
+    ]
+  ],
+  "regional and local governments and authorities": [
+    [
+      "Scope",
+      "Political Subdivisions",
+      "Sub-national authorities",
+      "Sub-national authorities' compliance"
+    ]
+  ],
+  "local governments": [
+    [
+      "Scope",
+      "Political Subdivisions",
+      "Sub-national authorities",
+      "Sub-national authorities' compliance"
+    ]
+  ],
+  "entry into force": [
+    [
+      "Scope",
+      "Temporal Application",
+      "Entry into Force",
+      "Entry into Force"
+    ]
+  ],
+  "shall continue to apply": [
+    [
+      "Scope",
+      "Temporal Application",
+      "Survival clause",
+      "Survival clause"
+    ]
+  ],
+  "shall remain in force": [
+    [
+      "Scope",
+      "Temporal Application",
+      "Survival clause",
+      "Survival clause"
+    ]
+  ],
+  "shall remain valid": [
+    [
+      "Scope",
+      "Temporal Application",
+      "Survival clause",
+      "Survival clause"
+    ]
+  ],
+  "making of investments": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission"
+    ]
+  ],
+  "admit": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission"
+    ]
+  ],
+  "accept such investments in accordance with its laws and regulations": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission in accordance with laws"
+    ]
+  ],
+  "in accordance with its laws and regulations each contracting party shall consider": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission in accordance with laws"
+    ]
+  ],
+  "shall admit in accordance with its laws and regulations": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission in accordance with laws"
+    ]
+  ],
+  "approved in writing ": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission in accordance with laws"
+    ]
+  ],
+  "in accordance with laws and investment policies": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission in accordance with laws"
+    ]
+  ],
+  "to the extent permitted by the former party's legislation": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Admission",
+      "Admission in accordance with laws"
+    ]
+  ],
+  "limit to the minimum the exceptions": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Pre-establishment",
+      "Pre-Establishment Liberalization"
+    ]
+  ],
+  "progressively remove existing restrictions": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Pre-establishment",
+      "Pre-Establishment Liberalization"
+    ]
+  ],
+  "not to introduce new exceptions": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Pre-establishment",
+      "Pre-Establishment Liberalization"
+    ]
+  ],
+  "activities linked to the investments ": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Pre-establishment",
+      "Pre-establishment Protection"
+    ]
+  ],
+  "has assumed obligation to make investments": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Pre-establishment",
+      "Pre-establishment Protection"
+    ]
+  ],
+  "has committed": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Pre-establishment",
+      "Pre-establishment Protection"
+    ]
+  ],
+  "encourage and create stable, equitable, favourable and transparent conditions": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "investment promotion activities": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "promoting business matching events": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "assistance to enterprises": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "shall ensure that its domestic law provides": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "legal protection": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "establishment of appropriate legal entities": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "shall encourage and create favourable conditions": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "shall encourage and promote": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "shall promote": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "endeavor to create the necessary environment for all forms of investment": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "promoting dissemination of investment information": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "briefings and seminars on investment opportunities and on investment laws, regulations and policies": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Promote"
+    ]
+  ],
+  "grants or other financial assistance": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Improving investment environment"
+    ]
+  ],
+  "reduce or eliminate its restrictive measures": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Improving investment environment"
+    ]
+  ],
+  "reduce or elminiate its restrictive measures": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Improving investment environment"
+    ]
+  ],
+  "establishing one-stop centres ": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "National contact points"
+    ]
+  ],
+  "contact points": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "National contact points"
+    ]
+  ],
+  "improve investment environment": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Promotion",
+      "Information Exchange"
+    ]
+  ],
+  "shall cooperate in promoting investment activities": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Interstate Promotion",
+      "Interstate Promotion"
+    ]
+  ],
+  "market access through the modes of supply": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Market Access",
+      "Market access through establishment"
+    ]
+  ],
+  "market access through establishment": [
+    [
+      "Promotion and Admission",
+      "Promotion and Admission",
+      "Market Access",
+      "Market access through modes of supply"
+    ]
+  ],
+  "facilitate": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Facilitation"
+    ]
+  ],
+  "facilities": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Facilitation"
+    ]
+  ],
+  "simplifying procedures for investment applications and approvals": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Facilitation"
+    ]
+  ],
+  "Investment Facilitation": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Investment Facilitation"
+    ]
+  ],
+  "grant expeditiously the necessary permits": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Permits"
+    ]
+  ],
+  "shall endeavor to grant the necessary permits": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Permits"
+    ]
+  ],
+  "necessary consents, approvals, licences and authorizations": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Permits"
+    ]
+  ],
+  "necessary permissions": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Permits"
+    ]
+  ],
+  "exchange of investment information": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Information Exchange"
+    ]
+  ],
+  "information exchanges on other issues of mutual concern relating to investment Investment Facilitation": [
+    [
+      "Promotion and Admission",
+      "Investment Facilitation",
+      "Facilitation",
+      "Information Exchange"
+    ]
+  ],
+  "full security": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Full protection and security",
+      "Full protection and security"
+    ]
+  ],
+  "protection and safety": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Full protection and security",
+      "Full protection and security"
+    ]
+  ],
+  "protection and security": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Full protection and security",
+      "Full protection and security"
+    ]
+  ],
+  "adequate protection and security": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Protection defined",
+      "Adequate protection only"
+    ]
+  ],
+  "protection and constant security": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Protection defined",
+      "Constant security"
+    ]
+  ],
+  "full protection": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Protection defined",
+      "Full protection"
+    ]
+  ],
+  "legal protection and security": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Protection defined",
+      "Legal protection"
+    ]
+  ],
+  "police protection": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Protection defined",
+      "Physical protection only"
+    ]
+  ],
+  "relating to physical security": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Protection defined",
+      "Physical protection only"
+    ]
+  ],
+  "physical security and protection": [
+    [
+      "Standards of Treatment",
+      "Full protection and security",
+      "Protection defined",
+      "Physical protection only"
+    ]
+  ],
+  "fair market value": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Compensation for Expropriation"
+    ]
+  ],
+  "freely transferable": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Compensation for Expropriation"
+    ]
+  ],
+  "fully realisable": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Compensation for Expropriation"
+    ]
+  ],
+  "immediately before the expropriation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Compensation for Expropriation"
+    ]
+  ],
+  "not reflect any change in value": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Compensation for Expropriation"
+    ]
+  ],
+  "paid without delay": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Compensation for Expropriation"
+    ]
+  ],
+  "transferable": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Compensation for Expropriation"
+    ]
+  ],
+  "fair and equitable compensation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Fair and equitable compensation"
+    ]
+  ],
+  "actual value, freely transferable, without undue delay": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Hull formula"
+    ]
+  ],
+  "adequate, effectively realisable, made without delay and freely transferable": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Hull formula"
+    ]
+  ],
+  "payment of prompt adequate and effective compensation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Hull formula"
+    ]
+  ],
+  "without undue delay, effectively reliable and freely transferable": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Hull formula"
+    ]
+  ],
+  "just compensation ": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Just compensation"
+    ]
+  ],
+  "expropriation relating to land": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Limitation to Compensation for Expropriation of  Land"
+    ]
+  ],
+  "adequate compensation ": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Adequate compensation"
+    ]
+  ],
+  "appropriate compensation ": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Appropriate compensation"
+    ]
+  ],
+  "interest": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Compensation for Expropriation",
+      "Interests"
+    ]
+  ],
+  "deprived directly": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Direct Expropriation",
+      "Direct Expropriation"
+    ]
+  ],
+  "dispossession": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Direct Expropriation",
+      "Direct Expropriation"
+    ]
+  ],
+  "expropriate": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Expropriation"
+    ]
+  ],
+  "expropriation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Expropriation"
+    ]
+  ],
+  "expropriation and compensation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Expropriation"
+    ]
+  ],
+  "nationalisation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Expropriation"
+    ]
+  ],
+  "nationalization": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Expropriation"
+    ]
+  ],
+  "compensation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Compensation"
+    ]
+  ],
+  "due process": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Due process"
+    ]
+  ],
+  "non-discriminat": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Non-discrimination"
+    ]
+  ],
+  "public purpose": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Expropriation Conditions",
+      "Public purpose"
+    ]
+  ],
+  "any other measures having the same effect": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "deprived indirectly": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "directly or indirectly affect the ownership ": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "having effect equivalent to ": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "having similar effect": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "measure tantamount to": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "other measures of similar characteristics or effects": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "other similar measures": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "permanent and complete or near complete deprivation": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Indirect Expropriation",
+      "Indirect Expropriation"
+    ]
+  ],
+  "except in rare circumstances": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Limitation on expropriation",
+      "Bona Fide Taking Carve-out"
+    ]
+  ],
+  "legitimate public welfare": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Limitation on expropriation",
+      "Bona Fide Taking Carve-out"
+    ]
+  ],
+  "compulsory license": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Limitation on expropriation",
+      "Compulsory license carve-out"
+    ]
+  ],
+  "the mere fact": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Limitation on expropriation",
+      "Financial impact insufficient"
+    ]
+  ],
+  "factbased inquiry": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Limitation on expropriation",
+      "Indirect Expropriation Defined"
+    ]
+  ],
+  "investor expectations": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Limitation on expropriation",
+      "Investor expectations"
+    ]
+  ],
+  "reasonable investmentbacked expectations": [
+    [
+      "Standards of Treatment",
+      "Expropriation",
+      "Limitation on expropriation",
+      "Investor expectations"
+    ]
+  ],
+  "development finance institutions": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Development finance institutions"
+    ]
+  ],
+  "does not encompass international dispute resolution": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Non-application to ISDS"
+    ]
+  ],
+  "does not encompass international dispute settlement": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Non-application to ISDS"
+    ]
+  ],
+  "does not include treatment accorded to": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Non-application to ISDS"
+    ]
+  ],
+  "not encompass mechanisms for the settlement of investment disputes": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Non-application to ISDS"
+    ]
+  ],
+  "shall enjoy most-favoured-nation treatment in the territory of the other contracting party in respect of the matters provided for in this article  ": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Non-application to ISDS"
+    ]
+  ],
+  "reserves the right": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Reservations"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Limitation National Treatment",
+      "Reservations"
+    ]
+  ],
+  "with due regard to the stipulations contained in the protocol": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Limitations",
+      "Reservations"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Limitation National Treatment",
+      "Reservations"
+    ]
+  ],
+  "other state": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Treatment no less favourable",
+      "MFN Treatment no less favourable"
+    ]
+  ],
+  "third country": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Treatment no less favourable",
+      "MFN Treatment no less favourable"
+    ]
+  ],
+  "third countries": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Treatment no less favourable",
+      "MFN Treatment no less favourable"
+    ]
+  ],
+  "another state": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Treatment no less favourable",
+      "MFN Treatment no less favourable"
+    ]
+  ],
+  "third state": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "MFN Treatment no less favourable",
+      "MFN Treatment no less favourable"
+    ]
+  ],
+  "most favoured nation": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment"
+    ]
+  ],
+  "mostfavored nation": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment"
+    ]
+  ],
+  "mostfavorednation": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment"
+    ]
+  ],
+  "mostfavoured nation": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment"
+    ]
+  ],
+  "mostfavourednation": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment"
+    ]
+  ],
+  "mostfavourednation treatment": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment"
+    ]
+  ],
+  "established and acquired on terms": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Pre-Establishment"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "National Treatment",
+      "Pre-Establishment"
+    ]
+  ],
+  "establishment acquisition": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Pre-Establishment"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "National Treatment",
+      "Pre-Establishment"
+    ]
+  ],
+  "similar enterprise": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Comparator_MFN",
+      "Like enterprise"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Comparator_NT",
+      "Like enterprise"
+    ]
+  ],
+  "in like circumstances": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Comparator_MFN",
+      "Like sitiations"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Comparator_NT",
+      "Like sitiations"
+    ]
+  ],
+  "in like matters": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Comparator_MFN",
+      "Like sitiations"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Comparator_NT",
+      "Like sitiations"
+    ]
+  ],
+  "in like situations": [
+    [
+      "Standards of Treatment",
+      "Most-Favoured-Nation Treatment",
+      "Comparator_MFN",
+      "Like sitiations"
+    ],
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Comparator_NT",
+      "Like sitiations"
+    ]
+  ],
+  "extends to": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Extension National Treatment",
+      "Extension National Treatment"
+    ]
+  ],
+  "is also granted by the other contracting party": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Limitation National Treatment",
+      "Reciprocity"
+    ]
+  ],
+  "special formalities": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Limitation National Treatment",
+      "Reservations"
+    ]
+  ],
+  "national treatment": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "National Treatment",
+      "National Treatment"
+    ]
+  ],
+  "accord to its own investors or investments": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "its own nationals or corporations": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "no less favourable than it accords to its own investors": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "no less favourable than its own investors": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "to any similar investment owned by its nationals or legal persons": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "less favorable": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "less favored": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "less favourable": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "not less privileged": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  "treatment no less favourable": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "NT Treatment no less favourable",
+      "Treatment no less favourable"
+    ]
+  ],
+  " with respect to a state or province": [
+    [
+      "Standards of Treatment",
+      "National Treatment",
+      "Comparator_NT",
+      "Best state or province"
+    ]
+  ],
+  "armed conflict": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Cause of loss or damage",
+      "Armed Conflict"
+    ]
+  ],
+  "civil strife": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Cause of loss or damage",
+      "Civil Strife"
+    ]
+  ],
+  "protection from strife": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Cause of loss or damage",
+      "Civil Strife"
+    ]
+  ],
+  "national emergency": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Cause of loss or damage",
+      "National emergency"
+    ]
+  ],
+  "revolution": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Cause of loss or damage",
+      "Revolution"
+    ]
+  ],
+  "state of emergency": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Cause of loss or damage",
+      "State of emergency"
+    ]
+  ],
+  "war": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Cause of loss or damage",
+      "War"
+    ]
+  ],
+  "shall be accorded adequate compensation": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Standard of Compensation",
+      "Absolute right"
+    ]
+  ],
+  "no less favourable": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Standard of Compensation",
+      "Relative right"
+    ]
+  ],
+  "indemnification": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Type of Compensation",
+      "Compensation"
+    ]
+  ],
+  "compensation for damage": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Type of Compensation",
+      "Compensation"
+    ]
+  ],
+  "restitution": [
+    [
+      "Standards of Treatment",
+      "Compensation for Losses",
+      "Type of Compensation",
+      "Restitution"
+    ]
+  ],
+  "equitable and reasonable": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Fair and Equitable Treatment",
+      "Fair and Equitable Treatment"
+    ]
+  ],
+  "fair and equitable treatment": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Fair and Equitable Treatment",
+      "Fair and Equitable Treatment"
+    ]
+  ],
+  "just and fair treatment": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Fair and Equitable Treatment",
+      "Fair and Equitable Treatment"
+    ]
+  ],
+  "a breach of this": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "Indirect Breach Carve-out"
+    ]
+  ],
+  "a determination that there has been a breach of another provision": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "Indirect Breach Carve-out"
+    ]
+  ],
+  "not to deny justice": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "Limitation"
+    ],
+    [
+      "Standards of Treatment",
+      "Court Access",
+      "Denial of justice",
+      "Denial of justice"
+    ]
+  ],
+  "customary international law": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "Linked to custom"
+    ]
+  ],
+  "minimum standard": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "Linked to custom"
+    ]
+  ],
+  "treatment in accordance with applicable customary international law": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "Linked to custom"
+    ]
+  ],
+  "treatment in accordance with customary international law": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "Linked to custom"
+    ]
+  ],
+  "review the content of the obligation": [
+    [
+      "Standards of Treatment",
+      "Fair and Equitable Treatment",
+      "Limitation",
+      "FET review mechanism"
+    ]
+  ],
+  "procurement": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Permitted performance requirements",
+      "Procurement carve-out"
+    ]
+  ],
+  "animal or plant life": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Permitted performance requirements",
+      "Public policy exclusion"
+    ],
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "GATT XX / GATS XIV",
+      "Animal or plant life"
+    ]
+  ],
+  "receipt of an advantage": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Permitted performance requirements",
+      "Subsidies exclusion"
+    ]
+  ],
+  "goods from persons in its territory": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Local content"
+    ]
+  ],
+  "goods produced in its territory": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Local content"
+    ]
+  ],
+  "prevents the purchase or use": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Local content"
+    ]
+  ],
+  "supply exclusively from the territory of the party": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Local content"
+    ]
+  ],
+  "any of the following requirements": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "any requirement connected therewith which is more burdensome": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "domestic content": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "given level of": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "impose or enforce any requirement": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "neither party may impose or enforce": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "performance requirement": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "performance requirements": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "set any conditions for the establishment": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "shall mandate or enforce in its territory measures": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Performance requirements"
+    ]
+  ],
+  "production process": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Production process"
+    ]
+  ],
+  "rate or amount of a royalty": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Royalty"
+    ]
+  ],
+  "to supply exclusively ": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Service Supply"
+    ]
+  ],
+  "Trade-Related Investment Measures": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Trims"
+    ]
+  ],
+  "traderelated investment measures": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Trims"
+    ]
+  ],
+  "trims": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Trims"
+    ]
+  ],
+  "volume or value of exports": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Volume of trade"
+    ]
+  ],
+  "volume or value of imports": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Volume of trade"
+    ]
+  ],
+  "technology of the party": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited elements",
+      "Technology content"
+    ]
+  ],
+  "proprietary knowledge": [
+    [
+      "Standards of Treatment",
+      "Performance requirements",
+      "Prohibited measures",
+      "Technology content"
+    ]
+  ],
+  "all undertakings assumed": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "fulfil any other obligation": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "fulfill any other obligation": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "observance": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "observe any obligation": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "observe any particular obligation": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "shall observe any other obligation": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "undertakings entered into": [
+    [
+      "Standards of Treatment",
+      "Umbrella Clause",
+      "Umbrella Clause",
+      "Umbrella Clause"
+    ]
+  ],
+  "access to courts": [
+    [
+      "Standards of Treatment",
+      "Court Access",
+      "Access to courts",
+      "Access to courts"
+    ]
+  ],
+  "access to the courts of justice": [
+    [
+      "Standards of Treatment",
+      "Court Access",
+      "Access to courts",
+      "Access to courts"
+    ]
+  ],
+  "denial of justice": [
+    [
+      "Standards of Treatment",
+      "Court Access",
+      "Denial of justice",
+      "Denial of justice"
+    ]
+  ],
+  "effective means": [
+    [
+      "Standards of Treatment",
+      "Court Access",
+      "Effective Means",
+      "Effective Means"
+    ]
+  ],
+  "allow the free transfer in and out of its territory of": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Closed list of transfers"
+    ]
+  ],
+  "including the transfer of": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Open list transfers"
+    ]
+  ],
+  "in particular but not exclusively": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Open list transfers"
+    ]
+  ],
+  "transfer of the following for instance": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Open list transfers"
+    ]
+  ],
+  "in its territory": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Outbound transfers"
+    ]
+  ],
+  "transfer into and out of ": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Two-way transfers"
+    ]
+  ],
+  "transferred freely and without undue delay": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Delay of Transfer"
+    ]
+  ],
+  "shall in no case exceed ": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Free transfer of funds",
+      "Delay of Transfer"
+    ]
+  ],
+  "formalities imposed by the Central Bank and other relevant authorities ": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Completion of administrative obligations"
+    ]
+  ],
+  "requiring reports of currency transfers": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Completion of administrative obligations"
+    ]
+  ],
+  "tax obligations": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Completion of administrative obligations"
+    ]
+  ],
+  "judgements in civil, administrative and criminal adjudicatory proceedings": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Compliance with laws"
+    ]
+  ],
+  "securities": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Compliance with laws"
+    ]
+  ],
+  "social security, public retirement, or compulsory savings schemes": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Creditor Protection"
+    ]
+  ],
+  "severance entitlements of employees": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Creditor Protection"
+    ]
+  ],
+  "bankruptcy": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Creditor Protection"
+    ]
+  ],
+  "bankruptcy, securities, criminal offences, reporting, judgment, taxation or entitlement employees": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Creditor Protection"
+    ]
+  ],
+  "protection of creditor": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Creditor Protection"
+    ]
+  ],
+  "protection of the rights of creditors": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Creditor Protection"
+    ]
+  ],
+  "a party may prevent transfer": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Limitation to free transfer of funds"
+    ]
+  ],
+  "exceptional financial or economic circumstances": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Macroeconomic difficulties"
+    ]
+  ],
+  "may restrict the transfer": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Transfer Limitations"
+    ]
+  ],
+  "within the scope of its laws and regulations": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfer Limitations",
+      "Transfers subject to national laws"
+    ]
+  ],
+  "remuneration of foreign personnel": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfers",
+      "Remuneration of personnel"
+    ]
+  ],
+  "remuneration of personnel": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfers",
+      "Remuneration of personnel"
+    ]
+  ],
+  "transfer": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Transfers",
+      "Transfers"
+    ]
+  ],
+  "convertible": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Currency",
+      "Convertible currency"
+    ]
+  ],
+  "freely usable": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Currency",
+      "Convertible currency"
+    ]
+  ],
+  "original currency": [
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Currency",
+      "In kind"
+    ],
+    [
+      "Standards of Treatment",
+      "Transfers",
+      "Currency",
+      "Original currency"
+    ]
+  ],
+  "work permit": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "permitted to enter": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  " stay and work": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "personnel": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "sojourn": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "visas": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "work authorization": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "visa": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "entry and sojourn": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "personnel employed by investors": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "enter and remain": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "Immigration and emigration": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  " temporary and permanent residence": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  " protection from expulsion": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  " taking up and carrying on business and professional activities on a basis of employment or self-employment": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  " particularly in respect of managerial and technical staff": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "immigration": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "emigration": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "temporary residence": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "permanent residence": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "protection from expulsion": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "employment": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "self-employment": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Entry and Sojourn"
+    ]
+  ],
+  "subject to its laws and regulations": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Limitation to entry and sojourn"
+    ]
+  ],
+  "with respect to the categories of such narural persons": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Entry and Sojourn",
+      "Temporary entry and stay"
+    ]
+  ],
+  "key technical and managerial personnel": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Senior Management",
+      "Senior Management"
+    ]
+  ],
+  "board of directors": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Senior Management",
+      "Senior Management"
+    ]
+  ],
+  "senior management": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Senior Management",
+      "Senior Management"
+    ]
+  ],
+  "managerial staff": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Senior Management",
+      "Senior Management"
+    ]
+  ],
+  "key personnel": [
+    [
+      "Standards of Treatment",
+      "Entry and Sojourn",
+      "Senior Management",
+      "Senior Management"
+    ]
+  ],
+  "impair by unreasonable or discriminatory measures": [
+    [
+      "Standards of Treatment",
+      "Arbitrary Measures",
+      "Arbitrary Measures",
+      "Arbitrary Measures"
+    ]
+  ],
+  "unreasonable or arbitrary": [
+    [
+      "Standards of Treatment",
+      "Arbitrary Measures",
+      "Arbitrary Measures",
+      "Arbitrary Measures"
+    ]
+  ],
+  "arbitrary or discriminatory": [
+    [
+      "Standards of Treatment",
+      "Arbitrary Measures",
+      "Arbitrary Measures",
+      "Arbitrary Measures"
+    ]
+  ],
+  "impair with discriminatory measures": [
+    [
+      "Standards of Treatment",
+      "Arbitrary Measures",
+      "Arbitrary Measures",
+      "Arbitrary Measures"
+    ]
+  ],
+  "unjustified or discriminatory": [
+    [
+      "Standards of Treatment",
+      "Arbitrary Measures",
+      "Arbitrary Measures",
+      "Arbitrary Measures"
+    ]
+  ],
+  "unreasonable or discriminatory": [
+    [
+      "Standards of Treatment",
+      "Arbitrary Measures",
+      "Arbitrary Measures",
+      "Arbitrary Measures"
+    ]
+  ],
+  "provision is more favourable": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "to derogate from": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "application of more fav": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "application of other": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "more favorable conditions": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "more favorable provision": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "more favorable terms": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "more favourable conditions": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "more favourable provision": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "more favourable terms": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "more favourable terms than": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "nonderogation": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "shall not derogate from obligations": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "special agreement": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "special commitment": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "special obligations": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "specific agreements": [
+    [
+      "Standards of Treatment",
+      "Non-derogation",
+      "Non-derogation",
+      "Non-derogation"
+    ]
+  ],
+  "guarantee": [
+    [
+      "Standards of Treatment",
+      "Subrogation",
+      "Guarantee",
+      "Guarantee"
+    ]
+  ],
+  "insurance": [
+    [
+      "Standards of Treatment",
+      "Subrogation",
+      "Insurance",
+      "Insurance"
+    ]
+  ],
+  "political risk": [
+    [
+      "Standards of Treatment",
+      "Subrogation",
+      "Insurance",
+      "Insurance"
+    ]
+  ],
+  "non-commercial risks": [
+    [
+      "Standards of Treatment",
+      "Subrogation",
+      "Insurance",
+      "Insurance"
+    ]
+  ],
+  "indemnity": [
+    [
+      "Standards of Treatment",
+      "Subrogation",
+      "Subrogation",
+      "indemnity"
+    ]
+  ],
+  "subrogation": [
+    [
+      "Standards of Treatment",
+      "Subrogation",
+      "Subrogation",
+      "Subrogation"
+    ]
+  ],
+  "formal requirement": [
+    [
+      "Non-Protection Provisions",
+      "Investor Information and Confidentiality",
+      "Investor Information",
+      "Investor Information"
+    ]
+  ],
+  "information requirement": [
+    [
+      "Non-Protection Provisions",
+      "Investor Information and Confidentiality",
+      "Investor Information",
+      "Investor Information"
+    ]
+  ],
+  "informational or statistical": [
+    [
+      "Non-Protection Provisions",
+      "Investor Information and Confidentiality",
+      "Investor Information",
+      "Investor Information"
+    ]
+  ],
+  "provide information concerning that investment": [
+    [
+      "Non-Protection Provisions",
+      "Investor Information and Confidentiality",
+      "Investor Information",
+      "Investor Information"
+    ]
+  ],
+  "right to seek information": [
+    [
+      "Non-Protection Provisions",
+      "Investor Information and Confidentiality",
+      "Investor Information",
+      "Investor Information"
+    ]
+  ],
+  "confidential information": [
+    [
+      "Non-Protection Provisions",
+      "Investor Information and Confidentiality",
+      "Investor Information Exception",
+      "Confidential Investor Information"
+    ]
+  ],
+  "in pursuit of sustainable development": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Environment",
+      "Environmental Protection"
+    ]
+  ],
+  "environmental concerns": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Environment",
+      "Environmental Protection"
+    ]
+  ],
+  "environment": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Environment",
+      "Environmental Protection"
+    ]
+  ],
+  "bribe": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Investor obligations",
+      "Corruption"
+    ]
+  ],
+  "relaxing": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Non-Derogation Obligations",
+      "Not Lowering standards"
+    ]
+  ],
+  "weakening domestic": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Non-Derogation Obligations",
+      "Not Lowering standards"
+    ]
+  ],
+  "weakening or reducing": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Non-Derogation Obligations",
+      "Not Lowering standards"
+    ]
+  ],
+  "impact assessment": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Impact assessment",
+      "Impact assessment"
+    ]
+  ],
+  "establish its own level of environmental protection": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Right to Regulate",
+      ""
+    ]
+  ],
+  "its own sustainable development": [
+    [
+      "Non-Protection Provisions",
+      "Public Policy",
+      "Right to Regulate",
+      ""
+    ]
+  ],
+  "financial services": [
+    [
+      "Non-Protection Provisions",
+      "Financial Services",
+      "Financial Services",
+      "Financial Services"
+    ]
+  ],
+  "competent authorities of a Contracting Party take a decision": [
+    [
+      "Non-Protection Provisions",
+      "Administrative procedures review",
+      "Administrative procedures review",
+      "Administrative procedures review"
+    ]
+  ],
+  "published promptly": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Publication of laws"
+    ]
+  ],
+  "laws public ": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Publication of laws"
+    ]
+  ],
+  "make available all relevant laws, regulaitons, policies and administrative guidelines ": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Publication of laws"
+    ]
+  ],
+  "make public all laws": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Publication of laws"
+    ]
+  ],
+  "promptly publish": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Publication of laws"
+    ]
+  ],
+  "access to information": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Publication of laws"
+    ]
+  ],
+  "reasonable interval": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Reasonable interval"
+    ]
+  ],
+  "easily available": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Availability of information"
+    ]
+  ],
+  "establish or designate an inquiry point": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Availability of information"
+    ]
+  ],
+  "readily accessible": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Availability of information"
+    ]
+  ],
+  "English language": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Publication of laws",
+      "Requirement English language"
+    ]
+  ],
+  "notify the other Parties": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Inter-state Notification",
+      "Inter-state Notification"
+    ]
+  ],
+  "respond to specific questions": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Investor Requests",
+      "Handling inquiries"
+    ]
+  ],
+  "respond promptly to specific questions": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Investor Requests",
+      "Handling inquiries"
+    ]
+  ],
+  "review and appeal": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Investor Requests",
+      "Notice, comment and right of appeal"
+    ]
+  ],
+  "correction of administrative actions": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Investor Requests",
+      "Notice, comment and right of appeal"
+    ]
+  ],
+  "comments by the public": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Public Comment Procedures",
+      "Public Comment Procedures"
+    ]
+  ],
+  "disclose confidential information": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Transparency exceptions",
+      "Transparency exceptions"
+    ]
+  ],
+  "impede law enforcement": [
+    [
+      "Non-Protection Provisions",
+      "Transparency",
+      "Transparency exceptions",
+      "Transparency exceptions"
+    ]
+  ],
+  "injunctive relief": [
+    [
+      "Investor State Dispute Settlement",
+      "Interim Measures",
+      "Interim Measures",
+      "Interim Measures"
+    ]
+  ],
+  "interim measures": [
+    [
+      "Investor State Dispute Settlement",
+      "Interim Measures",
+      "Interim Measures",
+      "Interim Measures"
+    ]
+  ],
+  "public access": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Access to documents",
+      "Access to documents"
+    ]
+  ],
+  "public access to documents": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Access to documents",
+      "Access to documents"
+    ]
+  ],
+  "available to the public": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Hearings open to the public",
+      "Hearings open to the public"
+    ]
+  ],
+  "hearings open to the public": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Hearings open to the public",
+      "Hearings open to the public"
+    ]
+  ],
+  "make them available to the public": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Hearings open to the public",
+      "Hearings open to the public"
+    ]
+  ],
+  "may conduct hearings open to the public": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Hearings open to the public",
+      "Hearings open to the public"
+    ]
+  ],
+  "open to the public": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Hearings open to the public",
+      "Hearings open to the public"
+    ]
+  ],
+  "public access to hearings": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Hearings open to the public",
+      "Hearings open to the public"
+    ]
+  ],
+  "shall conduct hearings open to the public": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Hearings open to the public",
+      "Hearings open to the public"
+    ]
+  ],
+  "arrangements to protect information": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Transparency carve-out for confidential information",
+      "Transparency carve-out for confidential information"
+    ]
+  ],
+  "designated as confidential": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Transparency carve-out for confidential information",
+      "Transparency carve-out for confidential information"
+    ]
+  ],
+  "information required to be disclosed by its laws": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Transparency carve-out for confidential information",
+      "Transparency carve-out for confidential information"
+    ]
+  ],
+  "protected from disclosure": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Transparency carve-out for confidential information",
+      "Transparency carve-out for confidential information"
+    ]
+  ],
+  "protected information": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Transparency carve-out for confidential information",
+      "Transparency carve-out for confidential information"
+    ]
+  ],
+  "transparency of arbitral proceedings": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "Transparency in Arbitration",
+      "Transparency in Arbitration"
+    ]
+  ],
+  "transparency rules": [
+    [
+      "Investor State Dispute Settlement",
+      "Transparency in Arbitration",
+      "UNCITRAL transparency rules",
+      "UNCITRAL transparency rules"
+    ]
+  ],
+  "provide for the enforcement of an award in its territory": [
+    [
+      "Investor State Dispute Settlement",
+      "Enforcement of an award",
+      "Enforcement of an award",
+      "Enforcement in the Host State"
+    ]
+  ],
+  "enforcement of an arbitration award": [
+    [
+      "Investor State Dispute Settlement",
+      "Enforcement of an award",
+      "Enforcement of an award",
+      "Enforcement of an award"
+    ]
+  ],
+  "enforcement of an award": [
+    [
+      "Investor State Dispute Settlement",
+      "Enforcement of an award",
+      "Enforcement of an award",
+      "Enforcement of an award"
+    ]
+  ],
+  "enforcement of arbitral award": [
+    [
+      "Investor State Dispute Settlement",
+      "Enforcement of an award",
+      "Enforcement of an award",
+      "Enforcement of an award"
+    ]
+  ],
+  "may not seek enforcement of a final award until": [
+    [
+      "Investor State Dispute Settlement",
+      "Enforcement of an award",
+      "Enforcement of an award",
+      "Enforcement of an award"
+    ]
+  ],
+  "burden of proof": [
+    [
+      "Investor State Dispute Settlement",
+      "Conduct of Arbitration Proceeding",
+      "Allocation of Burden of Proof",
+      "Allocation of Burden of Proof"
+    ]
+  ],
+  "burden of proving": [
+    [
+      "Investor State Dispute Settlement",
+      "Conduct of Arbitration Proceeding",
+      "Allocation of Burden of Proof",
+      "Allocation of Burden of Proof"
+    ]
+  ],
+  "proposed award": [
+    [
+      "Investor State Dispute Settlement",
+      "Conduct of Arbitration Proceeding",
+      "Comment on draft award",
+      "Comment on draft award"
+    ]
+  ],
+  "transmit proposed award": [
+    [
+      "Investor State Dispute Settlement",
+      "Conduct of Arbitration Proceeding",
+      "Comment on draft award",
+      "Comment on draft award"
+    ]
+  ],
+  "transmit proposed decision": [
+    [
+      "Investor State Dispute Settlement",
+      "Conduct of Arbitration Proceeding",
+      "Comment on draft award",
+      "Comment on draft award"
+    ]
+  ],
+  "tribunal shall transmit its proposed decision or award": [
+    [
+      "Investor State Dispute Settlement",
+      "Conduct of Arbitration Proceeding",
+      "Comment on draft award",
+      "Comment on draft award"
+    ]
+  ],
+  "counterclaim": [
+    [
+      "Investor State Dispute Settlement",
+      "Conduct of Arbitration Proceeding",
+      "Counterclaim",
+      "Counterclaim"
+    ]
+  ],
+  "applicable law": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Applicable law",
+      "Applicable law"
+    ]
+  ],
+  "as the disputing parties may otherwise agree": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Applicable law",
+      "Applicable law"
+    ]
+  ],
+  "governing law": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Applicable law",
+      "Applicable law"
+    ]
+  ],
+  "tribunal shall apply": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Applicable law",
+      "Applicable law"
+    ]
+  ],
+  "law of the host": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Domestic law applicable",
+      "Domestic law applicable"
+    ]
+  ],
+  "law of the respondent": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Domestic law applicable",
+      "Domestic law applicable"
+    ]
+  ],
+  "law applicable to the investment agreement": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Domestic law applicable",
+      "Law applicable to the investment authorisation"
+    ]
+  ],
+  "law applicable to the investment authorisation": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "Domestic law applicable",
+      "Law applicable to the investment authorisation"
+    ]
+  ],
+  "principles of international law": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "International law applicable",
+      "international law applicable"
+    ]
+  ],
+  "rules of international law": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "International law applicable",
+      "international law applicable"
+    ]
+  ],
+  "applicable rules of international law": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "International law applicable",
+      "international law applicable"
+    ]
+  ],
+  "in accordance with this agreement": [
+    [
+      "Investor State Dispute Settlement",
+      "Applicable law",
+      "International law applicable",
+      "Treaty applicable"
+    ]
+  ],
+  "as a matter of law": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "expedited": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "manifestly without legal merit": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "not a claim for which an award in favour of the claimant may be made": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "not within the competence of the tribunal": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "not within the tribunals jurisdiction": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "preliminary objection": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "preliminary question": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "the respondent does not waive any objection as to competence": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "unfounded as a matter of law": [
+    [
+      "Investor State Dispute Settlement",
+      "Preliminary Objections",
+      "Preliminary Objections",
+      "Preliminary Objections"
+    ]
+  ],
+  "appellate": [
+    [
+      "Investor State Dispute Settlement",
+      "Appellate Mechanism",
+      "Appellate Mechanism",
+      "Appellate Mechanism"
+    ]
+  ],
+  "third-party funding": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party funding",
+      "Third-party funding",
+      "Third-party funding"
+    ]
+  ],
+  "financing agreement ": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party funding",
+      "Third-party funding",
+      "Third-party funding"
+    ]
+  ],
+  "award cost and attorneys fees": [
+    [
+      "Investor State Dispute Settlement",
+      "Award",
+      "Costs",
+      "Costs"
+    ]
+  ],
+  "punitive damages": [
+    [
+      "Investor State Dispute Settlement",
+      "Award",
+      "Punitive damages",
+      "Punitive damages"
+    ]
+  ],
+  "monetary damages": [
+    [
+      "Investor State Dispute Settlement",
+      "Award",
+      "Remedies",
+      "Damages"
+    ]
+  ],
+  "applicable interest": [
+    [
+      "Investor State Dispute Settlement",
+      "Award",
+      "Remedies",
+      "Interests"
+    ]
+  ],
+  "monetary damages and any applicable interest in lieu of restitution": [
+    [
+      "Investor State Dispute Settlement",
+      "Award",
+      "Restitution",
+      "Restitution"
+    ]
+  ],
+  "award issued by a tribunal must be consistent with that decision": [
+    [
+      "Investor State Dispute Settlement",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation"
+    ]
+  ],
+  "binding on a tribunal": [
+    [
+      "Investor State Dispute Settlement",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation"
+    ]
+  ],
+  "interpret a provision": [
+    [
+      "Investor State Dispute Settlement",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation"
+    ]
+  ],
+  "interpretation of a provision": [
+    [
+      "Investor State Dispute Settlement",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation"
+    ]
+  ],
+  "interpretation of annexes": [
+    [
+      "Investor State Dispute Settlement",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation"
+    ]
+  ],
+  "shall be binding on the tribunal": [
+    [
+      "Investor State Dispute Settlement",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation",
+      "Authoritative Interpretation"
+    ]
+  ],
+  "agree to any other arbitration institution": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Ad hoc arbitration"
+    ]
+  ],
+  "any other ad hoc arbitration tribunal": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Ad hoc arbitration"
+    ]
+  ],
+  "any other arbitration institution": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Ad hoc arbitration"
+    ]
+  ],
+  "any other arbitration rules": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Ad hoc arbitration"
+    ]
+  ],
+  "arbitral institution": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Ad hoc arbitration"
+    ]
+  ],
+  "arab investment court": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Arab Investment Court"
+    ]
+  ],
+  "regional center for arbitration in ASEAN": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ASEAN"
+    ]
+  ],
+  "competent court": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "court of the host": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "court under the domestic law": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "courts or administrative tribunals of the disputing party": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "courts or tribunals of the contracting party": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "domestic court": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "domestic remedies": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "national court": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Domestic courts"
+    ]
+  ],
+  "chamber of commerce": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICC"
+    ]
+  ],
+  "International Chamber of Commerce": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICC"
+    ]
+  ],
+  "convention on the settlement of investment disputes between states and national of other states": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID"
+    ]
+  ],
+  "convention on the settlement of investment disputes between states and nationals of other states": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID"
+    ]
+  ],
+  "icsid": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID"
+    ]
+  ],
+  "international center for settlement of investment disputes": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID"
+    ]
+  ],
+  "international centre for settlement of investment disputes": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID"
+    ]
+  ],
+  "the international center for the settlement of investment disputes": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID"
+    ]
+  ],
+  "washington convention": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID"
+    ]
+  ],
+  "icsid additional facility": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "ICSID Additional Facility"
+    ]
+  ],
+  "investment court": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "Investment court"
+    ]
+  ],
+  "arbitration rules of the united nations commission": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "UNCITRAL"
+    ]
+  ],
+  "arbitration rules of the united nations commission on international trade law": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "UNCITRAL"
+    ]
+  ],
+  "uncitral": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "UNCITRAL"
+    ]
+  ],
+  "united nations commission on international trade law": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Fora",
+      "UNCITRAL"
+    ]
+  ],
+  "appointed by agreement of the disputing parties": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Appointment"
+    ]
+  ],
+  "appointment": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Appointment"
+    ]
+  ],
+  "selection of arbitrators": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Appointment"
+    ]
+  ],
+  "place of any arbitration": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Arbitration seat"
+    ]
+  ],
+  "place of arbitration": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Arbitration seat"
+    ]
+  ],
+  "seat of arbitration": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Arbitration seat"
+    ]
+  ],
+  "code of conduct": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Code of Conduct"
+    ]
+  ],
+  "expertise or relevant experience": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Conditions to appointment"
+    ]
+  ],
+  "not appoint a national": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Conditions to appointment"
+    ]
+  ],
+  "conflict of interest": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Conflict of interest"
+    ]
+  ],
+  "impartial": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Independence"
+    ]
+  ],
+  "independen": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Independence"
+    ]
+  ],
+  "independence and impartiality": [
+    [
+      "Investor State Dispute Settlement",
+      "Formation of Tribunal",
+      "Formation of Tribunal",
+      "Independence"
+    ]
+  ],
+  "amicably": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "ADR",
+      "Amicable consultations"
+    ]
+  ],
+  "consultations": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "ADR",
+      "Consultations"
+    ]
+  ],
+  "prevention": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "ADR",
+      "Dispute prevention"
+    ],
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "State-to-state Arbitration",
+      "Inter-state dispute prevention",
+      "Inter-state dispute prevention"
+    ]
+  ],
+  "focal points": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "ADR",
+      "Focal points"
+    ],
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "State-to-state Arbitration",
+      "Inter-state dispute prevention",
+      "Focal points inter-state"
+    ]
+  ],
+  "mediation": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "ADR",
+      "Mediation"
+    ]
+  ],
+  "negotiations": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "ADR",
+      "Negotiations"
+    ]
+  ],
+  "ombudsmen": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "ADR",
+      "Ombudsmen"
+    ],
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "State-to-state Arbitration",
+      "Inter-state dispute prevention",
+      "Ombudsmen inter-state"
+    ]
+  ],
+  "conditions and limitations on consent": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Consent",
+      "Conditions of consent"
+    ]
+  ],
+  "limitations on consent": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Consent",
+      "Conditions of consent"
+    ]
+  ],
+  "no claim may be submitted to arbitration": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Consent",
+      "Conditions of consent"
+    ]
+  ],
+  "nullify that consent": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Consent",
+      "Nullification of consent"
+    ]
+  ],
+  "nullify the consent": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Consent",
+      "Nullification of consent"
+    ]
+  ],
+  "dispute cannot be resolved": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "dispute cannot be settled within": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "do not result in a solution within": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "be resolved within": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "be settled within": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "is not resolved": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "is not settled": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "cannot be resolved": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "has not been resolved": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "has not been settled": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "settled within": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "resolved within": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Cooling-off period"
+    ]
+  ],
+  "any courts or administrative tribunals or any fora or any arbitrarion rules ": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Fork in the road"
+    ]
+  ],
+  "alternatives": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Fork in the road"
+    ]
+  ],
+  "any right to initiate or continue before any court or administrative tribunal": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Fork in the road"
+    ]
+  ],
+  "submit a claim under one of the following alternatives": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Fork in the road"
+    ]
+  ],
+  "waiver": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Fork in the road"
+    ]
+  ],
+  "waives its rights to initiate": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Fork in the road"
+    ]
+  ],
+  "written waiver": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Fork in the road"
+    ]
+  ],
+  "A disputing investor may submit a claim to arbitration only if": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "No U-turn"
+    ]
+  ],
+  "notice of dispute": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Notice of intent"
+    ]
+  ],
+  "notice of intent": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Notice of intent"
+    ]
+  ],
+  "written notice": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Notice of intent"
+    ]
+  ],
+  "exhaustion": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Exhaustion of Local Remedies"
+    ]
+  ],
+  "exhaust": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Exhaustion of Local Remedies"
+    ]
+  ],
+  "exhausting": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Exhaustion of Local Remedies"
+    ]
+  ],
+  "exhausted": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Procedural Conditions",
+      "Exhaustion of Local Remedies"
+    ]
+  ],
+  "have elapsed": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Standing Conditions",
+      "Limitation period"
+    ]
+  ],
+  "months have elapsed from the date on which the claimant": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Standing Conditions",
+      "Limitation period"
+    ]
+  ],
+  "months have elapsed from the date on which the disputing investor": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Standing Conditions",
+      "Limitation period"
+    ]
+  ],
+  "more than 3 years": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Standing Conditions",
+      "Limitation period"
+    ]
+  ],
+  "more than three years": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Standing Conditions",
+      "Limitation period"
+    ]
+  ],
+  "causes loss or damage": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Standing Conditions",
+      "Loss or damage"
+    ]
+  ],
+  "incurred loss or damage": [
+    [
+      "Investor State Dispute Settlement",
+      "Conditions for Submitting Claims",
+      "Standing Conditions",
+      "Loss or damage"
+    ]
+  ],
+  "consolidat": [
+    [
+      "Investor State Dispute Settlement",
+      "Consolidation",
+      "Consolidation",
+      "Consolidation"
+    ]
+  ],
+  "question of law or fact in common": [
+    [
+      "Investor State Dispute Settlement",
+      "Consolidation",
+      "Consolidation",
+      "Consolidation"
+    ]
+  ],
+  "same events or circumstances": [
+    [
+      "Investor State Dispute Settlement",
+      "Consolidation",
+      "Consolidation",
+      "Consolidation"
+    ]
+  ],
+  "two or more claims submitted separately": [
+    [
+      "Investor State Dispute Settlement",
+      "Consolidation",
+      "Consolidation",
+      "Consolidation"
+    ]
+  ],
+  "amicus curiae": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party-participation",
+      "Amicus curiae",
+      "Amicus curiae"
+    ]
+  ],
+  "nondisputing party may make oral and written submissions": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party-participation",
+      "Amicus curiae",
+      "Amicus curiae"
+    ]
+  ],
+  "not disrupt or unduly burden": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party-participation",
+      "Amicus curiae",
+      "Amicus curiae"
+    ]
+  ],
+  "third party submissions": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party-participation",
+      "Amicus curiae",
+      "Amicus curiae"
+    ]
+  ],
+  "unfairly prejudice": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party-participation",
+      "Amicus curiae",
+      "Amicus curiae"
+    ]
+  ],
+  "nondisputing party": [
+    [
+      "Investor State Dispute Settlement",
+      "Third-party-participation",
+      "State-party participation",
+      "State-party participation"
+    ]
+  ],
+  "experts": [
+    [
+      "Investor State Dispute Settlement",
+      "Experts",
+      "Experts",
+      "Experts"
+    ]
+  ],
+  "concerning an alleged breach of an obligation of the former Party under Article": [
+    [
+      "Investor State Dispute Settlement",
+      "Jurisdictional Limitations",
+      "Jurisdictional Limitations",
+      "Ratione materiae"
+    ]
+  ],
+  "disputing investor holds the nationality or citizenship of the disputing Party": [
+    [
+      "Investor State Dispute Settlement",
+      "Jurisdictional Limitations",
+      "Jurisdictional Limitations",
+      "Ratione personae"
+    ]
+  ],
+  "prior to the entry into force of this Agreement": [
+    [
+      "Investor State Dispute Settlement",
+      "Jurisdictional Limitations",
+      "Jurisdictional Limitations",
+      "Ratione temporis"
+    ]
+  ],
+  "essential to the acquisition or distribution of energy materials and products": [
+    [
+      "Exceptions",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures"
+    ]
+  ],
+  "adopts or maintains with respect to sectors": [
+    [
+      "Exceptions",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures"
+    ]
+  ],
+  "continuation or prompt renewal": [
+    [
+      "Exceptions",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures"
+    ]
+  ],
+  "nonconforming measure": [
+    [
+      "Exceptions",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures"
+    ]
+  ],
+  "reservations": [
+    [
+      "Exceptions",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures"
+    ]
+  ],
+  "sectors listed": [
+    [
+      "Exceptions",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures"
+    ]
+  ],
+  "sectors or matters listed": [
+    [
+      "Exceptions",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures",
+      "Non-Conforming Measures"
+    ]
+  ],
+  "international peace and security": [
+    [
+      "Exceptions",
+      "National security",
+      "International peace and security",
+      "International peace and security"
+    ]
+  ],
+  "essential security": [
+    [
+      "Exceptions",
+      "National security",
+      "Public order",
+      "Public order"
+    ],
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  "ordre public": [
+    [
+      "Exceptions",
+      "National security",
+      "Public order",
+      "Public order"
+    ]
+  ],
+  "public order": [
+    [
+      "Exceptions",
+      "National security",
+      "Public order",
+      "Public order"
+    ]
+  ],
+  "public security": [
+    [
+      "Exceptions",
+      "National security",
+      "Public order",
+      "Public order"
+    ]
+  ],
+  "traffic in arms": [
+    [
+      "Exceptions",
+      "National security",
+      "Traffic in arms",
+      "Traffic in arms"
+    ]
+  ],
+  "national security": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ],
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " basic security interests": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " essential security": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " essential security interest": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " essential security interests": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " general and security exceptions": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " general and security exemptions": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " home security interests": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " security exception": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " security exceptions": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  " security measures": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  "basic security interests": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  "security exception": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  "home security": [
+    [
+      "Exceptions",
+      "National security",
+      "Essential Security Interests",
+      ""
+    ]
+  ],
+  "exchange rate policies": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Exchange rate policy exclusion",
+      "Exchange rate policy exclusion"
+    ]
+  ],
+  "exchange rate policy": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Exchange rate policy exclusion",
+      "Exchange rate policy exclusion"
+    ]
+  ],
+  "balance of payment": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Capital controls",
+      "Balance of payments"
+    ]
+  ],
+  "balance-of-payment": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Capital controls",
+      "Balance of payments"
+    ]
+  ],
+  "exceptional difficulties": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Capital controls",
+      "Balance of payments"
+    ]
+  ],
+  "IMF Articles of Agreement": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Capital controls",
+      "IMF Reference"
+    ]
+  ],
+  "crossborder capital": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Capital controls",
+      "Temporary Safeguard Measures"
+    ]
+  ],
+  "temporary safeguard measures": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Capital controls",
+      "Temporary Safeguard Measures"
+    ]
+  ],
+  "financial system": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Prudential regulation",
+      "Prudential regulation"
+    ]
+  ],
+  "integrity and stability": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Prudential regulation",
+      "Prudential regulation"
+    ]
+  ],
+  "prudential": [
+    [
+      "Exceptions",
+      "Macroeconomic Stability",
+      "Prudential regulation",
+      "Prudential regulation"
+    ]
+  ],
+  "owned or controlled either by persons of a nonparty or of the denying party": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Controlled by non-party investors"
+    ]
+  ],
+  "persons of a nonparty own or control the enterprise": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Controlled by non-party investors"
+    ]
+  ],
+  "not maintain diplomatic relations": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Investment by non-party investors"
+    ]
+  ],
+  "prohibit transactions with investors of that state": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Investment by non-party investors"
+    ]
+  ],
+  "violated or circumvented": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Investment by non-party investors"
+    ]
+  ],
+  "violated or circumvented ": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Investment by non-party investors"
+    ]
+  ],
+  "substantial business activities": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Lack of substantial business interest"
+    ]
+  ],
+  "prohibit transactions": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Conditions for benefit denial",
+      "Prohibited transactions"
+    ]
+  ],
+  "deny the advantages": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Denial of benefits",
+      "Denial of benefits"
+    ]
+  ],
+  "denial of benefit": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Denial of benefits",
+      "Denial of benefits"
+    ]
+  ],
+  "deny the benefit": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Denial of benefits",
+      "Denial of benefits"
+    ]
+  ],
+  "right to deny": [
+    [
+      "Exceptions",
+      "Denial of benefits",
+      "Denial of benefits",
+      "Denial of benefits"
+    ]
+  ],
+  "customs and economic": [
+    [
+      "Exceptions",
+      "Discrimination Exception",
+      "Discrimination Exception",
+      "REIO Exception"
+    ],
+    [
+      "Exceptions",
+      "Regional Economic Integration",
+      "Regional Economic Integration",
+      "Regional Economic Integration"
+    ]
+  ],
+  "customs union": [
+    [
+      "Exceptions",
+      "Discrimination Exception",
+      "Discrimination Exception",
+      "REIO Exception"
+    ],
+    [
+      "Exceptions",
+      "Regional Economic Integration",
+      "Regional Economic Integration",
+      "Regional Economic Integration"
+    ]
+  ],
+  "free trade area": [
+    [
+      "Exceptions",
+      "Discrimination Exception",
+      "Discrimination Exception",
+      "REIO Exception"
+    ],
+    [
+      "Exceptions",
+      "Regional Economic Integration",
+      "Regional Economic Integration",
+      "Regional Economic Integration"
+    ]
+  ],
+  "shall not be construed as to oblige  ": [
+    [
+      "Exceptions",
+      "Discrimination Exception",
+      "Discrimination Exception",
+      "REIO Exception"
+    ]
+  ],
+  "shall not be interpreted as extending": [
+    [
+      "Exceptions",
+      "Discrimination Exception",
+      "Discrimination Exception",
+      "REIO Exception"
+    ],
+    [
+      "Exceptions",
+      "Regional Economic Integration",
+      "Regional Economic Integration",
+      "Regional Economic Integration"
+    ]
+  ],
+  "cultural": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Culture",
+      "Culture Protection"
+    ]
+  ],
+  "cultural industries": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Culture",
+      "Cultural industries"
+    ]
+  ],
+  "aboriginal people or socially or economically disadvantaged individuals or groups": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Disadvantaged people",
+      "Disadvantaged people"
+    ]
+  ],
+  "ensure compliance with laws and regulations that are not": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "GATT XX / GATS XIV",
+      "Compliance with laws"
+    ]
+  ],
+  "exhaustible natural resources": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "GATT XX / GATS XIV",
+      "Exhaustible natural resources"
+    ]
+  ],
+  "article xiv": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "GATT XX / GATS XIV",
+      "GATT XX"
+    ]
+  ],
+  "articles xx": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "GATT XX / GATS XIV",
+      "GATT XX"
+    ]
+  ],
+  "national treasures of artistic": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Natural Treasures",
+      "National Treasures"
+    ]
+  ],
+  " historic or archaeological value": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Natural Treasures",
+      "National Treasures"
+    ]
+  ],
+  "prevention of diseases": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Prohibitions and restrictions",
+      "Prevention of diseases"
+    ]
+  ],
+  "public morals": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Public order",
+      "Public order"
+    ]
+  ],
+  "tobacco": [
+    [
+      "Exceptions",
+      "Public Policy Exception",
+      "Tobacco",
+      "Tobacco"
+    ]
+  ],
+  "permanent sovereign": [
+    [
+      "Exceptions",
+      "Sovereignty over resources",
+      "Sovereignty over resources",
+      "Sovereignty over resources"
+    ]
+  ],
+  "shall not be construed as to oblige": [
+    [
+      "Exceptions",
+      "Regional Economic Integration",
+      "Regional Economic Integration",
+      "Regional Economic Integration"
+    ]
+  ],
+  "facilitation": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Cooperation",
+      "Facilitation",
+      "Facilitation"
+    ]
+  ],
+  "private sector": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Cooperation",
+      "Facilitation",
+      "Private Sector Consultation"
+    ]
+  ],
+  "mutually agreed cooperation": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Cooperation",
+      "Mutually agreed cooperation",
+      "Mutually agreed cooperation"
+    ]
+  ],
+  "cooperation and facilitation": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Cooperation",
+      "Mutually agreed cooperation",
+      "Mutually agreed cooperation"
+    ]
+  ],
+  "cooperation and facilitation ": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Cooperation",
+      "Mutually agreed cooperation",
+      "Mutually agreed cooperation"
+    ]
+  ],
+  "shall not be settled under Article": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "State-to-state Arbitration",
+      "State-to-state Arbitration",
+      "Carve-out certain disputes"
+    ]
+  ],
+  "shall not be settled under Article ": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "State-to-state Arbitration",
+      "State-to-state Arbitration",
+      "Carve-out certain disputes"
+    ]
+  ],
+  "interpretation or application": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "State-to-state Arbitration",
+      "State-to-state Arbitration",
+      "State-to-state Arbitration"
+    ]
+  ],
+  "establish a commission": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Joint Commission",
+      "Joint Commission",
+      "Establish commission"
+    ]
+  ],
+  "establish a committee": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Joint Commission",
+      "Joint Commission",
+      "Establish commission"
+    ]
+  ],
+  "establish a joint committee": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Joint Commission",
+      "Joint Commission",
+      "Establish commission"
+    ]
+  ],
+  "mixed commission": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Joint Commission",
+      "Joint Commission",
+      "Establish commission"
+    ]
+  ],
+  "mixed committee": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Joint Commission",
+      "Joint Commission",
+      "Establish commission"
+    ]
+  ],
+  "Joint Commission established": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Joint Commission",
+      "Joint Commission",
+      "Establish commission"
+    ]
+  ],
+  "consultations on any matter relating to": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Consultation",
+      "Consultation",
+      "Consultation"
+    ]
+  ],
+  "contracting parties shall consult with each other": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Consultation",
+      "Consultation",
+      "Consultation"
+    ]
+  ],
+  "hold meetings": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Consultation",
+      "Consultation",
+      "Consultation"
+    ]
+  ],
+  "shall accord sympathetic consideration": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Consultation",
+      "Consultation",
+      "Consultation"
+    ]
+  ],
+  "shall consult at the request": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Consultation",
+      "Consultation",
+      "Consultation"
+    ]
+  ],
+  "exchange of information": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Consultation",
+      "Consultation",
+      "Consultation"
+    ]
+  ],
+  "diplomatic protection": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Consultation",
+      "Diplomatic protection",
+      "Diplomatic protection"
+    ]
+  ],
+  "in accordance with individual stage of development": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Development",
+      "Special and differential treatment",
+      "Considering levesl of development"
+    ]
+  ],
+  "commitments in areas of interest": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Development",
+      "Special and differential treatment",
+      "National interest"
+    ]
+  ],
+  "technical assistance": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Development",
+      "Special and differential treatment",
+      "Technical assistance"
+    ]
+  ],
+  "technical cooperation": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Technical Cooperation",
+      "Technical Cooperation",
+      "Technical Cooperation"
+    ]
+  ],
+  "technology research and development": [
+    [
+      "Inter-state Cooperation & Dispute Settlement",
+      "Technical Cooperation",
+      "Technical Cooperation",
+      "Technical Cooperation"
+    ]
+  ],
+  "denunciation": [
+    [
+      "Treaty Administration",
+      "Final provisions",
+      "Denunciation",
+      "Denunciation"
+    ]
+  ],
+  "termination": [
+    [
+      "Treaty Administration",
+      "Final provisions",
+      "Termination",
+      "Termination"
+    ]
+  ],
+  "amend": [
+    [
+      "Treaty Administration",
+      "Amendments",
+      "Amendments",
+      "Amendments"
+    ]
+  ],
+  "headings of the Articles ": [
+    [
+      "Treaty Administration",
+      "Headings of Articles",
+      "Headings of Articles",
+      "Headings for reference not interpretation"
+    ]
+  ]
+}

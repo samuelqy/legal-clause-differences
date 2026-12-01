@@ -1,0 +1,66 @@
+Running llm...
+Loading LLM: Qwen/Qwen3-30B-A3B-Instruct-2507 with TP=8
+INFO 01-31 05:42:18 [utils.py:253] non-default args: {'max_model_len': 8192, 'tensor_parallel_size': 8, 'disable_log_stats': True, 'model': 'Qwen/Qwen3-30B-A3B-Instruct-2507'}
+INFO 01-31 05:42:19 [model.py:514] Resolved architecture: Qwen3MoeForCausalLM
+INFO 01-31 05:42:19 [model.py:1661] Using max model len 8192
+INFO 01-31 05:42:19 [scheduler.py:230] Chunked prefill is enabled with max_num_batched_tokens=16384.
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:21 [core.py:93] Initializing a V1 LLM engine (v0.13.0) with config: model='Qwen/Qwen3-30B-A3B-Instruct-2507', speculative_config=None, tokenizer='Qwen/Qwen3-30B-A3B-Instruct-2507', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=8, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False), seed=0, served_model_name=Qwen/Qwen3-30B-A3B-Instruct-2507, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'compile_sizes': [], 'compile_ranges_split_points': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': True, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False}, 'local_cache_dir': None}
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m WARNING 01-31 05:42:21 [multiproc_executor.py:882] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=5 local_rank=5 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=6 local_rank=6 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=7 local_rank=7 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=4 local_rank=4 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=2 local_rank=2 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:27 [parallel_state.py:1203] world_size=8 rank=3 local_rank=3 distributed_init_method=tcp://127.0.0.1:46875 backend=nccl
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:28 [pynccl.py:111] vLLM is using nccl==2.27.5
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 7 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 7, EP rank 7
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 4 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 4, EP rank 4
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 5 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 5, EP rank 5
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 6 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 6, EP rank 6
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 1 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 1, EP rank 1
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 3 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 3, EP rank 3
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 2 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 2, EP rank 2
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:42:32 [parallel_state.py:1411] rank 0 in world size 8 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:42:33 [gpu_model_runner.py:3562] Starting to load model Qwen/Qwen3-30B-A3B-Instruct-2507...
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:42:33 [cuda.py:351] Using FLASH_ATTN attention backend out of potential backends: ('FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION')
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:42:33 [layer.py:372] Enabled separate cuda stream for MoE shared_experts
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:42:39 [default_loader.py:308] Loading weights took 4.22 seconds
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:42:40 [gpu_model_runner.py:3659] Model loading took 7.2177 GiB memory and 6.569431 seconds
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP3 pid=2192811)[0;0m WARNING 01-31 05:42:43 [weight_utils.py:458] Failed to get file list for 'Qwen/Qwen3-30B-A3B-Instruct-2507'. Trying each pattern in allow_patterns individually until weights have been downloaded. Error: (ReadTimeoutError("HTTPSConnectionPool(host='huggingface.co', port=443): Read timed out. (read timeout=10)"), '(Request ID: 6ed46d0a-7253-4ec6-bc4b-52eb9c2229ca)')
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:42:55 [backends.py:643] Using cache directory: /home/samuel/.cache/vllm/torch_compile_cache/149469c16c/rank_0_0/backbone for vLLM's torch.compile
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:42:55 [backends.py:703] Dynamo bytecode transform time: 7.15 s
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:43:00 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP2 pid=2192809)[0;0m INFO 01-31 05:43:00 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP7 pid=2192819)[0;0m INFO 01-31 05:43:01 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP3 pid=2192811)[0;0m INFO 01-31 05:43:01 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP4 pid=2192813)[0;0m INFO 01-31 05:43:01 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP5 pid=2192815)[0;0m INFO 01-31 05:43:01 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP1 pid=2192807)[0;0m INFO 01-31 05:43:01 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP6 pid=2192817)[0;0m INFO 01-31 05:43:01 [backends.py:261] Cache the graph of compile range (1, 16384) for later use
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m WARNING 01-31 05:43:02 [fused_moe.py:888] Using default MoE config. Performance might be sub-optimal! Config file not found at /shared/conda_env/base_nlp/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=128,N=96,device_name=NVIDIA_H100_80GB_HBM3.json
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:43:40 [backends.py:278] Compiling a graph for compile range (1, 16384) takes 41.06 s
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:43:40 [monitor.py:34] torch.compile takes 48.22 s in total
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:43:42 [gpu_worker.py:375] Available KV cache memory: 57.55 GiB
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:43:42 [kv_cache_utils.py:1291] GPU KV cache size: 2,514,528 tokens
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:43:42 [kv_cache_utils.py:1296] Maximum concurrency for 8,192 tokens per request: 306.95x
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP2 pid=2192809)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP5 pid=2192815)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP3 pid=2192811)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP6 pid=2192817)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP7 pid=2192819)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP1 pid=2192807)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP4 pid=2192813)[0;0m INFO 01-31 05:43:52 [custom_all_reduce.py:216] Registering 1940 cuda graph addresses
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m [0;36m(Worker_TP0 pid=2192805)[0;0m INFO 01-31 05:43:53 [gpu_model_runner.py:4587] Graph capturing finished in 10 secs, took 0.61 GiB
+[0;36m(EngineCore_DP0 pid=2192793)[0;0m INFO 01-31 05:43:53 [core.py:259] init engine (profile, create kv cache, warmup model) took 64.88 seconds
+INFO 01-31 05:43:54 [llm.py:360] Supported tasks: ['generate']
+Loaded prompt: scope
+Loaded prompt: bindingness_v2
+
+======================================================================
+RESULTS: LLM
+======================================================================
+Scope:      F1=93.68%  Exact=85.47%  P=88.10%  R=100.00%
+Bindingness: Acc=81.20%  F1=76.57%

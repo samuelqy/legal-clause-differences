@@ -1,0 +1,23 @@
+[03:13:14] starting Qwen/Qwen3.6-35B-A3B (TP=4) -> /home/samuel/mnt/evidence/vllm_server_0818_qwen36.log
+[03:28:54] server ready after 950s
+Loaded 132 NLS clauses (config: src/evidence/configs/0818_qwen36.yaml)
+Extracting:   0%|          | 0/264 [00:00<?, ?req/s]Extracting:   0%|          | 1/264 [00:09<39:50,  9.09s/req]Extracting:   2%|▏         | 5/264 [00:09<05:56,  1.38s/req]Extracting:   3%|▎         | 8/264 [00:09<03:17,  1.30req/s]Extracting:   5%|▍         | 13/264 [00:09<01:33,  2.69req/s]Extracting:   7%|▋         | 18/264 [00:09<00:54,  4.52req/s]Extracting:  18%|█▊        | 47/264 [00:09<00:11, 19.56req/s]Extracting:  29%|██▉       | 77/264 [00:09<00:04, 39.03req/s]Extracting:  36%|███▌      | 95/264 [00:10<00:03, 48.31req/s]Extracting:  42%|████▏     | 110/264 [00:10<00:02, 58.24req/s]Extracting:  47%|████▋     | 125/264 [00:10<00:02, 68.33req/s]Extracting:  53%|█████▎    | 139/264 [00:10<00:01, 78.35req/s]Extracting:  59%|█████▉    | 156/264 [00:10<00:01, 94.71req/s]Extracting:  65%|██████▍   | 171/264 [00:10<00:00, 103.47req/s]Extracting:  72%|███████▏  | 190/264 [00:10<00:00, 121.88req/s]Extracting:  78%|███████▊  | 206/264 [00:11<00:00, 87.49req/s] Extracting:  88%|████████▊ | 231/264 [00:11<00:00, 117.09req/s]Extracting:  94%|█████████▎| 247/264 [00:11<00:00, 77.11req/s] Extracting:  99%|█████████▉| 261/264 [00:11<00:00, 86.66req/s]Extracting: 100%|██████████| 264/264 [00:11<00:00, 22.54req/s]
+
+Extraction complete: 132 clauses, 0/264 parse errors
+  scope: 272 spans, 272 exact-verbatim (100.0%)
+  bindingness: 283 spans, 282 exact-verbatim (99.6%)
+
+Saved to /home/samuel/mnt/evidence/evidence_zeroshot_qwen3_6_35b_a3b_0818.json
+[03:29:07] done: src/evidence/configs/0818_qwen36.yaml
+########## NEXT CONFIG ##########
+[03:29:12] starting Qwen/Qwen3.8-27B (TP=4) -> /home/samuel/mnt/evidence/vllm_server_0818_qwen38.log
+[03:43:33] server ready after 870s
+Loaded 132 NLS clauses (config: src/evidence/configs/0818_qwen38.yaml)
+Extracting:   0%|          | 0/264 [00:00<?, ?req/s]Extracting:   0%|          | 1/264 [00:12<52:59, 12.09s/req]Extracting:   2%|▏         | 5/264 [00:12<08:02,  1.86s/req]Extracting:   3%|▎         | 8/264 [00:12<04:14,  1.01req/s]Extracting:   4%|▍         | 11/264 [00:12<02:33,  1.65req/s]Extracting:   6%|▌         | 15/264 [00:12<01:28,  2.82req/s]Extracting:  12%|█▏        | 32/264 [00:12<00:23,  9.84req/s]Extracting:  20%|██        | 54/264 [00:12<00:09, 21.70req/s]Extracting:  31%|███       | 81/264 [00:13<00:04, 39.88req/s]Extracting:  38%|███▊      | 101/264 [00:13<00:02, 54.37req/s]Extracting:  45%|████▌     | 120/264 [00:13<00:02, 69.68req/s]Extracting:  52%|█████▏    | 137/264 [00:13<00:01, 83.85req/s]Extracting:  59%|█████▉    | 157/264 [00:13<00:01, 102.76req/s]Extracting:  66%|██████▋   | 175/264 [00:13<00:01, 88.80req/s] Extracting:  72%|███████▏  | 190/264 [00:13<00:00, 79.13req/s]Extracting:  77%|███████▋  | 202/264 [00:14<00:00, 78.93req/s]Extracting:  81%|████████  | 213/264 [00:14<00:00, 60.65req/s]Extracting:  85%|████████▌ | 225/264 [00:14<00:00, 69.30req/s]Extracting:  89%|████████▉ | 236/264 [00:14<00:00, 73.46req/s]Extracting:  93%|█████████▎| 246/264 [00:15<00:00, 51.14req/s]Extracting:  98%|█████████▊| 258/264 [00:15<00:00, 61.23req/s]Extracting: 100%|██████████| 264/264 [00:15<00:00, 16.85req/s]
+
+Extraction complete: 132 clauses, 0/264 parse errors
+  scope: 272 spans, 272 exact-verbatim (100.0%)
+  bindingness: 234 spans, 234 exact-verbatim (100.0%)
+
+Saved to /home/samuel/mnt/evidence/evidence_zeroshot_qwen3_8_27b_0818.json
+[03:43:49] done: src/evidence/configs/0818_qwen38.yaml

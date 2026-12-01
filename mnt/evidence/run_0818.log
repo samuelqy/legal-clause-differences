@@ -1,0 +1,2 @@
+Starting vLLM server (Qwen/Qwen3-30B-A3B-Instruct-2507) on port 8000, log: /home/samuel/mnt/evidence/vllm_server.log
+Timed out waiting for vLLM server
