@@ -91,19 +91,58 @@ bash src/tool/runs/0917_ui/run.sh
 
 ## Data
 
-The treaty texts and the label hierarchy come from the Electronic Database of
-Investment Treaties (EDIT):
+All data used by the code is in this repository. Nothing has to be downloaded
+from the papers cited below.
+
+### Annotated NLS clauses
+
+The 132 NLS clauses with their scope and bindingness labels are in
+`src/extraction/data/labeled/`:
+
+| file | clauses | content |
+|---|---:|---|
+| `src/extraction/data/labeled/nls_merged_132.json` | 132 | all labeled clauses |
+| `src/extraction/data/labeled/nls_test_117.json` | 117 | evaluation split |
+| `src/extraction/data/labeled/nls_fewshot_15.json` | 15 | few-shot examples, 5 per bindingness class |
+
+Each record has `document_name`, `article_num`, `article_link`,
+`article_text`, `scope` and `bindingness`. Load them with
+`load_nls_clauses()`, `load_nls_test()` and `load_nls_fewshot()` from
+`src.data`. More detail: `src/extraction/README.md`.
+
+This dataset was built for the paper below. The paper describes the dataset;
+the data files themselves are the ones in this repository.
+
+> Qiu, Y., Buracheuskaya, V., Alschner, W., Inkpen, D. (2026). Automating the
+> Extraction and Description of Differences within Standardized Legal Clauses.
+> *30th International Conference Information Visualisation (IV)*. IEEE.
+
+### Treaty corpus and label hierarchy
+
+| path | content |
+|---|---|
+| `mnt/data/bit/treaties/` | 3,290 bilateral investment treaties, full XML |
+| `mnt/data/bit/articles/` | 45,947 articles parsed from those treaties |
+| `mnt/data/title2level_12.json` | article title -> Level 1 and Level 2 labels |
+| `mnt/data/keywords2level_1234.json` | keyword -> Level 1 to Level 4 labels |
+| `mnt/data/all_levels.json` | the label hierarchy as a tree |
+
+Load them with `load_treaties()`, `load_articles()`, `load_title2level()`,
+`load_keywords2level()` and `load_all_levels()` from `src.data`. Fields and
+counts: `src/data/README.md`.
+
+These files are the BIT subset of the Electronic Database of Investment
+Treaties (EDIT), described in:
 
 > Alschner, W., Elsig, M., Polanco, R. (2021). Introducing the Electronic
 > Database of Investment Treaties (EDIT): The Genesis of a New Database and
 > Its Use. *World Trade Review*, 20(1), 73-94.
 > https://doi.org/10.1017/S147474562000035X
 
-The 132 annotated NLS clauses are from:
+### Run outputs
 
-> Qiu, Y., Buracheuskaya, V., Alschner, W., Inkpen, D. (2026). Automating the
-> Extraction and Description of Differences within Standardized Legal Clauses.
-> *30th International Conference Information Visualisation (IV)*. IEEE.
+Chapter 6 outputs are in `mnt/evidence/`, Chapter 7 outputs in `mnt/tool/`.
+`mnt/README.md` lists every file and the files that are not included.
 
 ## Citation
 
